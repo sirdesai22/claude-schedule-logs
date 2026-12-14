@@ -49,6 +49,14 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Sinhagad | Sing-huh-gudd |
 | swaraj | swuh-raaj |
 | dharma | dhur-muh |
+| Valmiki | Vaal-mee-kee |
+| Tamasa | Tuh-muh-saa |
+| krauncha | krown-chuh |
+| shoka | show-kuh |
+| shloka | shlow-kuh |
+| Brahma | Bruh-maa |
+| Narada | Naa-ruh-dah |
+| Rama (in sentence) | Raam |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -56,6 +64,14 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Baby (Devavrata): ivory swaddle with gold edge, soft golden glow.
 - Sage Vasishtha: saffron robe, white beard and topknot, wooden staff, calm closed eyes.
 - Vasus: eight four-pointed golden stars with glow.
+
+## Character designs (Ramayan set, used in Part 1; reuse these looks)
+- Valmiki: warm-brown skin, long white beard, white topknot (jata) with tilak, ochre bark-cloth (valkala) robe, gold sash, rudraksha mala, wooden staff.
+- Krauncha cranes: grey body, long pale neck, small red crown, brown beak; the pair shown singing together.
+- Hunter (nishada): dark silhouette only, crouched in bushes with bow; never shown in detail.
+- Brahma: four-faced (three visible), golden skin, white beards, gold crowns with maroon jewel, maroon robe with gold trim, four arms holding Vedas (book), kamandalu, mala and lotus; seated on a pink lotus with halo and light rays.
+- Narada: white robe, saffron sash, dark beard and topknot, holding a veena, standing on a cloud.
+- Ram (teaser): backlit silhouette, deep-blue skin, gold crown, tall bow, gold rim light. Full design to come in Part 2+.
 
 ## MAHABHARAT (40 parts)
 | # | Title | Scene | Hook | Cliffhanger | Status |
@@ -104,7 +120,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 ## RAMAYAN (Valmiki, 36 parts)
 | # | Title | Scene | Hook | Cliffhanger | Status |
 |---|---|---|---|---|---|
-| 1 | The Poet and the Bird | Valmiki sees the krauncha bird shot; first shloka | (O) The Ramayana begins with a hunter's arrow, and a poet's grief | Narada's story of a perfect man | [ ] |
+| 1 | The Poet and the Bird | Valmiki sees the krauncha bird shot; first shloka | (O) The Ramayana begins with a hunter's arrow, and a poet's grief | Narada's story of a perfect man | [x] 2026-12-14 |
 | 2 | A King Without Heirs | Dasharatha's yajna, payasam, four sons born | (C) Four princes born from one bowl of sweet rice | A sage asks for the eldest | [ ] |
 | 3 | Vishvamitra's Demand | Sage takes teenage Ram and Lakshman | (O) A king is asked to hand over his son to fight demons | Into the forest | [ ] |
 | 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [ ] |
