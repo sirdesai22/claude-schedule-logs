@@ -1,0 +1,1 @@
+2026-12-14 | Why You Do That | Why You Say "I'm Fine" When You're Not | Affect labeling, saying I'm fine | none | friend/mom/cashier asking how you are | You said "I'm fine" three times this week. Meant it once? | https://inf-tsukuyomi.vercel.app/scripts/145d651d-b74a-485f-9a9d-78a1ee0e8498
