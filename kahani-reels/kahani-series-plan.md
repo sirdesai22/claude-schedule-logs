@@ -1,0 +1,178 @@
+# Kahani.mx — Series Plan
+
+Rotation: MAHABHARAT → RAMAYAN → SHIVAJI MAHARAJ → repeat (one part per night).
+Queue after a story ends: Chanakya & Chandragupta Maurya, Samrat Ashoka, Maharana Pratap, Prithviraj Chauhan, Rani Lakshmibai.
+Sources: Vyasa's Mahabharata (critical edition order), Valmiki Ramayana, and for Shivaji Maharaj: Jadunath Sarkar (*Shivaji and His Times*), G.S. Sardesai, Setu Madhavrao Pagdi, Sabhasad Bakhar (legends marked as legends).
+Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ ] to do.
+
+## Pronunciation list (TTS text only; captions keep correct spelling)
+| Word | TTS respelling |
+|---|---|
+| Ganga | Gung-gaa |
+| Shantanu | Shaan-tuh-noo |
+| Hastinapur | Hus-tee-naa-poor |
+| Mahabharata / Mahabharat | Muh-haa-bhaa-ruh-tuh |
+| Vasus | Vuh-soos |
+| Vasishtha | Vuh-shisht-huh |
+| kahani.mx (CTA) | kuh-haa-nee dot M X |
+| Devavrata | Day-vuh-vruh-tuh |
+| Bhishma | Bheeshm |
+| Satyavati | Sut-yuh-vuh-tee |
+| Kurukshetra | Koo-roo-kshet-ruh |
+| Draupadi | Drow-puh-dee |
+| Yudhishthira | Yoo-dish-teer |
+| Arjuna | Ur-joo-nuh |
+| Bheem / Bhima | Bheem |
+| Duryodhana | Door-yo-dhun |
+| Krishna | Krish-nuh |
+| Karna | Kurr-nuh |
+| Dhritarashtra | Dhrit-uh-raash-truh |
+| Pandu | Paan-doo |
+| Kunti | Koon-tee |
+| Gandhari | Gaan-dhaa-ree |
+| Drona | Dro-nuh |
+| Ram / Rama | Raam |
+| Sita | See-taa |
+| Lakshman | Luck-shmun |
+| Hanuman | Huh-noo-maan |
+| Ravan / Ravana | Raa-vun |
+| Dasharatha | Duh-shuh-ruth |
+| Kaikeyi | Kai-kay-ee |
+| Ayodhya | Uh-yo-dhyaa |
+| Vishvamitra | Vish-vaa-mit-ruh |
+| Shivaji | Shi-vaa-jee |
+| Jijabai | Jee-jaa-bai |
+| Shahaji | Shaa-haa-jee |
+| Tanaji Malusare | Taa-naa-jee Maa-loo-suh-ray |
+| Raigad | Rai-gudd |
+| Pratapgad | Pruh-taap-gudd |
+| Sinhagad | Sing-huh-gudd |
+| swaraj | swuh-raaj |
+| dharma | dhur-muh |
+
+## Character designs (Mahabharat set, used in Part 1; reuse these looks)
+- Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
+- Ganga: graceful, pale aqua-white sari with teal pallu and gold border; teal veil while disguised; revealed form: small gold crown, golden halo, teal/makara wave motif below.
+- Baby (Devavrata): ivory swaddle with gold edge, soft golden glow.
+- Sage Vasishtha: saffron robe, white beard and topknot, wooden staff, calm closed eyes.
+- Vasus: eight four-pointed golden stars with glow.
+
+## MAHABHARAT (40 parts)
+| # | Title | Scene | Hook | Cliffhanger | Status |
+|---|---|---|---|---|---|
+| 1 | The River Queen's Promise | Ganga & Shantanu, seven sons given to the river, the eighth spared | (O) Seven times a queen carries her newborn son into the Ganga, and the king has sworn never to ask why | Ganga leaves with the eighth son | [x] 2026-12-14 |
+| 2 | The Prince Who Stopped a River | Shantanu finds young Devavrata holding back the Ganga with arrows; Ganga returns him | (C) A boy stops a whole river, with arrows | A father gets his son back, then falls in love again | [ ] |
+| 3 | Bhishma's Terrible Vow | Devavrata renounces throne and marriage for Satyavati's father | (O) A crown prince gives up his throne and his right to ever marry, in one sentence | The gods shower flowers: "Bhishma!" | [ ] |
+| 4 | The Gift of Chosen Death | Shantanu grants Bhishma ichha-mrityu | (C) Bhishma could choose the exact day he would die | Hastinapur's throne grows empty | [ ] |
+| 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [ ] |
+| 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [ ] |
+| 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (C) Three princes, one father, and one is born blind because his mother shut her eyes | Who will be king? | [ ] |
+| 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (O) A princess meets her husband and blindfolds herself forever | Her sons will be a hundred | [ ] |
+| 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [ ] |
+| 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow at a deer cost a king his children | Kunti's mantra returns | [ ] |
+| 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (C) Five brothers, each with a god for a father | Pandu dies; Madri follows | [ ] |
+| 12 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (C) One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [ ] |
+| 13 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [ ] |
+| 14 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [ ] |
+| 15 | The Eye of the Bird | Drona's archery test | (C) Every prince sees the tree; one sees only the eye | Drona promises Arjuna no equal | [ ] |
+| 16 | Ekalavya's Thumb | Ekalavya, the clay Drona and the guru-dakshina | (O) A teacher asks for a student's thumb, and gets it | A promise kept, at a terrible price | [ ] |
+| 17 | The Uninvited Champion | Karna at the tournament; made king of Anga | (O) A stranger matches Arjuna shot for shot, then is mocked for his birth | Duryodhana gains a friend for life | [ ] |
+| 18 | The House of Lac | Varanavata palace built to burn | (C) A palace built to burn | The Pandavas escape through a tunnel | [ ] |
+| 19 | Bhima and Hidimba | Forest, Hidimba and Ghatotkacha | (O) A rakshasi sent to kill Bhima falls in love with him | A son is born who will matter at Kurukshetra | [ ] |
+| 20 | Bakasura | Ekachakra village and the demon's cart of food | (C) A village sends one person a week to be eaten, and Bhima volunteers | News of Drupada's swayamvara | [ ] |
+| 21 | The Fish in the Ceiling | Draupadi's swayamvara, Arjuna's shot | (C) Hit a spinning fish, looking only at its reflection | "Share equally what you brought" | [ ] |
+| 22 | Five Husbands | Kunti's words; Draupadi weds five brothers | (O) A mother says "share it" before seeing it's a bride | Krishna meets the Pandavas | [ ] |
+| 23 | Khandava Forest | Arjuna and Krishna help Agni; Gandiva given | (C) Arjuna gets his bow from the god of fire | Maya builds a palace | [ ] |
+| 24 | Indraprastha | Maya Sabha; Duryodhana falls into the water | (O) A prince steps on a floor, and it's water | Humiliation turns to a plan | [ ] |
+| 25 | Rajasuya and Shishupala | Krishna's hundred forgivenesses | (C) Krishna promised to forgive one man exactly a hundred insults | The Sudarshana flies | [ ] |
+| 26 | The Loaded Dice | Shakuni invites Yudhishthira | (C) The dice obey only one player | Yudhishthira stakes everything | [ ] |
+| 27 | The Unending Sari | Draupadi in the hall, Krishna's grace | (O) A queen is dragged into court, and her sari won't end | Bhima's vow | [ ] |
+| 28 | Thirteen Years | The second game; exile terms | (C) Lose, and hide for a year; get caught and it restarts | Into the forest | [ ] |
+| 29 | Akshaya Patra | Surya's vessel; Durvasa's visit | (C) A bowl that never runs out, until one grain of rice saves them | Arjuna seeks divine weapons | [ ] |
+| 30 | Kirata | Arjuna fights a hunter, who is Shiva | (O) Arjuna loses a fight, to a hunter | The Pashupata weapon | [ ] |
+| 31 | The Yaksha's Questions | Poisoned lake, Yudhishthira's answers | (O) Four brothers drop dead drinking water | Dharma reveals himself | [ ] |
+| 32 | Hidden in Virata | Year of disguise; Arjuna as Brihannala | (C) The world's greatest archer spends a year as a dance teacher | Kichaka eyes Sairandhri | [ ] |
+| 33 | Uttara's Charioteer | Cattle raid; Arjuna revealed | (O) A dance teacher drives a chariot into a whole army | The year is over. Or is it? | [ ] |
+| 34 | Krishna the Messenger | Peace mission, five villages refused, Vishvarupa | (C) The war could have been avoided for five villages | Armies gather | [ ] |
+| 35 | Krishna and Karna | Krishna reveals Karna's birth; Kunti's request | (O) Karna learns the Pandavas are his brothers, days before war | He keeps his word to Duryodhana | [ ] |
+| 36 | The Song on the Battlefield | Arjuna lays down Gandiva; the Gita begins | (O) The greatest warrior drops his bow before the first arrow | Krishna's answer | [ ] |
+| 37 | Bhishma's Bed of Arrows | Shikhandi, Arjuna, the fall | (C) He falls, and chooses not to die | He waits for the sun to turn | [ ] |
+| 38 | Abhimanyu's Chakravyuha | The formation he could enter but not exit | (C) He learned to break in before he was born, never how to get out | Arjuna's vow | [ ] |
+| 39 | The Chariot Wheel | Karna's last day | (O) The wheel sinks, the mantra fails, the curse lands | Duryodhana alone | [ ] |
+| 40 | The Last Duel and After | Bhima vs Duryodhana, Gandhari's curse, Bhishma's teachings, peace | (C) The war is won, and the winners weep | The end | [ ] |
+
+## RAMAYAN (Valmiki, 36 parts)
+| # | Title | Scene | Hook | Cliffhanger | Status |
+|---|---|---|---|---|---|
+| 1 | The Poet and the Bird | Valmiki sees the krauncha bird shot; first shloka | (O) The Ramayana begins with a hunter's arrow, and a poet's grief | Narada's story of a perfect man | [ ] |
+| 2 | A King Without Heirs | Dasharatha's yajna, payasam, four sons born | (C) Four princes born from one bowl of sweet rice | A sage asks for the eldest | [ ] |
+| 3 | Vishvamitra's Demand | Sage takes teenage Ram and Lakshman | (O) A king is asked to hand over his son to fight demons | Into the forest | [ ] |
+| 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [ ] |
+| 5 | Ahalya | The stone-still woman freed | (C) A woman waits years unseen, freed by a visitor's touch of feet | Mithila awaits | [ ] |
+| 6 | Shiva's Bow | Sita's swayamvara, the bow breaks | (O) Kings can't even lift it; Ram breaks it | Parashurama arrives furious | [ ] |
+| 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) The axe-sage who destroyed kings blocks the wedding road | Ayodhya plans a coronation | [ ] |
+| 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) One maid's words change a kingdom | Two old boons | [ ] |
+| 9 | Two Boons | Kaikeyi's demands | (O) The night before his crowning, a king is asked to exile his son | Ram smiles | [ ] |
+| 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Lakshman leaves his wife to guard a brother | Dasharatha's last breath | [ ] |
+| 11 | Shravana's Curse | Dasharatha remembers his old sin | (C) An old curse ends a king's life | Bharata returns | [ ] |
+| 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (O) A brother is offered the throne and refuses it | Deeper into the forest | [ ] |
+| 13 | Panchavati | Life in the forest; Shurpanakha | (O) A princess of Lanka proposes, then attacks | Her brother hears | [ ] |
+| 14 | The Golden Deer | Maricha's disguise | (C) A deer too beautiful to be real | "Ha Lakshmana!" | [ ] |
+| 15 | The Mendicant | Ravan as holy man | (O) Ravan comes not as a demon but as a holy man asking for alms | Sita is taken | [ ] |
+| 16 | Jatayu | The old vulture fights | (C) The first to fight Ravan is an old bird | Jatayu's last words | [ ] |
+| 17 | Shabari's Berries | Shabari's long wait | (C) She waited a lifetime for one visitor | Go to Rishyamuka | [ ] |
+| 18 | Hanuman Meets Ram | Hanuman in disguise | (O) Hanuman meets Ram while pretending to be a sage | An alliance is made | [ ] |
+| 19 | Vali and Sugriva | Two brothers, a kingdom, a cave | (C) Two brothers so alike Ram can't tell them apart | One arrow from behind a tree | [ ] |
+| 20 | The Search Begins | Monsoon passes; armies fan out | (C) The whole world is searched in a month | Sampati sees Lanka | [ ] |
+| 21 | Hanuman Forgets | The curse of forgotten power; Jambavan reminds | (C) Hanuman forgot his own powers, because of a curse | He grows | [ ] |
+| 22 | The Leap | Crossing the ocean; Surasa, Simhika | (O) Mid-air over the ocean, a giant mouth opens | Lanka at night | [ ] |
+| 23 | Ashoka Vatika | Hanuman finds Sita, gives the ring | (O) A monkey in a tree whispers Ram's name | Hanuman lets himself be caught | [ ] |
+| 24 | Lanka Burns | Tail set on fire | (C) They set his tail on fire; that was their mistake | Back with the chudamani | [ ] |
+| 25 | Vibhishana Crosses Over | Ravan's brother joins Ram | (O) Ravan's own brother walks into Ram's camp | The ocean won't part | [ ] |
+| 26 | Ram Setu | Building the bridge, Nala | (C) An army builds a bridge across the ocean | Lanka's walls | [ ] |
+| 27 | Angada's Foot | Peace envoy in Ravan's court | (O) Not one warrior can lift a young envoy's foot | War | [ ] |
+| 28 | The Serpent Arrows | Indrajit binds Ram and Lakshman; Garuda | (O) Ram and Lakshman fall, bound by snakes | Garuda arrives | [ ] |
+| 29 | Kumbhakarna Wakes | The giant woken | (C) It takes an army to wake him | He marches | [ ] |
+| 30 | Sanjeevani | Lakshman struck; Hanuman lifts a mountain | (C) He couldn't find the herb, so he brought the mountain | Before sunrise | [ ] |
+| 31 | Indrajit's Last Battle | Lakshman vs Indrajit | (C) The one who beat Indra, finally faced | Ravan alone | [ ] |
+| 32 | Ten Heads | Ram vs Ravan, heads that grow back | (O) Ram cuts the head, and it grows back | Vibhishana's secret | [ ] |
+| 33 | The Brahmastra | Ravan's fall | (C) One arrow, a secret, and the end of an age | Sita's trial | [ ] |
+| 34 | Agni Pariksha | Sita and fire (Valmiki's telling) | (O) Sita steps into fire, and Agni himself steps out | Pushpaka home | [ ] |
+| 35 | Return to Ayodhya | Bharata, the lamps, coronation | (C) A brother kept a throne warm for 14 years | Ram Rajya | [ ] |
+| 36 | Ram Rajya | Coronation and legacy (Uttara optional later) | (C) What made a kingdom a byword for justice | The end | [ ] |
+
+## SHIVAJI MAHARAJ (32 parts, documented history; legends marked)
+| # | Title | Scene | Hook | Cliffhanger | Status |
+|---|---|---|---|---|---|
+| 1 | Born at Shivneri | Birth 1630 at Shivneri fort; Shahaji serving Deccan sultanates | (C) He was born inside a fort, and would build an empire of them | Jijabai takes him to Pune | [ ] |
+| 2 | Pune in Ruins | Jijabai rebuilds Pune, Dadoji Konddev | (O) A boy watches a ploughed-over town come back to life | The Mavla friends | [ ] |
+| 3 | Stories of Jijabai | Upbringing, epics, justice | (C) His first teacher was his mother | The oath (legend: Rohideshwar) | [ ] |
+| 4 | Torna | 16-year-old takes Torna (1646) | (O) A teenager walks into a fort and takes it | (Legend) treasure found | [ ] |
+| 5 | Rajgad | Building the first capital | (C) He built a capital on a mountaintop | Bijapur notices | [ ] |
+| 6 | Shahaji Arrested | Bijapur arrests his father (1648) | (O) To stop the son, they jail the father | Diplomacy frees him | [ ] |
+| 7 | Javli | Taking the Javli valley (1656) | (C) The forest gate to the Konkan | Pratapgad rises | [ ] |
+| 8 | Afzal Khan Marches | Bijapur sends its general (1659) | (C) A giant army comes for a man in the hills | The tent meeting is set | [ ] |
+| 9 | The Embrace at Pratapgad | Meeting, the clash, the wagh-nakh | (O) Afzal Khan pulls him into an embrace, and a blade comes out | The ambush below | [ ] |
+| 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (C) Trapped in monsoon rain for months | A night escape | [ ] |
+| 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire | [ ] |
+| 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) The enemy moves into his boyhood house | The wedding procession trick | [ ] |
+| 13 | The Night Raid | Lal Mahal raid (1663) | (O) At midnight, a few hundred men walk into a camp of thousands | Fingers lost, pride lost | [ ] |
+| 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [ ] |
+| 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [ ] |
+| 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [ ] |
+| 17 | Insult in Agra | The court of Aurangzeb (1666) | (O) Placed among lesser nobles, he walks out of the emperor's court | House arrest | [ ] |
+| 18 | The Escape from Agra | Sweet baskets (as tradition records) | (C) An empire guards him, and he vanishes | The long road home | [ ] |
+| 19 | Coming Home | Disguised journey, Sambhaji hidden | (C) The road home took months in disguise | Taking forts back | [ ] |
+| 20 | Sinhagad | Tanaji Malusare's night climb (1670) | (O) Warriors climb a cliff at night (legend: with a monitor lizard) | "Gad aala, pan sinha gela" | [ ] |
+| 21 | Second Surat | 1670 raid | (C) He came back | The navy | [ ] |
+| 22 | The Navy | Sindhudurg, Kolaba, sea power | (C) A hill king builds a navy | Coronation planned | [ ] |
+| 23 | Coronation at Raigad | 6 June 1674, Chhatrapati | (C) A king crowned with gold and water from seven rivers | Jijabai dies days later | [ ] |
+| 24 | Ashta Pradhan | Council of eight ministers | (C) He ran a kingdom with a cabinet of eight | Southern campaign | [ ] |
+| 25 | March South | Golconda alliance (1677) | (C) A thousand km south, to his brother | Jinji | [ ] |
+| 26 | Jinji and Vellore | Southern forts | (C) His empire reached the far south | Brothers meet | [ ] |
+| 27 | Administration | Revenue, no jagirs, forts | (C) Why soldiers were paid in cash | Sambhaji's rift | [ ] |
+| 28 | Sambhaji's Defection | 1678 episode | (O) His own son crosses to the other side | Return | [ ] |
+| 29 | Religious Tolerance | Treatment of all faiths (documented sources) | (C) Records show his rules on places of worship | Final years | [ ] |
+| 30 | Last Days | Death at Raigad, April 1680 | (C) He left 300 forts and an idea | The legacy | [ ] |
+| 31 | The Forts Today | Legacy, UNESCO forts (2025) | (C) Twelve of his forts became world heritage | Swaraj idea | [ ] |
+| 32 | Swaraj | Legacy summary | (C) Swaraj meant self-rule | The end | [ ] |
