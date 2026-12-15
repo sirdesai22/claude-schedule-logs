@@ -16,6 +16,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Vasishtha | Vuh-shisht-huh |
 | kahani.mx (CTA) | kuh-haa-nee dot M X |
 | Devavrata | Day-vuh-vruh-tuh |
+| Parashurama | Puh-ruh-shoo-raam |
+| Vedas | Vay-duz |
+| yuvaraj | yoo-vuh-raaj |
 | Bhishma | Bheeshm |
 | Satyavati | Sut-yuh-vuh-tee |
 | Kurukshetra | Koo-roo-kshet-ruh |
@@ -72,6 +75,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Baby (Devavrata): ivory swaddle with gold edge, soft golden glow.
 - Sage Vasishtha: saffron robe, white beard and topknot, wooden staff, calm closed eyes.
 - Vasus: eight four-pointed golden stars with glow.
+- Young Devavrata (added Part 2): slim youth, warm-brown skin, no beard, small gold mukut with maroon jewel, saffron tilak, saffron dhoti with gold hem, maroon sash and diagonal angavastram, gold necklace, maroon quiver with gold-tipped arrows on back, tall brown bow. Poses: drawing the bow / standing with bow.
+- Shantanu (Part 2 poses): same design; also arms-out calling, walking, hand-extended blessing; ink silhouette version for dusk scenes.
+- Parashurama (added Part 2): muscular, dark beard, black jata topknot, white tilak, rudraksha mala, deer-skin-brown dhoti, axe (parashu) with steel blade over right shoulder.
+- Sage Vasishtha (Part 2): saffron robe, white beard, white topknot, rudraksha mala, tall wooden staff, eyes closed (same as Part 1).
+- Ganga revealed (Part 2): aqua-white sari, teal pallu with gold edge, long black hair, small gold crown with teal jewel, golden halo, wave hem.
+- Satyavati (teaser, Part 2): ink silhouette at dusk in a small ferry boat with an oar on the Yamuna. Full design in Part 3.
 
 ## Character designs (Ramayan set, used in Part 1; reuse these looks)
 - Valmiki: warm-brown skin, long white beard, white topknot (jata) with tilak, ochre bark-cloth (valkala) robe, gold sash, rudraksha mala, wooden staff.
@@ -93,7 +102,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | # | Title | Scene | Hook | Cliffhanger | Status |
 |---|---|---|---|---|---|
 | 1 | The River Queen's Promise | Ganga & Shantanu, seven sons given to the river, the eighth spared | (O) Seven times a queen carries her newborn son into the Ganga, and the king has sworn never to ask why | Ganga leaves with the eighth son | [x] 2026-12-14 |
-| 2 | The Prince Who Stopped a River | Shantanu finds young Devavrata holding back the Ganga with arrows; Ganga returns him | (C) A boy stops a whole river, with arrows | A father gets his son back, then falls in love again | [ ] |
+| 2 | The Prince Who Stopped a River | Shantanu finds young Devavrata holding back the Ganga with arrows; Ganga returns him | (C) A boy stops a whole river, with arrows | A father gets his son back, then falls in love again | [x] 2026-12-15 |
 | 3 | Bhishma's Terrible Vow | Devavrata renounces throne and marriage for Satyavati's father | (O) A crown prince gives up his throne and his right to ever marry, in one sentence | The gods shower flowers: "Bhishma!" | [ ] |
 | 4 | The Gift of Chosen Death | Shantanu grants Bhishma ichha-mrityu | (C) Bhishma could choose the exact day he would die | Hastinapur's throne grows empty | [ ] |
 | 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [ ] |
