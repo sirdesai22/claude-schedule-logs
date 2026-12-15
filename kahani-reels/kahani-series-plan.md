@@ -57,6 +57,14 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Brahma | Bruh-maa |
 | Narada | Naa-ruh-dah |
 | Rama (in sentence) | Raam |
+| Shahaji Bhosale | Shaa-haa-jee Bho-suh-lay |
+| Shivneri | Shiv-nay-ree |
+| Junnar | Joon-nur |
+| Shivai (goddess) | Shi-vaa-ee |
+| Deccan | Dekkan |
+| Maratha | Muh-raa-thaa |
+| Pune | Poo-nay |
+| 1630 (year) | Sixteen thirty |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -72,6 +80,14 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Brahma: four-faced (three visible), golden skin, white beards, gold crowns with maroon jewel, maroon robe with gold trim, four arms holding Vedas (book), kamandalu, mala and lotus; seated on a pink lotus with halo and light rays.
 - Narada: white robe, saffron sash, dark beard and topknot, holding a veena, standing on a cloud.
 - Ram (teaser): backlit silhouette, deep-blue skin, gold crown, tall bow, gold rim light. Full design to come in Part 2+.
+
+## Character designs (Shivaji Maharaj set, used in Part 1; reuse these looks)
+- Shivaji Maharaj (adult): warm-brown skin, dark pointed beard + curled moustache, saffron pagdi with gold bands, pearl string, maroon jewel and white kalgi plume; pearl earrings; ivory angarkha with gold trim, saffron sash (kamarband), ivory churidar, maroon mojari; curved talwar with gold hilt and maroon grip; maroon sheath at left hip. Variants: sword down / sword raised.
+- Jijabai: warm-brown skin, deep-maroon saree with gold border, green pallu with gold edge draped over the head, red bindi, gold nath and necklace, gold bangles; calm, dignified. Variant: cradling baby Shivaji.
+- Baby Shivaji: ivory swaddle with gold edge, soft golden glow, sleeping face.
+- Shahaji Bhosale: grey-brown beard, maroon pagdi with gold bands, ivory angarkha, maroon sash, on a brown horse with maroon saddle cloth, sword raised.
+- Forts: tan stone walls with crenellations and two round bastions, saffron flag; gold-tinted versions on ink for explainers. Shivneri shown as a tall cliff with the fort on top, Junnar lights below. Shivai Devi temple: tan shikhara, saffron flag, lamp glow.
+- Rendering: all art drawn as SVG (ink outlines #1A0F0A, 6px), rasterized with Playwright Chromium, composited in Pillow.
 
 ## MAHABHARAT (40 parts)
 | # | Title | Scene | Hook | Cliffhanger | Status |
@@ -160,7 +176,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 ## SHIVAJI MAHARAJ (32 parts, documented history; legends marked)
 | # | Title | Scene | Hook | Cliffhanger | Status |
 |---|---|---|---|---|---|
-| 1 | Born at Shivneri | Birth 1630 at Shivneri fort; Shahaji serving Deccan sultanates | (C) He was born inside a fort, and would build an empire of them | Jijabai takes him to Pune | [ ] |
+| 1 | Born at Shivneri | Birth 1630 at Shivneri fort; Shahaji serving Deccan sultanates | (C) He was born inside a fort, and would build an empire of them | Jijabai takes him to Pune | [x] 2026-12-15 |
 | 2 | Pune in Ruins | Jijabai rebuilds Pune, Dadoji Konddev | (O) A boy watches a ploughed-over town come back to life | The Mavla friends | [ ] |
 | 3 | Stories of Jijabai | Upbringing, epics, justice | (C) His first teacher was his mother | The oath (legend: Rohideshwar) | [ ] |
 | 4 | Torna | 16-year-old takes Torna (1646) | (O) A teenager walks into a fort and takes it | (Legend) treasure found | [ ] |
