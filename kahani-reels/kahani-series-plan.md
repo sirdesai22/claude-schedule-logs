@@ -68,6 +68,16 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Maratha | Muh-raa-thaa |
 | Pune | Poo-nay |
 | 1630 (year) | Sixteen thirty |
+| Ramayana (in sentence) | Raa-maa-yun |
+| Rishyashringa | Rish-yuh-shring-guh |
+| yajna | yug-nyuh |
+| payasam | Paa-yuh-sum |
+| Kausalya | Kow-sull-yaa |
+| Sumitra | Soo-mit-raa |
+| Bharata | Bhuh-rut |
+| Lakshmana | Luck-shmun |
+| Shatrughna | Shuh-troo-ghun |
+| Vishnu | Vish-noo |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -89,6 +99,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Brahma: four-faced (three visible), golden skin, white beards, gold crowns with maroon jewel, maroon robe with gold trim, four arms holding Vedas (book), kamandalu, mala and lotus; seated on a pink lotus with halo and light rays.
 - Narada: white robe, saffron sash, dark beard and topknot, holding a veena, standing on a cloud.
 - Ram (teaser): backlit silhouette, deep-blue skin, gold crown, tall bow, gold rim light. Full design to come in Part 2+.
+- Dasharatha (added Part 2): warm-brown skin, white/silver beard and hair, gold mukut with maroon jewel, saffron tilak, saffron upper robe with maroon diagonal sash, ivory dhoti with gold hem, gold necklace and earrings. Poses: seated on gold-and-maroon throne (sad, head tilted), standing with folded hands.
+- Rishyashringa (added Part 2): dark beard and black topknot, white tilak, ochre robe with light-ochre sash, rudraksha mala, offering ghee with a wooden ladle into a brick vedi (fire altar).
+- Divine being from the fire (Part 2): golden skin, eyes closed, gold mukut, red robe with gold sash, golden halo and light rays, holding a gold vessel with silver dome lid (payasam).
+- Queens (Part 2): Kausalya ivory sari with gold pallu and maroon border; Kaikeyi maroon sari with saffron pallu; Sumitra deep-green sari with light-green pallu; pallu over the head, red bindi.
+- Four boys (Part 2): Rama blue skin + saffron robe; Lakshmana light skin + maroon; Bharata darker brown + green; Shatrughna light skin + blue; all small gold mukut and a tall bow.
+- Vishvamitra (teaser Part 2): ink silhouette with topknot, beard and tall staff, backlit in a golden palace doorway. Full design in Part 3.
 
 ## Character designs (Shivaji Maharaj set, used in Part 1; reuse these looks)
 - Shivaji Maharaj (adult): warm-brown skin, dark pointed beard + curled moustache, saffron pagdi with gold bands, pearl string, maroon jewel and white kalgi plume; pearl earrings; ivory angarkha with gold trim, saffron sash (kamarband), ivory churidar, maroon mojari; curved talwar with gold hilt and maroon grip; maroon sheath at left hip. Variants: sword down / sword raised.
@@ -146,7 +162,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | # | Title | Scene | Hook | Cliffhanger | Status |
 |---|---|---|---|---|---|
 | 1 | The Poet and the Bird | Valmiki sees the krauncha bird shot; first shloka | (O) The Ramayana begins with a hunter's arrow, and a poet's grief | Narada's story of a perfect man | [x] 2026-12-14 |
-| 2 | A King Without Heirs | Dasharatha's yajna, payasam, four sons born | (C) Four princes born from one bowl of sweet rice | A sage asks for the eldest | [ ] |
+| 2 | A King Without Heirs | Dasharatha's yajna, payasam, four sons born | (C) Four princes born from one bowl of sweet rice | A sage asks for the eldest | [x] 2026-12-15 |
 | 3 | Vishvamitra's Demand | Sage takes teenage Ram and Lakshman | (O) A king is asked to hand over his son to fight demons | Into the forest | [ ] |
 | 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [ ] |
 | 5 | Ahalya | The stone-still woman freed | (C) A woman waits years unseen, freed by a visitor's touch of feet | Mithila awaits | [ ] |
