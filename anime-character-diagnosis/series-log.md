@@ -8,3 +8,4 @@ EP | Date | Character | Anime | Traits | Hook variant | CTA variant | Next tease
 05 | unknown | Vegeta | Dragon Ball Z | drive, always second | "Tell me your favourite is X without telling me…" | comment one word ("prince") | Nami | Drive doc "EP05 - Vegeta" (backfilled from episode doc)
 06 | unknown | Nami | One Piece | hustle, carrying it alone | "X fans, this one's going to hurt a little." | comment favourite character | Itachi | Drive doc "EP06 - Nami" (backfilled from episode doc)
 07 | 2026-12-14 | Itachi | Naruto Shippuden | quiet love, expectations | "If you love X, I need to talk to you." | send to friend | Frieren | https://inf-tsukuyomi.vercel.app/scripts/01d135d5-b3e5-469b-b8ac-59a9ad97acea
+08 | 2026-12-15 | Frieren | Sousou no Frieren | patience, late love | "Tell me your favourite is X without telling me…" | comment one word ("time") | Light | https://inf-tsukuyomi.vercel.app/scripts/3e7d8be4-3e03-4271-86fd-041bf8e86e60
