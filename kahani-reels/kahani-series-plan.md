@@ -81,6 +81,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Dadoji Konddev | Daa-do-jee Kond-dev |
 | jagir | jaa-geer |
 | Lal Mahal | Laal Muh-hull |
+| Yamuna | Yuh-moo-naa |
+| brahmacharya | bruh-muh-char-yuh |
+| Bhishma (exclaimed) | Bheeshm |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -93,7 +96,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Parashurama (added Part 2): muscular, dark beard, black jata topknot, white tilak, rudraksha mala, deer-skin-brown dhoti, axe (parashu) with steel blade over right shoulder.
 - Sage Vasishtha (Part 2): saffron robe, white beard, white topknot, rudraksha mala, tall wooden staff, eyes closed (same as Part 1).
 - Ganga revealed (Part 2): aqua-white sari, teal pallu with gold edge, long black hair, small gold crown with teal jewel, golden halo, wave hem.
-- Satyavati (teaser, Part 2): ink silhouette at dusk in a small ferry boat with an oar on the Yamuna. Full design in Part 3.
+- Satyavati (teaser, Part 2): ink silhouette at dusk in a small ferry boat with an oar on the Yamuna.
+- Satyavati (full design, Part 3): darker warm-brown skin, black hair in a side bun with white jasmine, red bindi, deep-teal sari with saffron border and pallu over the left shoulder, maroon blouse sleeve, red bangles, gold earrings; rowing pose with a brown oar in a brown ferry boat with gold trim.
+- Fisher chief (Satyavati's father, added Part 3): grey-white beard and moustache, white wrapped turban, ochre-tan dhoti, brown shawl/sash, a fishing net over the left shoulder. Poses: one finger raised (the condition), palm open (asking).
+- Devavrata (Part 3 poses): offering his small gold mukut in both hands; right hand raised for the vow; palms joined (namaste) under falling petals.
+- Shantanu (Part 3 poses): seated on maroon-and-gold throne, head bowed, sad; standing with right hand extended, a golden glow in the palm (teaser for the boon).
+- Elders: ink silhouettes. Devas showering flowers: glowing gold silhouettes on clouds with halos, arms raised, no faces (reverent).
 
 ## Character designs (Ramayan set, used in Part 1; reuse these looks)
 - Valmiki: warm-brown skin, long white beard, white topknot (jata) with tilak, ochre bark-cloth (valkala) robe, gold sash, rudraksha mala, wooden staff.
@@ -128,7 +136,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 |---|---|---|---|---|---|
 | 1 | The River Queen's Promise | Ganga & Shantanu, seven sons given to the river, the eighth spared | (O) Seven times a queen carries her newborn son into the Ganga, and the king has sworn never to ask why | Ganga leaves with the eighth son | [x] 2026-12-14 |
 | 2 | The Prince Who Stopped a River | Shantanu finds young Devavrata holding back the Ganga with arrows; Ganga returns him | (C) A boy stops a whole river, with arrows | A father gets his son back, then falls in love again | [x] 2026-12-15 |
-| 3 | Bhishma's Terrible Vow | Devavrata renounces throne and marriage for Satyavati's father | (O) A crown prince gives up his throne and his right to ever marry, in one sentence | The gods shower flowers: "Bhishma!" | [ ] |
+| 3 | Bhishma's Terrible Vow | Devavrata renounces throne and marriage for Satyavati's father | (O) A crown prince gives up his throne and his right to ever marry, in one sentence | The gods shower flowers: "Bhishma!" | [x] 2026-12-16 |
 | 4 | The Gift of Chosen Death | Shantanu grants Bhishma ichha-mrityu | (C) Bhishma could choose the exact day he would die | Hastinapur's throne grows empty | [ ] |
 | 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [ ] |
 | 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [ ] |
