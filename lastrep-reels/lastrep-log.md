@@ -64,3 +64,25 @@
 - File: lastrep-2026-12-16-scale-panic-creatine.mp4
 - Tsukuyomi: post 96bf7860-296b-453a-9857-53739128e108, status queued, publish_at 2026-12-17T10:04:22Z, account last.repclub
 - Engine/cast: rebuilt v3 (Bunty front rig, Brain/Quads/Stomach rigs, bathroom set rain+golden, warehouse set, phone POV, save card); Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-16 — run 4
+- Pillar: 4 MYTH CHECK (next: 5 WORKOUT)
+- Topic: spot reduction — crunches don't burn the fat on top of the abs; fat loss is whole-body
+- Situation: Bunty grinding a "100 crunch challenge" in his hostel room at night after seeing a fire-emoji video; Brain orders Abs to "delete the belly fat"
+- Hook: BRAIN "Abs. Urgent task. Delete the belly fat." (pattern: manager gives an impossible task to the wrong employee)
+- Best joke: STOMACH "Made you stronger... Not smaller." (music stops, cricket) / "Two packs of noodles." ABS "As a reward. For the abs."
+- Last line: ABS "Follow last rep club. Different department." (callback to "That's not my department!")
+- Main claim: on average, training one body part doesn't reduce fat at that spot (13 studies, 1,158 people, pooled ES -0.03); ab training improves ab endurance but did not reduce belly fat in a small 6-week trial
+- Sources (abstracts/records via web search only; hummov, nsca, theconversation hosts blocked by session network):
+  - Ramirez-Campillo et al. 2022, Human Movement 23(3), meta-analysis — https://doi.org/10.5114/HM.2022.110373
+  - Vispute et al. 2011, J Strength Cond Res 25(9):2559–2564 — https://doi.org/10.1519/JSC.0b013e3181fb4a46
+  - Kostek et al. 2007, Med Sci Sports Exerc 39(7):1177–1185 — https://pubmed.ncbi.nlm.nih.gov/17596787/
+  - Kordi et al. 2015, J Manipulative Physiol Ther (diet ± ab training) — https://pubmed.ncbi.nlm.nih.gov/25766455/
+- Characters (speaking): Brain (bm_george), Abs (am_puck), Stomach (am_onyx); silent: Bunty
+- Setting/weather: hostel room, clear moonlit night + city lights → canteen inside body (warm orange) → phone POV → UI panel → time card → same room, golden morning → cream save card
+- Shot types: A (room + belly cutaway + rep counter), D (red card / green card), F (canteen fat-stores map, deliveries board), B (phone POV), C (UI bars), G (save card)
+- Visual jokes: "ABS BY JAN 1!" sticky → "FOOD PLAN +", "FAT RELEASE: WHOLE BODY / NO SPECIALS" sign, noodle cups on desk, "VEG 0 / TIFFIN: TOMORROW" board, BOSS mug
+- Duration: 53.0 s, 1080x1920, 30 fps, -14.1 LUFS, -1.24 dBTP, 95 words (1.79 w/s)
+- File: lastrep-2026-12-16-crunches-vs-belly-fat.mp4
+- Tsukuyomi: post 85c8c9a5-9af4-41c4-ad97-115313664d0f, status queued, publish_at 2026-12-17T15:15:33Z, account last.repclub
+- Engine/cast: rebuilt v4 (Bunty crunch rig, Abs/Brain/Stomach rigs, hostel room night+morning, canteen set, phone POV, cards, UI bars, save card); Claude files not reachable from the cloud session, so not saved there
