@@ -87,6 +87,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | rakshasas | raak-shuh-suz |
 | Sarayu | Suh-ruh-yoo |
 | Vishvamitra (Ramayan) | Vish-vaa-mit-ruh |
+| Pandavas | Paan-duh-vuz |
+| Maval | Maa-vul |
+| Mavlas | Maav-luz |
+| Rohideshwar | Ro-hee-day-shwur |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -138,6 +142,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Jijabai (Part 2 poses): riding (on brown horse with maroon saddle cloth), determined close-up with hands at sides; same costume.
 - Lal Mahal: red-brick wada, darker upper storey with gold arched windows, big dark arched gate with gold rim, saffron flag.
 - Mavla boys: dark silhouettes with tall sticks on a ridge at dusk (full design in Part 3).
+- Mavla boys (full design, Part 3): darker warm-brown skin, small wrapped turban (mundase) with a hanging tail in ochre / maroon / olive / tan / rust, ivory bandi vest, cream short dhoti with a coloured waist cloth matching the turban, bare legs, tall brown lathi stick in the right hand; walking pose with leg swing. Dusk version: ink silhouettes raising arms for the oath.
+- Young Shivaji (Part 3 poses): sitting cross-legged by a diya at night; standing with talwar swinging (sword practice); walking with the Mavlas.
+- Jijabai (Part 3 poses): seated storytelling with right-hand gesture; seated with hand on son's head; same costume.
+- Rama vision (Part 3, inside Jijabai's story): deep-blue silhouette with gold rim, gold crown, halo ring, gold sash, tall bow; Pandavas as five ink silhouettes with gold rims and crowns (bow, mace, spear, swords) on a gold sky with rays.
+- Rohideshwar temple (Part 3): small stone shikhara temple on a hilltop at dusk, saffron flag rising, lamp glowing in the doorway; shown with a "LEGEND" tag.
+- Rendering (Part 3): same SVG-in-HTML + Playwright Chromium frame capture (4 parallel pages) + ffmpeg; SFX from earshot catalogue; raga score synthesized in numpy (Yaman, tanpura drone, tabla theka, dhol build).
 - Ruined Pune (1630): charred houses, smoke columns, flames, donkey-plough silhouettes with soldiers (silhouettes only).
 - Rendering: all art drawn as SVG (ink outlines #1A0F0A, 6px), rasterized with Playwright Chromium, composited in Pillow.
 
@@ -230,7 +240,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 |---|---|---|---|---|---|
 | 1 | Born at Shivneri | Birth 1630 at Shivneri fort; Shahaji serving Deccan sultanates | (C) He was born inside a fort, and would build an empire of them | Jijabai takes him to Pune | [x] 2026-12-15 |
 | 2 | Pune in Ruins | Jijabai rebuilds Pune, Dadoji Konddev | (O) A boy watches a ploughed-over town come back to life | The Mavla friends | [x] 2026-12-15 |
-| 3 | Stories of Jijabai | Upbringing, epics, justice | (C) His first teacher was his mother | The oath (legend: Rohideshwar) | [ ] |
+| 3 | Stories of Jijabai | Upbringing, epics, justice | (C) His first teacher was his mother | The oath (legend: Rohideshwar) | [x] 2026-12-16 |
 | 4 | Torna | 16-year-old takes Torna (1646) | (O) A teenager walks into a fort and takes it | (Legend) treasure found | [ ] |
 | 5 | Rajgad | Building the first capital | (C) He built a capital on a mountaintop | Bijapur notices | [ ] |
 | 6 | Shahaji Arrested | Bijapur arrests his father (1648) | (O) To stop the son, they jail the father | Diplomacy frees him | [ ] |
