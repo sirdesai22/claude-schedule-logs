@@ -84,6 +84,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Yamuna | Yuh-moo-naa |
 | brahmacharya | bruh-muh-char-yuh |
 | Bhishma (exclaimed) | Bheeshm |
+| rakshasas | raak-shuh-suz |
+| Sarayu | Suh-ruh-yoo |
+| Vishvamitra (Ramayan) | Vish-vaa-mit-ruh |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -116,6 +119,13 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Queens (Part 2): Kausalya ivory sari with gold pallu and maroon border; Kaikeyi maroon sari with saffron pallu; Sumitra deep-green sari with light-green pallu; pallu over the head, red bindi.
 - Four boys (Part 2): Rama blue skin + saffron robe; Lakshmana light skin + maroon; Bharata darker brown + green; Shatrughna light skin + blue; all small gold mukut and a tall bow.
 - Vishvamitra (teaser Part 2): ink silhouette with topknot, beard and tall staff, backlit in a golden palace doorway. Full design in Part 3.
+- Vishvamitra (full design, Part 3): darker warm-brown skin, dark grey-black long beard + moustache, dark matted jata topknot, white three-line tilak with red dot, rust-ochre long robe with dark-maroon sash, rudraksha mala, tall wooden staff (right hand), brown kamandalu (left hand). Poses: hand extended asking; eyes glowing amber when angry (brows down); seated, eyes closed with folded hands at the fire altar.
+- Vasishtha (Ramayan, Part 3): same as the Mahabharat-set Vasishtha: saffron long robe with light-saffron sash, white beard, white topknot, rudraksha mala, wooden staff, eyes closed, golden halo + rays.
+- Teen Rama (Part 3): blue skin, small gold mukut with maroon jewel, black hair, saffron upper robe with maroon sash, light-gold dhoti, gold necklace/earrings, maroon quiver with gold arrows on the back, tall brown bow in left hand.
+- Teen Lakshmana (Part 3): light skin, gold mukut, maroon upper robe with saffron sash, cream dhoti, quiver, bow in right hand.
+- Dasharatha (Part 3 poses): pleading with folded hands; arms raised; hand on Rama's head in blessing.
+- Rakshasa shadows (Part 3): blurred black silhouettes with horns and glowing red eyes only; Tataka teaser = two red eyes in a dark forest.
+- Rendering (Part 3): SVG scenes in an HTML page, captured frame-by-frame with Playwright Chromium (4 parallel pages), assembled with ffmpeg.
 
 ## Character designs (Shivaji Maharaj set, used in Part 1; reuse these looks)
 - Shivaji Maharaj (adult): warm-brown skin, dark pointed beard + curled moustache, saffron pagdi with gold bands, pearl string, maroon jewel and white kalgi plume; pearl earrings; ivory angarkha with gold trim, saffron sash (kamarband), ivory churidar, maroon mojari; curved talwar with gold hilt and maroon grip; maroon sheath at left hip. Variants: sword down / sword raised.
@@ -180,7 +190,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 |---|---|---|---|---|---|
 | 1 | The Poet and the Bird | Valmiki sees the krauncha bird shot; first shloka | (O) The Ramayana begins with a hunter's arrow, and a poet's grief | Narada's story of a perfect man | [x] 2026-12-14 |
 | 2 | A King Without Heirs | Dasharatha's yajna, payasam, four sons born | (C) Four princes born from one bowl of sweet rice | A sage asks for the eldest | [x] 2026-12-15 |
-| 3 | Vishvamitra's Demand | Sage takes teenage Ram and Lakshman | (O) A king is asked to hand over his son to fight demons | Into the forest | [ ] |
+| 3 | Vishvamitra's Demand | Sage takes teenage Ram and Lakshman | (O) A king is asked to hand over his son to fight demons | Into the forest | [x] 2026-12-16 |
 | 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [ ] |
 | 5 | Ahalya | The stone-still woman freed | (C) A woman waits years unseen, freed by a visitor's touch of feet | Mithila awaits | [ ] |
 | 6 | Shiva's Bow | Sita's swayamvara, the bow breaks | (O) Kings can't even lift it; Ram breaks it | Parashurama arrives furious | [ ] |
