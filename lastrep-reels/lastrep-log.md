@@ -42,3 +42,25 @@
 - File: lastrep-2026-12-16-big-fibres-clock-in.mp4
 - Tsukuyomi: post 629b64eb-ba82-48ee-86cd-cd8194507ac2, status queued, publish_at 2026-12-16T14:21:22Z, account last.repclub
 - Engine/cast: rebuilt v2 this run (Claude files not reachable from the cloud session, so not saved there)
+
+## 2026-12-16 — run 3
+- Pillar: 3 NUTRITION (next: 4 MYTH CHECK)
+- Topic: creatine and the week-1 scale jump — extra weight is mostly water stored in muscle, not fat
+- Situation: Bunty, 1 week on creatine, steps on the bathroom scale (+1.1 kg); Brain wants to cancel creatine
+- Hook: BRAIN "One kilo! In one week?!" (pattern: number on a screen triggers a panic call)
+- Best joke: STOMACH "The rest was last night's dosa." (music stops dead, held reaction)
+- Last line: BRAIN "Is the scale... also on creatine?" (callback to the scale panic)
+- Main claim: creatine is stored in muscle and pulls water in, so body mass often rises early on; in adults <50 who lift, creatine + training did not change absolute fat mass vs placebo (-0.18 kg, p=0.76)
+- Sources (abstracts/snippets via web search only; pmc/pubmed/publisher/doaj hosts blocked by session network):
+  - Candow et al. 2023, Nutrients 15(20):4343, meta-analysis — https://doi.org/10.3390/nu15204343
+  - Kreider et al. 2017, JISSN 14:18, ISSN position stand — https://doi.org/10.1186/s12970-017-0173-z
+  - Antonio et al. 2021, JISSN 18:13, creatine misconceptions — https://pmc.ncbi.nlm.nih.gov/articles/PMC7871530
+  - Ziegenfuss et al. 2002, Exp Physiol (body mass +1.2 kg, intracellular water) — https://pubmed.ncbi.nlm.nih.gov/12089606/
+- Characters (speaking): Brain (bm_george), Quads (af_bella), Stomach (am_onyx); silent: Bunty
+- Setting/weather: home bathroom, grey rain morning → inside muscle warehouse (maroon) → moonlit night time card → phone POV → same bathroom, golden morning → cream save card
+- Shot types: A (bathroom + thigh cutaway), F (muscle warehouse), E (chunky night-mosaic time card), B (phone POV weigh-in log), C (UI bars), G (save card)
+- Visual jokes: "FAT DEPT – NEXT DOOR" sign with cobweb, DAY 7 → DAY 28 sticky note, clipboard "DOSA x1", "6x TODAY" stamp, BOSS mug
+- Duration: 51.7 s, 1080x1920, 30 fps, -14.0 LUFS, -1.07 dBTP, 94 words (1.82 w/s)
+- File: lastrep-2026-12-16-scale-panic-creatine.mp4
+- Tsukuyomi: post 96bf7860-296b-453a-9857-53739128e108, status queued, publish_at 2026-12-17T10:04:22Z, account last.repclub
+- Engine/cast: rebuilt v3 (Bunty front rig, Brain/Quads/Stomach rigs, bathroom set rain+golden, warehouse set, phone POV, save card); Claude files not reachable from the cloud session, so not saved there
