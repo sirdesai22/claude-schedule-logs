@@ -108,3 +108,25 @@
 - File: lastrep-2026-12-17-who-stole-my-reps.mp4
 - Tsukuyomi: post fdd0395c-7a04-4122-8e34-3f7a2a261fe3, status queued, publish_at 2026-12-18T12:55:39Z, account last.repclub
 - Engine/cast: rebuilt v5 (Rep lat-pulldown side rig with IK + release pose, Back lat character, Brain call window, Bunty standing, foggy 7pm gym + amber variant, muscle-fibre office, phone timer, chunky cards, save card); Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-17 — run 6
+- Pillar: 6 RECOVERY & HABITS (next: 1 EXERCISE)
+- Topic: what a short night does to training; sleep as the "night shift" for muscle repair
+- Situation: Tara scrolls in bed at 1:47 a.m. after leg day; the Night Shift repair crew is locked out because she won't sleep; next evening her goblet squats feel heavier
+- Hook: NIGHT SHIFT "Hello? Night shift. We can't clock in." (pattern: workers locked out of their own shift)
+- Best joke: BRAIN "Quick one. She's watching one more video." / NIGHT SHIFT "That was forty videos ago." (held, Tara laughs at phone); QUADS "Team slept four hours." (music stops, cricket)
+- Last line: BRAIN "Follow last rep club. Then one more video?" NIGHT SHIFT "No." (callback to "one more video")
+- Main claim: on average, acute sleep loss (<=6 h) lowered next-day exercise performance (-7.56%, 77 studies, healthy adults), most consistently after late bedtimes and for evening sessions; in small studies short/no sleep lowered muscle protein synthesis; adults 18-60 should sleep 7+ h
+- Sources (abstracts via web search only; pmc, pubmed, vuir, aasm hosts blocked by session network):
+  - Craven et al. 2022, Sports Med, systematic review + meta-analysis — https://doi.org/10.1007/s40279-022-01706-y
+  - Lamon et al. 2021, Physiol Rep (n=13, one night no sleep, MPS -18%) — https://pubmed.ncbi.nlm.nih.gov/33400856/
+  - Saner et al. 2020, J Physiol 598(8):1523–1536 (5 nights x 4 h, lower MyoPS; HIIE kept it at control) — https://doi.org/10.1113/JP278828
+  - Watson et al. 2015, J Clin Sleep Med 11(6):591–592, AASM/SRS consensus (7+ h, adults 18–60) — https://pubmed.ncbi.nlm.nih.gov/25979105/
+- Characters (speaking): Night Shift (bf_emma), Brain (bm_george), Quads (af_bella); silent: Tara
+- Setting/weather: Tara's bedroom, 1:47 a.m., rain + neon "CHAI" sign → inside repair bay (navy + maroon fibres) → chunky moonlit time card → gym at 7 p.m., drizzle at dusk with orange streetlights → red card + sleep report UI → same bedroom 10:48 p.m., clear moonlit → cream save card
+- Shot types: A (bedroom + repair-bay cutaway, gym goblet squat side view + quads cutaway + rep counter), F (repair bay), E (chunky night mosaic time card), D (red card "4 HRS"), C (UI bars), G (save card)
+- Visual jokes: "NO DAYS OFF" poster gets a "+ZZ" sticky in the payoff, protein crates delivered but untouched, one crew cell asleep on its lunchbox, repair list unrolling to the floor, "ZZZ?" clock-in machine, phone charging on the shelf in the payoff, Brain's mouth zipped after "Shh"
+- Duration: 52.2 s, 1080x1920, 30 fps, -14.0 LUFS, -1.02 dBTP, 93 words (1.78 w/s), 4.0 MB
+- File: lastrep-2026-12-17-night-shift-locked-out.mp4
+- Tsukuyomi: post a0413cf5-f186-424d-85f6-bd5fd191dd31, status queued, publish_at 2026-12-18T13:27:34Z, account last.repclub
+- Engine/cast: rebuilt v6 (Tara sitting/sleeping + goblet-squat side rig with IK and bar path over mid-foot, Night Shift/Brain/Quads rigs, bedroom night/payoff set, repair bay, dusk gym, chunky time card, red card, UI bars, save card); Claude files not reachable from the cloud session, so not saved there
