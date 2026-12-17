@@ -138,7 +138,7 @@
 - Hook: CALVES "Finally! Leg day remembered the calves!" (pattern: forgotten employee finally gets noticed)
 - Best joke: CALVES "Bounces? Those were reps!" / BRAIN "In one small study... they grew the least." (music stops, record scratch, cricket, punch-in on dead-inside Calves); CALVES "I preferred being forgotten."
 - Last line: CALVES "Follow last rep club. Those were reps." BRAIN "...Those were bounces." (callback to the hook argument)
-- Main claim: full range of motion tends to give more lower-body growth and strength than partial ROM (meta-analysis; another meta-analysis found only a trivial difference); in one small 8-week-style trial in young women, calf raises in the stretched half grew the gastrocnemius most (+15.2%) and top-half partials least (+3.4%; full ROM +6.7%)
+- Main claim: full range of motion tends to give more lower-body growth and strength than partial ROM (meta-analysis; another meta-analysis found only a trivial difference); in one small trial in young women, calf raises in the stretched half grew the gastrocnemius most (+15.2%) and top-half partials least (+3.4%; full ROM +6.7%)
 - Sources (abstracts via web search only; pubmed, doaj, read.qxmd, pure.ulster, journal.iusca hosts blocked by session network):
   - Pallarés et al. 2021, Scand J Med Sci Sports 31(10):1866–1881, systematic review + meta-analysis — https://doi.org/10.1111/sms.14006
   - Wolf et al. 2023, Int J Strength Cond, partial vs full ROM meta-analysis — https://doaj.org/article/99e86b317bec40f5abc2f0008358737e
