@@ -153,3 +153,28 @@
 - File: lastrep-2026-12-17-calves-on-the-list.mp4
 - Tsukuyomi: post 3dd55727-5bae-4b34-bc90-8042192436cc, status queued, publish_at 2026-12-19T13:51:12Z, account last.repclub
 - Engine/cast: rebuilt v7 (Rep side-view calf-raise rig with ankle rotation about the ball of the foot + IK hand on rack upright, Calves character, Brain call window, pre-dawn/amber/golden gym, inside-calf set, chunky cards, UI bars, save card; per-character caption layout to avoid "fi" ligature); Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-17 — run 8
+- Pillar: 2 MUSCLE SCIENCE (next: 3 NUTRITION)
+- Topic: no soreness ≠ wasted workout; soreness fades with repeated training (repeated bout effect) while growth continues; chasing soreness costs recovery
+- Situation: Bunty skips happily down the apartment stairs the day after leg day; Brain panics that he isn't sore and calls an emergency meeting, then orders 200 lunges to "make it hurt"; next morning Bunty crawls down the stairs
+- Hook: BRAIN "Leg day yesterday. Why is he skipping?!" (pattern: manager panics because things are going fine)
+- Best joke: NIGHT SHIFT "Pain is just... a noisy email." / QUADS "Happy now?" BRAIN "...Yes?" (music stops, cricket)
+- Last line: QUADS "Follow last rep club. I'll be skipping." (callback to the hook)
+- Main claim: soreness tends to drop as the same training is repeated (repeated bout effect); damage/soreness isn't what drives growth — low-damage training still built similar muscle and strength, and in one small study (n=10) protein building matched growth only once damage had faded; severe soreness temporarily reduces strength and range of motion
+- Sources (abstracts via web search only; pmc, pubmed, bretcontreras.com, ro.ecu.edu.au hosts blocked by session network):
+  - Damas, Libardi, Ugrinowitsch 2018, Eur J Appl Physiol 118:485–500, review — https://doi.org/10.1007/s00421-017-3792-9
+  - Damas et al. 2016, J Physiol 594(18):5209–5222 (n=10, 10 weeks) — https://pubmed.ncbi.nlm.nih.gov/27219125/
+  - Hyldahl, Chen, Nosaka 2017, Exerc Sport Sci Rev 45(1):24–33, repeated bout effect review — https://doi.org/10.1249/JES.0000000000000095
+  - Schoenfeld & Contreras 2013, Strength Cond J 35(5):16–21 — soreness not a valid growth indicator (summaries only)
+  - Wackerhage et al. 2019, J Appl Physiol 126(1):30–43 — mechanical signals lead; damage probably not essential — https://pubmed.ncbi.nlm.nih.gov/30335577/
+  - Cheung, Hume, Maxwell 2003, Sports Med 33(2):145–164 — DOMS lowers peak torque and range of motion — https://pubmed.ncbi.nlm.nih.gov/12617692/
+- Characters (speaking): Brain (bm_george), Quads (af_bella), Night Shift (bf_emma); silent: Bunty, neighbour on the opposite balcony
+- Setting/weather: apartment stairwell, sunny late morning (laundry lines, pigeon) → Brain's office (pale pink) → inside the quads (maroon fibre bands) → time card → same stairwell, grey drizzle → red card → time card → same stairwell, golden evening → cream save card
+- Shot types: A (side-view stair descent with thigh cutaway + zoom bubble + SORE meter + Brain call window), F (Brain's office, inside the quads), C (mini SORE bar, email popup), D (chunky red card NO PAIN, NO GAIN? / MYTH), time cards, G (save card)
+- Visual jokes: "DAYS SORE-FREE: 14" sign, email "FROM: PAIN / RE: OUCH!!!", "NO PAIN = NO GAIN?" whiteboard with "Q4 PLAN", crooked SYNERGY poster, neighbour on the opposite balcony gasping (S4) then curling her tiffin like a dumbbell (payoff), "NOTICE: NO SKIPPING" sign appears in the payoff
+- Save card: SORE IS OPTIONAL — HARD SETS · + A LITTLE · PROTEIN · SLEEP
+- Duration: 53.96 s, 1080x1920, 30 fps, -14.1 LUFS, -1.4 dBTP, 94 words (1.74 w/s), 4.6 MB
+- File: lastrep-2026-12-17-sore-is-optional.mp4
+- Tsukuyomi: post 9eaed5b9-f2ef-453f-9345-6846111bafaa, status queued, publish_at 2026-12-19T14:55:24Z, account last.repclub
+- Engine/cast: rebuilt v8 from scratch (no saved engine available): masked cel-shading helpers, Bunty side-view stair rig with 2-bone IK (skip gait + painful step-to gait with hand on rail), Brain/Quads/Night Shift rigs, stairwell set with 3 moods, Brain office, inside-quads set, chunky red card, time cards, save card; Claude files not reachable from the cloud session, so not saved there
