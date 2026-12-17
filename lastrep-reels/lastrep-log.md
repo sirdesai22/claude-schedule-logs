@@ -130,3 +130,26 @@
 - File: lastrep-2026-12-17-night-shift-locked-out.mp4
 - Tsukuyomi: post a0413cf5-f186-424d-85f6-bd5fd191dd31, status queued, publish_at 2026-12-18T13:27:34Z, account last.repclub
 - Engine/cast: rebuilt v6 (Tara sitting/sleeping + goblet-squat side rig with IK and bar path over mid-foot, Night Shift/Brain/Quads rigs, bedroom night/payoff set, repair bay, dusk gym, chunky time card, red card, UI bars, save card); Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-17 — run 7
+- Pillar: 1 EXERCISE (next: 2 MUSCLE SCIENCE)
+- Topic: standing calf raise — fast top-half bounces vs full range with a pause in the stretch (heels below the step)
+- Situation: Rep at an empty 5 a.m. gym finishes leg day with 50 bouncy top-half calf raises; Calves is thrilled to finally be on the leg-day list; Brain calls them "bounces"
+- Hook: CALVES "Finally! Leg day remembered the calves!" (pattern: forgotten employee finally gets noticed)
+- Best joke: CALVES "Bounces? Those were reps!" / BRAIN "In one small study... they grew the least." (music stops, record scratch, cricket, punch-in on dead-inside Calves); CALVES "I preferred being forgotten."
+- Last line: CALVES "Follow last rep club. Those were reps." BRAIN "...Those were bounces." (callback to the hook argument)
+- Main claim: full range of motion tends to give more lower-body growth and strength than partial ROM (meta-analysis; another meta-analysis found only a trivial difference); in one small 8-week-style trial in young women, calf raises in the stretched half grew the gastrocnemius most (+15.2%) and top-half partials least (+3.4%; full ROM +6.7%)
+- Sources (abstracts via web search only; pubmed, doaj, read.qxmd, pure.ulster, journal.iusca hosts blocked by session network):
+  - Pallarés et al. 2021, Scand J Med Sci Sports 31(10):1866–1881, systematic review + meta-analysis — https://doi.org/10.1111/sms.14006
+  - Wolf et al. 2023, Int J Strength Cond, partial vs full ROM meta-analysis — https://doaj.org/article/99e86b317bec40f5abc2f0008358737e
+  - Kassiano et al. 2023, J Strength Cond Res 37(9):1746–1753 (calf raises, initial vs full vs final ROM) — https://pubmed.ncbi.nlm.nih.gov/37015016/
+  - Kassiano et al. 2023, "Which ROMs Lead to Rome?" systematic review — https://pubmed.ncbi.nlm.nih.gov/36662126/
+- Characters (speaking): Calves (am_puck), Brain (bm_george); silent: Rep
+- Setting/weather: empty 5 a.m. gym, clear pre-dawn sky with stars, crescent moon, jogger passing → inside the calf (maroon fibre bands, "STRETCH ZONE" with cobweb) → red/green cards → same gym in warm amber dawn (fix) → time card → same gym, golden sunrise → cream save card
+- Shot types: A (side-view calf raise on a step, calf cutaway + zoom bubble + rep counter + call window), F (inside the calf), C (UI bars: stretched half +15% / full +7% / top half +3%, "1 SMALL STUDY"), D (chunky red card TOP-HALF REPS / green card FULL STRETCH), time card with clock, G (save card)
+- Visual jokes: sticky note "LEG DAY / QUADS / GLUTES / calves?" → "CALVES!" in the payoff, empty STRETCH ZONE with cobweb and caution tape, fibre workers bouncing under a "TOP HALF ONLY" sign, BOSS mug, jogger outside the window
+- Save card: HEELS DOWN · PAUSE · RISE TALL · NO BOUNCE
+- Duration: 52.8 s, 1080x1920, 30 fps, -14.0 LUFS, -1.3 dB peak, 95 words (1.80 w/s), 4.5 MB
+- File: lastrep-2026-12-17-calves-on-the-list.mp4
+- Tsukuyomi: post 3dd55727-5bae-4b34-bc90-8042192436cc, status queued, publish_at 2026-12-19T13:51:12Z, account last.repclub
+- Engine/cast: rebuilt v7 (Rep side-view calf-raise rig with ankle rotation about the ball of the foot + IK hand on rack upright, Calves character, Brain call window, pre-dawn/amber/golden gym, inside-calf set, chunky cards, UI bars, save card; per-character caption layout to avoid "fi" ligature); Claude files not reachable from the cloud session, so not saved there
