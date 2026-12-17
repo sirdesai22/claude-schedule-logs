@@ -95,6 +95,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Chitrangada | Chit-raan-guh-duh |
 | gandharva | gun-dhur-vuh |
 | Vichitravirya | Vi-chit-ruh-veer-yuh |
+| Tataka | Taa-tuh-kaa |
+| rakshasi | raak-shuh-see |
+| astras | ust-ruz |
+| dharma (Part 4 Ramayan) | dhur-muh |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -141,6 +145,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Dasharatha (Part 3 poses): pleading with folded hands; arms raised; hand on Rama's head in blessing.
 - Rakshasa shadows (Part 3): blurred black silhouettes with horns and glowing red eyes only; Tataka teaser = two red eyes in a dark forest.
 - Rendering (Part 3): SVG scenes in an HTML page, captured frame-by-frame with Playwright Chromium (4 parallel pages), assembled with ffmpeg.
+- Tataka (added Part 4): very tall rakshasi (~2x Rama), dark slate-violet skin, spiky black mane radiating around the head, glowing amber eyes, two small ivory tusks, dark plum-black robe with maroon sash, gold armlets and necklace; poses: arms raised overhead holding a boulder, charging; fall shown as a blurred ink silhouette tipping into dust (no wounds). Ghost elephant silhouettes in gold behind her for 'strength of a thousand elephants'.
+- Teen Rama / Lakshmana / Vishvamitra (Part 4): same designs as Part 3; Rama poses: bow lowered (hesitation, worried brows), bow drawn sideways, eyes closed aiming by sound (gold sound rings), arms raised receiving the astras; Vishvamitra poses: pointing ("kill her"), arm raised at dawn.
+- Astras (Part 4): eight glowing gold arrows of light orbiting a white-gold sun disc on a dawn sky with rays (reverent, no figures).
+- Explainers (Part 4): DHARMA in Rozha One with diya on ink + gold mandala frame; maroon-gold shield over ivory villager silhouettes; guard silhouette (gold rim) before a burning village.
 
 ## Character designs (Shivaji Maharaj set, used in Part 1; reuse these looks)
 - Shivaji Maharaj (adult): warm-brown skin, dark pointed beard + curled moustache, saffron pagdi with gold bands, pearl string, maroon jewel and white kalgi plume; pearl earrings; ivory angarkha with gold trim, saffron sash (kamarband), ivory churidar, maroon mojari; curved talwar with gold hilt and maroon grip; maroon sheath at left hip. Variants: sword down / sword raised.
@@ -212,7 +220,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 1 | The Poet and the Bird | Valmiki sees the krauncha bird shot; first shloka | (O) The Ramayana begins with a hunter's arrow, and a poet's grief | Narada's story of a perfect man | [x] 2026-12-14 |
 | 2 | A King Without Heirs | Dasharatha's yajna, payasam, four sons born | (C) Four princes born from one bowl of sweet rice | A sage asks for the eldest | [x] 2026-12-15 |
 | 3 | Vishvamitra's Demand | Sage takes teenage Ram and Lakshman | (O) A king is asked to hand over his son to fight demons | Into the forest | [x] 2026-12-16 |
-| 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [ ] |
+| 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [x] 2026-12-17 |
 | 5 | Ahalya | The stone-still woman freed | (C) A woman waits years unseen, freed by a visitor's touch of feet | Mithila awaits | [ ] |
 | 6 | Shiva's Bow | Sita's swayamvara, the bow breaks | (O) Kings can't even lift it; Ram breaks it | Parashurama arrives furious | [ ] |
 | 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) The axe-sage who destroyed kings blocks the wedding road | Ayodhya plans a coronation | [ ] |
