@@ -31,3 +31,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 32.4s (2026-12-17-typing-k.mp4, 4.7 MB)
 - Tsukuyomi: post f59265e0-94c3-4a14-a9ac-22e8f893c7bf, status queued, publish_at 2026-12-17T13:44:36Z, account my.petty.court
 - Notes: petty-court-cast.svg not found in this container, so the cast was rebuilt in code to match the Case 001 spec; hyperframes/earshot SKILL.md not installed, used CLI docs
+
+## Case 003 — 2026-12-17
+- Category: 3. FRIENDS & PLANS
+- Crime: cancelled dinner ten minutes before ("something came up"); it was a nap
+- Hook: "She cancelled dinner ten minutes before it started. Her reason? Something came up."
+- Charge: reckless abandonment of a reservation
+- Evidence: A) the cancellation was sent from under a blanket; B) she then texted "we should do this more often"
+- Excuse: "The nap was booked first."
+- Verdict: Guilty
+- Sentence: "For one year, you will be dressed, shoes on, at the door. And every friend will text: something came up."
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: brown skin, black hair in a high bun with brass scrunchie, lavender star pyjamas + pink sleep mask; later orange jacket, green crossbody bag, white sneakers
+- Duration: 33.0s (2026-12-17-cancelled-for-nap.mp4, 6.4 MB)
+- Tsukuyomi: post 26190d27-07ae-43b9-bb5c-5d33c936757a, status queued, publish_at 2026-12-18T12:52:31Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes/earshot SKILL.md not installed, used CLI docs; audio remuxed to own -14 LUFS mix (HyperFrames output measured -11.9)
