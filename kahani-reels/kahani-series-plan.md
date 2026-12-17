@@ -91,6 +91,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Maval | Maa-vul |
 | Mavlas | Maav-luz |
 | Rohideshwar | Ro-hee-day-shwur |
+| ichha-mrityu | itch-chaa mrit-yoo |
+| Chitrangada | Chit-raan-guh-duh |
+| gandharva | gun-dhur-vuh |
+| Vichitravirya | Vi-chit-ruh-veer-yuh |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -108,6 +112,13 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Fisher chief (Satyavati's father, added Part 3): grey-white beard and moustache, white wrapped turban, ochre-tan dhoti, brown shawl/sash, a fishing net over the left shoulder. Poses: one finger raised (the condition), palm open (asking).
 - Devavrata (Part 3 poses): offering his small gold mukut in both hands; right hand raised for the vow; palms joined (namaste) under falling petals.
 - Shantanu (Part 3 poses): seated on maroon-and-gold throne, head bowed, sad; standing with right hand extended, a golden glow in the palm (teaser for the boon).
+- Bhishma/Devavrata (Part 4): same young design (saffron dhoti, maroon sash, small gold mukut, quiver, tall bow); poses: kneeling in namaste with eyes closed (blessing), standing guard with bow; hook shot in front of a 24-spoke golden sun-wheel (kala chakra) with rays.
+- Shantanu (Part 4 poses): blessing with right hand over kneeling Devavrata's head, golden glow in palm; with Satyavati exchanging marigold garlands.
+- Old Bhishma (flash-forward, Part 4): lying on a bed of arrows (ink arrows, no wounds), ivory robe with gold line, white hair and beard, eyes closed, golden glow; red-orange dusk battlefield.
+- Twin baby sons (Part 4): ivory swaddles in a maroon-and-gold cradle with glow. Shantanu's death shown as a diya going out before a dusk palace silhouette.
+- Chitrangada (Part 4): ink warrior silhouette with crown and sword; the gandharva: glowing pale-teal figure with gold crown, gold bow and flowing scarf, teal aura; fallen sword planted in the ground.
+- Vichitravirya (Part 4, boy king): light warm skin, gold mukut, deep-blue dhoti, ivory sash, seated on the big maroon-and-gold throne of Hastinapur.
+- Ichha-mrityu explainer (Part 4): ink + gold ornament frame, diya, Rozha One title; Death = faceless cold-blue mist knocking at a gold-studded door (never a figure).
 - Elders: ink silhouettes. Devas showering flowers: glowing gold silhouettes on clouds with halos, arms raised, no faces (reverent).
 
 ## Character designs (Ramayan set, used in Part 1; reuse these looks)
@@ -157,7 +168,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 1 | The River Queen's Promise | Ganga & Shantanu, seven sons given to the river, the eighth spared | (O) Seven times a queen carries her newborn son into the Ganga, and the king has sworn never to ask why | Ganga leaves with the eighth son | [x] 2026-12-14 |
 | 2 | The Prince Who Stopped a River | Shantanu finds young Devavrata holding back the Ganga with arrows; Ganga returns him | (C) A boy stops a whole river, with arrows | A father gets his son back, then falls in love again | [x] 2026-12-15 |
 | 3 | Bhishma's Terrible Vow | Devavrata renounces throne and marriage for Satyavati's father | (O) A crown prince gives up his throne and his right to ever marry, in one sentence | The gods shower flowers: "Bhishma!" | [x] 2026-12-16 |
-| 4 | The Gift of Chosen Death | Shantanu grants Bhishma ichha-mrityu | (C) Bhishma could choose the exact day he would die | Hastinapur's throne grows empty | [ ] |
+| 4 | The Gift of Chosen Death | Shantanu grants Bhishma ichha-mrityu | (C) Bhishma could choose the exact day he would die | Hastinapur's throne grows empty | [x] 2026-12-17 |
 | 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [ ] |
 | 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [ ] |
 | 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (C) Three princes, one father, and one is born blind because his mother shut her eyes | Who will be king? | [ ] |
