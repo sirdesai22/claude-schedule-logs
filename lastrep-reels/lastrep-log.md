@@ -86,3 +86,25 @@
 - File: lastrep-2026-12-16-crunches-vs-belly-fat.mp4
 - Tsukuyomi: post 85c8c9a5-9af4-41c4-ad97-115313664d0f, status queued, publish_at 2026-12-17T15:15:33Z, account last.repclub
 - Engine/cast: rebuilt v4 (Bunty crunch rig, Abs/Brain/Stomach rigs, hostel room night+morning, canteen set, phone POV, cards, UI bars, save card); Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-17 — run 5
+- Pillar: 5 WORKOUT (next: 6 RECOVERY & HABITS)
+- Topic: rest between sets — short rests (40 s) cut reps on the next sets; rest 2–3 min on hard sets of big lifts
+- Situation: Rep at a crowded 7 p.m. gym rests 40 s on the lat pulldown because Bunty is waiting; set 2 drops from 12 to 7 reps and Back demands to know who stole them
+- Hook: BACK "Who stole five of my reps?!" (pattern: accusation / whodunit by the muscle)
+- Best joke: BRAIN "I watched a whole reel. That's rest." / BACK "It was a twelve second reel." (music stops dead, cricket, punch-in on Brain)
+- Last line: BRAIN "Next time, we panic for two full minutes." (callback to "Socially, we panicked.")
+- Main claim: short rests tend to lower reps in later sets (less total work); reviews find a small growth benefit for rests >60 s; >2 min rests help maximise strength in trained lifters
+- Sources (abstracts via web search only; frontiersin, jssm, europepmc, crossref, worktribe hosts blocked by session network):
+  - Singer et al. 2024, Front Sports Act Living, Bayesian meta-analysis (9 studies) — https://doi.org/10.3389/fspor.2024.1429789
+  - Grgic et al. 2018, Sports Med 48(1):137–151, systematic review (strength) — https://doi.org/10.1007/s40279-017-0788-x
+  - Schoenfeld et al. 2016, J Strength Cond Res 30(7):1805–12 (21 trained men, 3 min vs 1 min) — https://pubmed.ncbi.nlm.nih.gov/26605807/
+  - 1 vs 3 min rest, fewer total reps (JSCR 2007) — https://pubmed.ncbi.nlm.nih.gov/18076244/
+- Characters (speaking): Back (am_puck), Brain (bm_george); silent: Rep, Bunty (waiting with shaker, works in)
+- Setting/weather: crowded 7 p.m. gym, foggy dusk outside → inside back muscle (maroon) → UI panels → phone POV timer → same gym, warm amber lamps → cream save card
+- Shot types: A (lat pulldown side view + back cutaway + rep counter + call window), D (red card / green card, chunky grid), F (muscle fibres "RECHARGE 39%"), C (UI bars 12/7/5 vs 12/11/10, labelled EXAMPLE), B (phone POV rest timer), G (save card)
+- Visual jokes: "BREAK 40s" sticky note, wall clock at 7:00, Bunty shaking his shaker impatiently, Brain's phone "0:12", BOSS mug, flickering tube light
+- Duration: 49.4 s, 1080x1920, 30 fps, -14.0 LUFS, -1.6 dBTP, 93 words (1.88 w/s), 3.7 MB
+- File: lastrep-2026-12-17-who-stole-my-reps.mp4
+- Tsukuyomi: post fdd0395c-7a04-4122-8e34-3f7a2a261fe3, status queued, publish_at 2026-12-18T12:55:39Z, account last.repclub
+- Engine/cast: rebuilt v5 (Rep lat-pulldown side rig with IK + release pose, Back lat character, Brain call window, Bunty standing, foggy 7pm gym + amber variant, muscle-fibre office, phone timer, chunky cards, save card); Claude files not reachable from the cloud session, so not saved there
