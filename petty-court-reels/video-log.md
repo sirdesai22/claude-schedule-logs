@@ -61,3 +61,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 29.7s (2026-12-18-soaking-since-monday.mp4, 4.4 MB)
 - Tsukuyomi: post 36b07f83-7aa3-47d4-9e7f-29ff2cf571a0, status queued, publish_at 2026-12-18T15:25:15Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md came from `hyperframes init`, earshot used through its Python API; audio muxed from own -14 LUFS mix
+
+## Case 005 — 2026-12-18
+- Category: 5. COUPLES
+- Crime: said "you choose", then rejected eleven restaurants and picked the first one forty minutes later
+- Hook: "She said, you choose. Then she rejected eleven restaurants."
+- Charge: false delegation of dinner, with intent to veto
+- Evidence: A) eleven restaurants, every one crossed out; reason for number six: "too restaurant-y"; B) forty minutes later, she picked the first one
+- Excuse: "I wanted you to choose. Correctly."
+- Verdict: Guilty
+- Sentence: "Until further notice, every waiter will take your order, nod politely, and say: hmm. Not that one."
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: brown skin, glossy black bob with bangs, coral sweater, purple trousers, cream sneakers, brass stud earrings; plus a waiter (pale skin, slicked brown hair, navy vest, green bow tie)
+- Duration: 34.6s (2026-12-18-you-choose.mp4, 5.9 MB)
+- Tsukuyomi: post 2b700a13-9dc1-4641-8013-05ab318b5aaa, status queued, publish_at 2026-12-19T05:00:28Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from ~/.claude/skills, earshot used through its CLI; GSAP loaded from npm (jsdelivr blocked by proxy); audio muxed from own -14 LUFS mix
