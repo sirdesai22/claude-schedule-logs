@@ -76,3 +76,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.6s (2026-12-18-you-choose.mp4, 5.9 MB)
 - Tsukuyomi: post 2b700a13-9dc1-4641-8013-05ab318b5aaa, status queued, publish_at 2026-12-19T05:00:28Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from ~/.claude/skills, earshot used through its CLI; GSAP loaded from npm (jsdelivr blocked by proxy); audio muxed from own -14 LUFS mix
+
+## Case 006 — 2026-12-19
+- Category: 6. WORK & PUBLIC LIFE
+- Crime: said "quick call", then the call lasted forty-seven minutes
+- Hook: "He said: quick call. It lasted forty-seven minutes."
+- Charge: false advertising of a call, with intent to keep talking
+- Evidence: A) he said "one last thing" six times; B) at minute forty he asked "can everyone see my screen?"
+- Excuse: "Quick is a feeling. Not a time."
+- Verdict: Guilty
+- Sentence: "For one year, you will be on hold. The music will be one note. And every five minutes, a voice will say: this will be quick."
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: dark-brown skin, black high-top fade, mustard button shirt, navy trousers, grey call headset
+- Duration: 34.2s (2026-12-19-quick-call.mp4, 6.6 MB)
+- Tsukuyomi: post 95093254-d847-45e1-a8a6-19faabd80b05, status queued, publish_at 2026-12-19T08:49:00Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from ~/.claude/skills, earshot used through its CLI; GSAP from npm; audio muxed from own -14 LUFS mix with limiter (true peak -1.1 dBFS)
