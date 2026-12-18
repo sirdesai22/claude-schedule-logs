@@ -199,3 +199,29 @@
 - File: lastrep-2026-12-18-fourth-shake.mp4
 - Tsukuyomi: post 37434af5-549a-4a9b-b0f1-3306ccbd6d27, status queued, publish_at 2026-12-20T05:25:10Z, account last.repclub
 - Engine/cast: rebuilt v9 from scratch (no saved engine available): Bunty front-view rig with 2-bone IK arms (shake at chest / overhead / hold), Stomach (J-shaped, apron, clipboard), Brain call window, Biceps, Night Shift, kitchen set in 3 moods with foreground counter layer, warehouse, UI bars, chunky red card, time cards, save card; earshot procedural SFX + numpy chiptune; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-18 — run 10
+- Pillar: 4 MYTH CHECK (next: 5 WORKOUT)
+- Topic: "light weights just tone" — light loads taken near failure build similar muscle to heavy loads on average; heavy still wins for max strength
+- Situation: Tara does push-ups on a rooftop terrace; Brain calls in to say push-ups "don't count" and light stuff "just tones"; Chest (who loves Mondays) is offended; in the wrong version she stops at 10 easy reps for a selfie
+- Hook: BRAIN "Quick one. Push-ups don't count." (pattern: manager dismisses the employee's whole job)
+- Best joke: CHEST "She stopped at ten. For a selfie." / BRAIN "The big fibres never woke up." (music stops dead, snoring big fibre punch-in, cricket)
+- Last line: CHEST "Follow last rep club. Push-ups count." BRAIN "...Heavily noted." (callback to the hook)
+- Main claim: in reviews of sets taken to failure, hypertrophy was similar across low and high loads, while high loads gave bigger 1RM strength gains (Lopez 2021: 28 studies, 747 healthy adults); with sets to failure, type I and II fibre activation did not depend on load (Morton 2019, n=10); failure itself was not clearly better than stopping short (Refalo 2023); one small 8-week trial found push-ups and light bench press built the chest similarly (Kikuchi & Nakazato 2017, n=18)
+- Sources (abstracts via web search only; pubmed/pmc hosts blocked by session network):
+  - Lopez et al. 2021, Med Sci Sports Exerc 53(6):1206–1216, systematic review + network meta-analysis — https://doi.org/10.1249/MSS.0000000000002585
+  - Schoenfeld et al. 2017, J Strength Cond Res 31(12):3508–3523, meta-analysis — https://pubmed.ncbi.nlm.nih.gov/28834797/
+  - Morton et al. 2019, J Physiol 597(17):4601–4613 — https://doi.org/10.1113/JP278056
+  - Refalo et al. 2023, Sports Med 53(3):649–665 — https://doi.org/10.1007/s40279-022-01784-y
+  - Kikuchi & Nakazato 2017, J Exerc Sci Fit 15:37–42 — https://pubmed.ncbi.nlm.nih.gov/29541130/
+  - Calatayud et al. 2015, J Strength Cond Res 29(1):246–253 — https://pubmed.ncbi.nlm.nih.gov/24983847/
+- Characters (speaking): Brain (bm_george), Chest (am_puck); silent: Tara, big fibres (type II), small fibre workers
+- Setting/weather: rooftop terrace, overcast windy afternoon (kite, clothesline, water tank, pigeon) → red card → inside the chest (maroon fibre bands, break room) → UI room → same terrace (wrong version, red border) → green card → time card → same terrace, golden morning → cream save card
+- Shot types: A (terrace push-up side view + chest cutaway + zoom bubble + rep counter + Brain call window), D (chunky red card JUST TONING? / green card LIGHT+HARD=GROW), F (inside the chest), C (UI bars growth/strength light vs heavy), time card, G (save card)
+- Visual jokes: pigeon on the ledge bobbing in time with the push-ups (gets a red sweatband in the payoff), "HEAVY DAYS ONLY" sign with cobweb over the big fibres' beanbag, "REP 20+" sticky note, rep counter tag "EASY", BOSS mug
+- Save card: LIGHT CAN GROW — ANY WEIGHT · NEAR FAILURE · ADD REPS · HEAVY = STRENGTH
+- Duration: 53.6 s, 1080x1920, 30 fps, -14.0 LUFS, -1.3 dBTP, 94 words (1.75 w/s)
+- File: lastrep-2026-12-18-push-ups-count.mp4
+- Tsukuyomi: post 91b085d3-d5ae-4476-a875-986e4d7c24b1, status queued, publish_at 2026-12-20T07:34:16Z, account last.repclub
+- Engine/cast: rebuilt v10 from scratch (no saved engine available): mask-based cel shading + outline helpers, Tara side-view rig (push-up rotating about the toes with 2-bone IK arms, kneel-sit selfie pose, joint lerp between poses, global scale), Chest/Brain/fibre-worker rigs, terrace set in overcast + golden moods with pigeon/kite/clothesline/water tank, inside-chest set with break room, UI bars, chunky cards, time card, save card, per-character caption layout (no "fi" ligature); Claude files not reachable from the cloud session, so not saved there
+- Note: session worker restarted mid-render; render re-run from saved files, same final MP4 sent once
