@@ -111,6 +111,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Ambika | Um-bi-kaa |
 | Ambalika | Um-baa-li-kaa |
 | Shalva | Shaal-vuh |
+| ashram | aash-rum |
+| Ahalya | Uh-hull-yaa |
+| Gautama | Gow-tum |
+| Indra | In-druh |
+| Mithila | Mith-ee-laa |
+| tapasya | tuh-pus-yaa |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -165,6 +171,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Tataka (added Part 4): very tall rakshasi (~2x Rama), dark slate-violet skin, spiky black mane radiating around the head, glowing amber eyes, two small ivory tusks, dark plum-black robe with maroon sash, gold armlets and necklace; poses: arms raised overhead holding a boulder, charging; fall shown as a blurred ink silhouette tipping into dust (no wounds). Ghost elephant silhouettes in gold behind her for 'strength of a thousand elephants'.
 - Teen Rama / Lakshmana / Vishvamitra (Part 4): same designs as Part 3; Rama poses: bow lowered (hesitation, worried brows), bow drawn sideways, eyes closed aiming by sound (gold sound rings), arms raised receiving the astras; Vishvamitra poses: pointing ("kill her"), arm raised at dawn.
 - Astras (Part 4): eight glowing gold arrows of light orbiting a white-gold sun disc on a dawn sky with rays (reverent, no figures).
+- Ahalya (added Part 5): warm-brown skin, black hair in a low bun, red bindi, gold earrings, rudraksha mala; ivory-white sari with gold hem, pale-gold pallu, light-gold blouse; poses: standing namaste with eyes closed (radiant: halo + body glow), seated meditation (translucent while unseen), head bowed.
+- Gautama (added Part 5): brown skin, long white beard, grey jata topknot, white three-line tilak with red dot, bare arms, ochre-brown upper cloth with dark-brown sash, tan dhoti, rudraksha mala, tall wooden staff; poses: fury with right arm + staff raised and amber glowing eyes (red-orange grade), walking in with eyes closed and halo (reunion).
+- Indra (Part 5): only a glowing gold silhouette with a tall crown, no face; disguise shown as it morphs into a gold-rimmed ink silhouette of Gautama.
+- Rama / Lakshmana (Part 5): same teen designs; poses: walking behind Vishvamitra, bowing in namaste toward Ahalya.
+- Shiva's bow teaser (Part 5): huge golden bow on a maroon pedestal in a night hall at Mithila, light rays, three ink king silhouettes straining.
+- Rendering (Part 5): SVG frame(t) in HTML + Playwright Chromium (4 pages, ~70s) + ffmpeg; earshot catalogue SFX; numpy raga score (Yaman/Bhairav, tanpura, tabla, dhol); mono mix -16.8 LUFS -> -13.9 LUFS stereo.
 - Explainers (Part 4): DHARMA in Rozha One with diya on ink + gold mandala frame; maroon-gold shield over ivory villager silhouettes; guard silhouette (gold rim) before a burning village.
 
 ## Character designs (Shivaji Maharaj set, used in Part 1; reuse these looks)
@@ -241,7 +253,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 2 | A King Without Heirs | Dasharatha's yajna, payasam, four sons born | (C) Four princes born from one bowl of sweet rice | A sage asks for the eldest | [x] 2026-12-15 |
 | 3 | Vishvamitra's Demand | Sage takes teenage Ram and Lakshman | (O) A king is asked to hand over his son to fight demons | Into the forest | [x] 2026-12-16 |
 | 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [x] 2026-12-17 |
-| 5 | Ahalya | The stone-still woman freed | (C) A woman waits years unseen, freed by a visitor's touch of feet | Mithila awaits | [ ] |
+| 5 | Ahalya | Ahalya, unseen in penance (never stone in Valmiki), freed when Rama arrives | (O) A woman appears out of thin air in an empty ashram (used) | Mithila awaits | [x] 2026-12-18 |
 | 6 | Shiva's Bow | Sita's swayamvara, the bow breaks | (O) Kings can't even lift it; Ram breaks it | Parashurama arrives furious | [ ] |
 | 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) The axe-sage who destroyed kings blocks the wedding road | Ayodhya plans a coronation | [ ] |
 | 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) One maid's words change a kingdom | Two old boons | [ ] |
