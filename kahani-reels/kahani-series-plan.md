@@ -117,6 +117,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Indra | In-druh |
 | Mithila | Mith-ee-laa |
 | tapasya | tuh-pus-yaa |
+| Murumbdev | Moo-rumb-dave |
+| Rajgad | Raaj-gudd |
+| Bijapur (Part 5) | Bee-jaa-poor |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -197,6 +200,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Jijabai (Part 3 poses): seated storytelling with right-hand gesture; seated with hand on son's head; same costume.
 - Rama vision (Part 3, inside Jijabai's story): deep-blue silhouette with gold rim, gold crown, halo ring, gold sash, tall bow; Pandavas as five ink silhouettes with gold rims and crowns (bow, mace, spear, swords) on a gold sky with rays.
 - Rohideshwar temple (Part 3): small stone shikhara temple on a hilltop at dusk, saffron flag rising, lamp glowing in the doorway; shown with a "LEGEND" tag.
+- Rajgad (Part 5): brown peak with three ridges (Padmavati, Suvela, Sanjivani machis), tan walls appearing ridge by ridge, balekilla citadel with saffron flag on the summit; night version with gold lamps on every wall; ink map explainer = maroon peak dot with three gold dashed ridges. Mavlas (Part 5 poses): leaning forward hauling a stone block on a rope up a slope; standing guard with lathi (colour and ink-silhouette versions). Shivaji ~16 (Part 5): pointing east, colour close-up and ink silhouette. Bijapur court (Part 5, neutral): indigo arched hall, lamps, three ink courtier silhouettes, scroll with a fort sketch.
 - Rendering (Part 4): SVG frame(t) in HTML + Playwright Chromium (4 pages, ~45s render) + ffmpeg; earshot film-set SFX; numpy raga score (Bhairav suspense, Yaman divine, tabla/dhol); look-ahead limiter to -14 LUFS (write stereo at -3 dB vs mono target).
 - Rendering (Part 3): same SVG-in-HTML + Playwright Chromium frame capture (4 parallel pages) + ffmpeg; SFX from earshot catalogue; raga score synthesized in numpy (Yaman, tanpura drone, tabla theka, dhol build).
 - Ruined Pune (1630): charred houses, smoke columns, flames, donkey-plough silhouettes with soldiers (silhouettes only).
@@ -293,7 +297,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 2 | Pune in Ruins | Jijabai rebuilds Pune, Dadoji Konddev | (O) A boy watches a ploughed-over town come back to life | The Mavla friends | [x] 2026-12-15 |
 | 3 | Stories of Jijabai | Upbringing, epics, justice | (C) His first teacher was his mother | The oath (legend: Rohideshwar) | [x] 2026-12-16 |
 | 4 | Torna | 16-year-old takes Torna (1646) | (O) A teenager walks into a fort and takes it | (Legend) treasure found | [x] 2026-12-17 |
-| 5 | Rajgad | Building the first capital | (C) He built a capital on a mountaintop | Bijapur notices | [ ] |
+| 5 | Rajgad | Building the first capital | (C) He built a capital on a mountaintop | Bijapur notices | [x] 2026-12-19 |
 | 6 | Shahaji Arrested | Bijapur arrests his father (1648) | (O) To stop the son, they jail the father | Diplomacy frees him | [ ] |
 | 7 | Javli | Taking the Javli valley (1656) | (C) The forest gate to the Konkan | Pratapgad rises | [ ] |
 | 8 | Afzal Khan Marches | Bijapur sends its general (1659) | (C) A giant army comes for a man in the hills | The tent meeting is set | [ ] |
