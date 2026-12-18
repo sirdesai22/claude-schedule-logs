@@ -46,3 +46,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.0s (2026-12-17-cancelled-for-nap.mp4, 6.4 MB)
 - Tsukuyomi: post 26190d27-07ae-43b9-bb5c-5d33c936757a, status queued, publish_at 2026-12-18T12:52:31Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes/earshot SKILL.md not installed, used CLI docs; audio remuxed to own -14 LUFS mix (HyperFrames output measured -11.9)
+
+## Case 004 — 2026-12-18
+- Category: 4. HOME & FAMILY
+- Crime: left a pan "soaking" in the sink since Monday (day 5)
+- Hook: "This man left a pan soaking in the sink. Since Monday."
+- Charge: abandonment of cookware, with intent to soak
+- Evidence: A) the water has changed colour; B) a fork went in on Tuesday, not seen since (MISSING poster)
+- Excuse: "It's soaking. The water's doing most of the work."
+- Verdict: Guilty
+- Sentence: "For one year, every plate you reach for will be in the sink. Soaking. Since Monday."
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: olive skin, wavy dark-brown hair, red-and-white striped tee, grey sweatpants, fuzzy blue slippers
+- Duration: 29.7s (2026-12-18-soaking-since-monday.mp4, 4.4 MB)
+- Tsukuyomi: post 36b07f83-7aa3-47d4-9e7f-29ff2cf571a0, status queued, publish_at 2026-12-18T15:25:15Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md came from `hyperframes init`, earshot used through its Python API; audio muxed from own -14 LUFS mix
