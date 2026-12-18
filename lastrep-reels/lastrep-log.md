@@ -178,3 +178,24 @@
 - File: lastrep-2026-12-17-sore-is-optional.mp4
 - Tsukuyomi: post 9eaed5b9-f2ef-453f-9345-6846111bafaa, status queued, publish_at 2026-12-19T14:55:24Z, account last.repclub
 - Engine/cast: rebuilt v8 from scratch (no saved engine available): masked cel-shading helpers, Bunty side-view stair rig with 2-bone IK (skip gait + painful step-to gait with hand on rail), Brain/Quads/Night Shift rigs, stairwell set with 3 moods, Brain office, inside-quads set, chunky red card, time cards, save card; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-18 — run 9
+- Pillar: 3 NUTRITION (next: 4 MYTH CHECK)
+- Topic: where extra protein stops helping — gains tend to level off around 1.6 g/kg/day in healthy adults who lift; training is the signal, protein the bricks
+- Situation: Bunty downs his fourth protein shake before lunch on advice from "a stranger at the gym"; the muscle warehouse is drowning in protein crates but nobody builds because he hasn't trained since Tuesday; that evening he shakes the shaker overhead and calls it a workout
+- Hook: STOMACH "Fourth shake. It's not even lunch." (pattern: canteen manager deadpans a ridiculous intake count)
+- Best joke: STOMACH "He says shaking it counts as a workout." (music stops dead, Brain's BOSS mug drips, then referee whistle + red card SHAKING ISN'T A WORKOUT); runner-up BRAIN "A stranger. At the gym."
+- Last line: BICEPS "Follow last rep club." BRAIN "...I've unfollowed the stranger." (callback to the hook's stranger)
+- Main claim: in a meta-analysis of 49 trials (1,863 healthy adults doing resistance training), protein supplementation added to training-induced gains in strength and muscle size, and gains in fat-free mass stopped increasing beyond about 1.6 g/kg/day total protein (an estimate, not a hard cutoff); ISSN position stand: 1.4–2.0 g/kg/day is sufficient for most exercising people, whole foods can cover it, spread doses every 3–4 h
+- Sources (abstracts via web search only; bjsm.bmj.com, jissn.biomedcentral.com, openrepository.aut.ac.nz, news.mcmaster.ca blocked by session network):
+  - Morton et al. 2018, Br J Sports Med 52(6):376–384, systematic review + meta-analysis + meta-regression — https://doi.org/10.1136/bjsports-2017-097608 (PubMed 28698222)
+  - Jäger et al. 2017, J Int Soc Sports Nutr 14:20, ISSN position stand: protein and exercise — https://doi.org/10.1186/s12970-017-0177-8 (PubMed 28642676)
+- Characters (speaking): Stomach (am_onyx), Brain (bm_george), Biceps (am_puck); silent: Bunty, Night Shift cells (idle builders)
+- Setting/weather: home kitchen, foggy winter morning (walker in the fog, chai steam) → inside the biceps warehouse (maroon fibre bands, crates) → dark UI room → navy time card → same kitchen at night (moon, streetlight, pendant lamp) → chunky red card → time card → same kitchen, golden morning → cream save card
+- Shot types: A (kitchen, Bunty front view behind counter, belly cutaway with Stomach, biceps zoom bubble, Brain call window, SHAKES counter 4 → 1), F (inside the biceps), C (UI bars 1.0 / 1.6 / 2.5 g/kg with gains meters levelling off, "+COST" coins), D (chunky red card), time cards, G (save card)
+- Visual jokes: SHAKES counter badge (4 red → 1 green), "BUILT TODAY: 0" sign, crates still being delivered, a Night Shift builder asleep, crate falls on the punchline, cobweb on the gym bag, BOSS mug drips, fridge note EAT/GYM/ZZZ in the payoff
+- Save card: PROTEIN, SORTED — TRAIN HARD · ~1.6 G/KG · REAL FOOD · SPREAD IT
+- Duration: 54.5 s, 1080x1920, 30 fps, -14.0 LUFS, -1.3 dBTP, 94 words (1.72 w/s), 4.6 MB
+- File: lastrep-2026-12-18-fourth-shake.mp4
+- Tsukuyomi: post 37434af5-549a-4a9b-b0f1-3306ccbd6d27, status queued, publish_at 2026-12-20T05:25:10Z, account last.repclub
+- Engine/cast: rebuilt v9 from scratch (no saved engine available): Bunty front-view rig with 2-bone IK arms (shake at chest / overhead / hold), Stomach (J-shaped, apron, clipboard), Brain call window, Biceps, Night Shift, kitchen set in 3 moods with foreground counter layer, warehouse, UI bars, chunky red card, time cards, save card; earshot procedural SFX + numpy chiptune; Claude files not reachable from the cloud session, so not saved there
