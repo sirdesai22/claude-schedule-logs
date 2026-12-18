@@ -105,6 +105,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Prachandagad | Pruh-chund-gudd |
 | Mavlas (Part 4) | Maav-luz |
 | 1646 (year) | Sixteen forty-six |
+| Kashi | Kaa-shee |
+| swayamvara | swuh-yum-vuh-ruh |
+| Amba | Um-baa |
+| Ambika | Um-bi-kaa |
+| Ambalika | Um-baa-li-kaa |
+| Shalva | Shaal-vuh |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -129,6 +135,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Chitrangada (Part 4): ink warrior silhouette with crown and sword; the gandharva: glowing pale-teal figure with gold crown, gold bow and flowing scarf, teal aura; fallen sword planted in the ground.
 - Vichitravirya (Part 4, boy king): light warm skin, gold mukut, deep-blue dhoti, ivory sash, seated on the big maroon-and-gold throne of Hastinapur.
 - Ichha-mrityu explainer (Part 4): ink + gold ornament frame, diya, Rozha One title; Death = faceless cold-blue mist knocking at a gold-studded door (never a figure).
+- Kashi princesses (added Part 5): warm skin, black hair in a top bun, red bindi, gold earrings; Amba (eldest) saffron sari, maroon pallu, gold border, gold tiara; Ambika deep-teal sari, light-teal pallu; Ambalika rose-pink sari, light-pink pallu; veiled (pallu over head) on the chariot.
+- Bhishma (Part 5): same young design; poses: on the chariot with right arm raised (challenge) and bow in left hand, archer stance (left arm out with bow, right drawing), lowering the bow (sparing Shalva). Chariot: maroon body with gold trim and studs, gold-spoked wheel, two white horses, white flag with a green palm-tree (tala) emblem.
+- Shalva (added Part 5): warm-brown skin, black moustache, silver crown with blue jewel, deep-blue dhoti, silver sash; chariot with a blue flag and brown horses; defeated = ink silhouette with silver crown; Amba's memory of him = gold ghost silhouette.
+- Kashi swayamvara hall (Part 5): golden arches, garlands, palace with three gold domes and saffron flags, kings as dark silhouettes with gold crowns.
+- Rendering (Part 5): SVG frame(t) in HTML + Playwright Chromium (4 pages, ~45s) + ffmpeg; earshot catalogue SFX (--sound ids: horse/trot, bow/shot, clash/sword, boom/wide, gong/hit, timpani/hit); numpy raga score; mono mix at -16.6 LUFS before the limiter gives -13.9 LUFS stereo.
 - Elders: ink silhouettes. Devas showering flowers: glowing gold silhouettes on clouds with halos, arms raised, no faces (reverent).
 
 ## Character designs (Ramayan set, used in Part 1; reuse these looks)
@@ -186,7 +197,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 2 | The Prince Who Stopped a River | Shantanu finds young Devavrata holding back the Ganga with arrows; Ganga returns him | (C) A boy stops a whole river, with arrows | A father gets his son back, then falls in love again | [x] 2026-12-15 |
 | 3 | Bhishma's Terrible Vow | Devavrata renounces throne and marriage for Satyavati's father | (O) A crown prince gives up his throne and his right to ever marry, in one sentence | The gods shower flowers: "Bhishma!" | [x] 2026-12-16 |
 | 4 | The Gift of Chosen Death | Shantanu grants Bhishma ichha-mrityu | (C) Bhishma could choose the exact day he would die | Hastinapur's throne grows empty | [x] 2026-12-17 |
-| 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [ ] |
+| 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [x] 2026-12-18 |
 | 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [ ] |
 | 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (C) Three princes, one father, and one is born blind because his mother shut her eyes | Who will be king? | [ ] |
 | 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (O) A princess meets her husband and blindfolds herself forever | Her sons will be a hundred | [ ] |
