@@ -247,3 +247,26 @@
 - File: lastrep-2026-12-18-glutes-asleep.mp4
 - Tsukuyomi: NOT accepted — HTTP 429 "No posting slot is available within the next two days for this account. Keep the video and submit it again later." MP4 + caption kept in the session scratchpad for resubmission (same file = same idempotency key)
 - Engine/cast: rebuilt v11 from scratch (no saved engine available): capsule/ellipse cel-shading parts with per-part outlines, Tara side-view glute-bridge rig (shoulders fixed, hip arc, 2-bone IK legs to planted feet, IK arm to an end-on dumbbell), Glutes character with desk, Brain call window, fibre workers (lounge/stand), gym corner set in storm + golden moods, inside-glutes set, UI bars, time card, save card; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-19 — run 12
+- Pillar: 6 RECOVERY & HABITS (next: 1 EXERCISE)
+- Topic: muscle memory / comebacks — after a break, lost size and strength tend to come back faster than they were first built; restart lighter and add a little each week
+- Situation: Rep's first session back after 8 weeks off (wedding season); Biceps wakes up in a dark office, Brain wants the old weights on day 1
+- Hook: BICEPS "Eight weeks off. Who turned the lights on?" (pattern: employee back from a long leave, office reopened)
+- Best joke: BICEPS "Old weights? That was three weddings ago." (music stops dead, held reaction)
+- Last line: BICEPS "Follow last rep club." / "And please. No fourth wedding." (callback to the weddings)
+- Main claim: in one RCT (55 untrained adults), a 10-week break cost some strength and size, but it returned quickly on retraining (pre-break level after ~5 weeks per the authors); end result matched continuous training. Strength held better than size. Mechanism still debated (myonuclei vs epigenetics)
+- Sources (abstracts via web search only; pubmed, springer, mdpi, crossref blocked by session network):
+  - Halonen et al. 2024, Scand J Med Sci Sports 34(10):e14739, "Does Taking a Break Matter?" — https://pubmed.ncbi.nlm.nih.gov/39364857/ (+ Univ. Jyväskylä release: https://www.jyu.fi/en/news/breaks-in-resistance-training-do-not-impair-long-term-development-in-strength-and-muscle-size)
+  - Ogasawara et al. 2013, Eur J Appl Physiol 113:975–985 (3-wk breaks, gains matched continuous training after 24 wk) — https://doi.org/10.1007/s00421-012-2511-9
+  - Seaborne et al. 2018, Sci Rep 8:1898, epigenetic memory of hypertrophy (small study) — https://doi.org/10.1038/s41598-018-20287-3
+  - Rahmati et al. 2022, J Cachexia Sarcopenia Muscle, myonuclear permanence meta-analysis (mixed evidence) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9530508
+- Characters (speaking): Biceps (am_puck), Brain (bm_george), Night Shift (bf_emma); silent: Rep, sleeping night-shift cell
+- Setting/weather: gym at clear purple dusk with wedding string lights across the street + walker → inside the biceps (maroon fibre bands, desks under dust sheets) → Brain's pink office → chunky red card → UI room → navy time card "5 weeks later..." → same gym, golden morning → cream save card
+- Shot types: A (side-view dumbbell curl + biceps cutaway + zoom bubble + rep counter + Brain call window), F (inside the biceps), Brain office, D (red card), C (UI bars WEEK 1/2/3/5: 8/9/10/12 KG), time card, G (save card)
+- Visual jokes: MITHAI box on the bench (water bottle in payoff), calendar OCT/NOV all crossed out, "NO.1 STAFF" frame with cobweb, night-shift cell asleep on the shelf, whiteboard "DAY 1: OLD WEIGHTS!!", "PART 2" sticky note, BOSS mug, "OLD WEIGHT" tag in payoff
+- Save card: COMEBACK PLAN — LIGHTER · +WEEKLY · SHOW UP · COMES BACK
+- Duration: 46.6 s, 1080x1920, 30 fps, -14.0 LUFS, -1.0 dBTP, 92 words (1.97 w/s), 3.7 MB
+- File: lastrep-2026-12-19-comeback-notes.mp4
+- Tsukuyomi: post 20d70aec-ce58-467d-9108-b5ee3a60e0cc, status queued, publish_at 2026-12-21T11:14:12Z, account last.repclub
+- Engine/cast: rebuilt v12 from scratch (no saved engine available): mask cel-shading, Rep side-view dumbbell-curl rig (merged limb masks, forearm crease, cutaway window), Biceps/Brain/Night Shift rigs with 10 faces, gym set (dusk + golden), inside-muscle set with dust-sheet desks, Brain office set, chunky red card, UI bars, time card, save card, game-bar handle; caption font loaded with BASIC layout (no "fi" ligature); Claude files not reachable from the cloud session, so not saved there
