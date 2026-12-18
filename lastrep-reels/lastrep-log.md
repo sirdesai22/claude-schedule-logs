@@ -225,3 +225,25 @@
 - Tsukuyomi: post 91b085d3-d5ae-4476-a875-986e4d7c24b1, status queued, publish_at 2026-12-20T07:34:16Z, account last.repclub
 - Engine/cast: rebuilt v10 from scratch (no saved engine available): mask-based cel shading + outline helpers, Tara side-view rig (push-up rotating about the toes with 2-bone IK arms, kneel-sit selfie pose, joint lerp between poses, global scale), Chest/Brain/fibre-worker rigs, terrace set in overcast + golden moods with pigeon/kite/clothesline/water tank, inside-chest set with break room, UI bars, chunky cards, time card, save card, per-character caption layout (no "fi" ligature); Claude files not reachable from the cloud session, so not saved there
 - Note: session worker restarted mid-render; render re-run from saved files, same final MP4 sent once
+
+## 2026-12-18 — run 11
+- Pillar: 5 WORKOUT (next: 6 RECOVERY & HABITS)
+- Topic: progressive overload with double progression on the glute bridge: add a rep each week inside a range (8–12); hit the top two sessions in a row, add a little weight (20 → 22 kg, ~10%) and drop back to 8; log it
+- Situation: Tara has done the same 3×15 bodyweight glute bridges since August; Glutes is asleep at the desk mid-set while Brain praises "consistency"
+- Hook: BRAIN "Glutes. Are you asleep mid-set?" (pattern: employee caught asleep during their own job)
+- Best joke: GLUTES "We finished adapting in September." (music dips, Brain shocked); payoff BRAIN "You were asleep. I panicked." (music stops dead)
+- Last line: GLUTES "Follow last rep club." / "Wake me at twelve reps." (falls asleep again; callback to the hook)
+- Main claim: progressive overload — raise the demand gradually; ACSM 2009 recommends a 2–10% load increase once the lifter can do 1–2 reps over the target on two consecutive sessions (evidence grade B); in one 8-week trial of 43 trained adults, adding reps and adding load both built muscle similarly (strength slightly favoured load, uncertain)
+- Sources (abstracts via web search only; peerj.com, sfu.ca, acsm.org, ovid.com, tourniquets.org blocked by session network):
+  - Plotkin et al. 2022, PeerJ 10:e14142, "Progressive overload without progressing load?" — https://pubmed.ncbi.nlm.nih.gov/36199287/
+  - ACSM 2009 Position Stand, Progression models in resistance training for healthy adults, Med Sci Sports Exerc 41(3):687–708 — https://pubmed.ncbi.nlm.nih.gov/19204579/
+  - Neto et al. 2020, J Sports Sci Med 19(1):195–203, gluteus maximus activation systematic review (hip thrust variants very high activation) — https://pubmed.ncbi.nlm.nih.gov/32132843/
+- Characters (speaking): Brain (bm_george), Glutes (af_bella, first appearance); silent: Tara, fibre workers
+- Setting/weather: gym corner on a mat, stormy night (rain, lightning, walker with umbrella) → inside the glutes (maroon fibre bands, lounging workers, CHALLENGE chart flat → rising) → dark UI room → navy time card "4 weeks later..." → same gym, golden morning → cream save card
+- Shot types: A (side-view glute bridge + glute cutaway + zoom bubble + rep counter + Brain call window), F (inside the glutes), C (UI bars WEEK 1–4 and +REPS / +WEIGHT), time card, G (save card)
+- Visual jokes: Glutes' desk nameplate "ZZZ", wall calendar every day "15" (AUG) → 8/10/12 progression (NOV), "SAME AS LAST WEEK" sign, worker reading NEWS in a deck chair, sleeping worker in hard hat, BOSS mug, two green ticks for "twice"
+- Save card: ADD A LITTLE — SAME LIFT · +1 REP · THEN +KG · LOG IT
+- Duration: 52.77 s, 1080x1920, 30 fps, -14.1 LUFS, -1.6 dBTP, 96 words (1.82 w/s), 4.1 MB
+- File: lastrep-2026-12-18-glutes-asleep.mp4
+- Tsukuyomi: NOT accepted — HTTP 429 "No posting slot is available within the next two days for this account. Keep the video and submit it again later." MP4 + caption kept in the session scratchpad for resubmission (same file = same idempotency key)
+- Engine/cast: rebuilt v11 from scratch (no saved engine available): capsule/ellipse cel-shading parts with per-part outlines, Tara side-view glute-bridge rig (shoulders fixed, hip arc, 2-bone IK legs to planted feet, IK arm to an end-on dumbbell), Glutes character with desk, Brain call window, fibre workers (lounge/stand), gym corner set in storm + golden moods, inside-glutes set, UI bars, time card, save card; Claude files not reachable from the cloud session, so not saved there
