@@ -106,3 +106,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.8s (2026-12-19-not-hungry-fries.mp4, 6.6 MB)
 - Tsukuyomi: post 1655670e-3577-4115-9c0d-266b4caa44bc, status queued, publish_at 2026-12-20T09:03:15Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from ~/.claude/skills (no earshot SKILL.md, used its CLI); GSAP from npm; crunch + crowd gasp synthesized in numpy; audio muxed from own mix at -14.0 LUFS (stereo duplication needed -2.7 dB)
+
+## Case 008 — 2026-12-19
+- Category: 1. TEXTING & GROUP CHATS
+- Crime: sent eleven voice notes in a row, each starting with "okay, so…"
+- Hook: "This man sent you eleven voice notes. In a row."
+- Charge: unlawful broadcasting, in the first degree
+- Evidence: A) every single one begins with "okay, so"; B) twenty-three minutes in total, and the last one says "anyway, I'll just text you"
+- Excuse: "My thumbs were tired. My mouth was not."
+- Verdict: Guilty
+- Sentence: "You will listen to all eleven. At normal speed. In public. Without headphones."
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: warm-beige skin, black curly mop with short beard, brass stud earring, green bomber jacket, yellow tee, dark trousers, white sneakers; plus two bus passengers (grey bun / pink jacket; brown cap / blue jacket)
+- Duration: 32.0s (2026-12-19-eleven-voice-notes.mp4, 6.9 MB)
+- Tsukuyomi: post fd356418-5f2b-468c-b58a-ea63e9f4a967, status queued, publish_at 2026-12-20T14:22:59Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from ~/.claude/skills (no earshot SKILL.md, used its CLI); GSAP from npm; crowd gasp layered from pitched earshot gasps; audio muxed from own mix, -14.0 LUFS, true peak -1.2 dBTP
