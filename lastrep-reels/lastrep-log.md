@@ -270,3 +270,27 @@
 - File: lastrep-2026-12-19-comeback-notes.mp4
 - Tsukuyomi: post 20d70aec-ce58-467d-9108-b5ee3a60e0cc, status queued, publish_at 2026-12-21T11:14:12Z, account last.repclub
 - Engine/cast: rebuilt v12 from scratch (no saved engine available): mask cel-shading, Rep side-view dumbbell-curl rig (merged limb masks, forearm crease, cutaway window), Biceps/Brain/Night Shift rigs with 10 faces, gym set (dusk + golden), inside-muscle set with dust-sheet desks, Brain office set, chunky red card, UI bars, time card, save card, game-bar handle; caption font loaded with BASIC layout (no "fi" ligature); Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-19 — run 13
+- Pillar: 1 EXERCISE (next: 2 MUSCLE SCIENCE)
+- Topic: squat depth — tiny half/quarter reps vs going deeper with a lighter weight; deep squats trained the glutes (and adductors) more in one small study, quads grew about the same
+- Situation: Bunty does fast quarter goblet squats with a heavy dumbbell; Quads asks if it's a squat or a nod; Glutes is asleep on the closed "bottom floor"
+- Hook: QUADS "Is this a squat... or a nod?" (pattern: employee questions whether the job is even happening)
+- Best joke: BRAIN "Lighter?! In front of people?!" / QUADS "They're all... on their phones." (music stops dead, held beat, two background lifters scrolling)
+- Last line: QUADS "Follow last rep club." / "Squats, not nods." (callback to the hook)
+- Main claim: in one small RCT (17 men, 10 weeks, 2x/week), full squats grew gluteus maximus ~6.7% vs ~2.2% for half squats (adductors 6.2% vs 2.7%); knee extensors ~4.9% vs ~4.6% (about the same). Reviews: full ROM tends to equal or beat partial ROM for lower-body growth, evidence mixed on size of effect
+- Sources (abstracts via web search only; pubmed, pmc, springer, vuir blocked by session network):
+  - Kubo, Ikebukuro & Yata 2019, Eur J Appl Physiol 119:1933–1942, "Effects of squat training with different depths on lower limb muscle volumes" — https://doi.org/10.1007/s00421-019-04181-y
+  - Pallarés et al. 2021, Scand J Med Sci Sports, ROM meta-analysis (16 studies; full ROM > partial for strength and lower-limb hypertrophy) — https://pubmed.ncbi.nlm.nih.gov/34170576/
+  - Schoenfeld & Grgic 2020, SAGE Open Med 8, ROM systematic review — https://doi.org/10.1177/2050312120901559
+  - Wolf et al. 2023, Int J Strength Cond, partial vs full ROM meta-analysis (trivial overall difference favouring full ROM; long-length partials may work) — https://journal.iusca.org/index.php/Journal/article/download/182/250/5033
+  - Kassiano et al. 2023, J Strength Cond Res, "Which ROMs Lead to Rome?" — https://pubmed.ncbi.nlm.nih.gov/36662126/
+- Characters (speaking): Quads (af_bella, first speaking role), Brain (bm_george); silent: Bunty, Glutes (asleep, then awake with mug), two background lifters on phones
+- Setting/weather: gym on a sunny winter afternoon, kids playing street cricket outside → inside the leg (maroon, TOP/BOTTOM floors, elevator) → dark UI room → chunky red card → same gym → chunky green card → same gym, golden late afternoon → cream save card
+- Shot types: A (side-view goblet squat rig + thigh cutaway + Quads bubble + rep counter + Brain call window), F (inside the leg), C (UI bars HALF +2.2% / DEEP +6.7% / QUADS ~SAME), D (red card HALF REPS, green card SIT DEEP), G (save card)
+- Visual jokes: wicketkeeper outside doing a perfect deep squat, "LEG DAY: MONDAY → SOMEDAY" poster, "WAKE IF DEEP" note, "ZZZ" nameplate on Glutes' desk, BOSS mug, lifters on phones
+- Save card: SQUAT DEEP — LIGHTER · HEELS DOWN · SIT DEEP · CONTROL
+- Duration: 52.2 s, 1080x1920, 30 fps, -14.0 LUFS, -1.1 dBTP, 95 words (1.82 w/s), 5.8 MB, max 48 colours/frame
+- File: lastrep-2026-12-19-squat-or-nod.mp4
+- Tsukuyomi: post 6250f727-5f92-42f8-b8bc-f2ea16349d3c, status queued, publish_at 2026-12-21T15:12:07Z, account last.repclub
+- Engine/cast: rebuilt v13 from scratch (no saved engine available): 3D-normal cel-shaded capsules/ellipses with group outlines, Bunty side-view goblet-squat rig (FK legs from planted ankle, IK arms locked to the dumbbell), Quads/Glutes/Brain staff with 10 faces, gym set (noon + golden), inside-leg two-floor set, UI bars, chunky cards, save card, 48-colour quantize per frame; Claude files not reachable from the cloud session, so not saved there
