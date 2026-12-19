@@ -306,7 +306,7 @@
 - Sources (abstracts via web search only; pubmed, pmc, springer, wiley, crossref blocked by session network):
   - Folland & Williams 2007, Sports Med 37(2):145–168, "The adaptations to strength training: morphological and neurological contributions to increased strength" — https://doi.org/10.2165/00007256-200737020-00004
   - Seynnes, de Boer & Narici 2007, J Appl Physiol 102:368–373, "Early skeletal muscle hypertrophy and architectural changes in response to high-intensity resistance training" — https://pubmed.ncbi.nlm.nih.gov/17053104/
-  - Siddique et al. 2020, Sports Med 50(6):1107–1128, "Determining the sites of neural adaptations to resistance training: a systematic review and meta-analysis" (small cortical + spinal changes) — https://doi.org/10.1007/s40279-020-01258-z
+  - Siddique et al. 2020, Sports Med 50(6):1107–1128, "Determining the sites of neural adaptations to resistance training: a systematic review and meta-analysis" (small cortical + spinal changes) — https://research.monash.edu/en/publications/determining-the-sites-of-neural-adaptations-to-resistance-trainin/
   - Del Vecchio et al. 2019, J Physiol 597:1873–1887, force gain after 4 weeks mediated by motor unit recruitment and rate coding (small study) — https://pubmed.ncbi.nlm.nih.gov/30727028/
   - ACSM 2009 position stand, progression models (progressive overload) — https://pubmed.ncbi.nlm.nih.gov/19204579/
 - Characters (speaking): Brain (bm_george), Biceps (am_puck); silent: Bunty
