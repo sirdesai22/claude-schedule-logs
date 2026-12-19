@@ -91,3 +91,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.2s (2026-12-19-quick-call.mp4, 6.6 MB)
 - Tsukuyomi: post 95093254-d847-45e1-a8a6-19faabd80b05, status queued, publish_at 2026-12-19T08:49:00Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from ~/.claude/skills, earshot used through its CLI; GSAP from npm; audio muxed from own -14 LUFS mix with limiter (true peak -1.1 dBFS)
+
+## Case 007 — 2026-12-19
+- Category: 2. FOOD
+- Crime: said "I'm not hungry", then ate half your fries
+- Hook: "She said, I'm not hungry. Then she ate half your fries."
+- Charge: possession of an appetite, with intent to deny it
+- Evidence: A) "just one fry", requested fourteen times (tally marks); B) she then said "you should have got a large"
+- Excuse: "I wasn't hungry. They just taste better from your plate."
+- Verdict: Guilty
+- Sentence: "For one year, you will order large fries. They will arrive half eaten. By someone who wasn't hungry."
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: tan skin, two blonde braids, brass stud earrings, mint cardigan over white tee, blue jeans, red sneakers; plus a mystery hand (purple sleeve) in the sentence
+- Duration: 33.8s (2026-12-19-not-hungry-fries.mp4, 6.6 MB)
+- Tsukuyomi: post 1655670e-3577-4115-9c0d-266b4caa44bc, status queued, publish_at 2026-12-20T09:03:15Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from ~/.claude/skills (no earshot SKILL.md, used its CLI); GSAP from npm; crunch + crowd gasp synthesized in numpy; audio muxed from own mix at -14.0 LUFS (stereo duplication needed -2.7 dB)
