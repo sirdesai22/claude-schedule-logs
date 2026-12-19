@@ -318,3 +318,28 @@
 - File: lastrep-2026-12-19-spot-the-difference.mp4 (sha256 dd663e5bfbab2e3b…)
 - Tsukuyomi: NOT accepted — HTTP 429 "No posting slot is available within the next two days for this account. Keep the video and submit it again later." Upload step succeeded; MP4 + caption attached to the run report for resubmission (reuse the same MP4 so the idempotency key matches)
 - Engine/cast: rebuilt v14 from scratch (no saved engine available): offset-mask cel shading + inner/outer outlines, Bunty front-view mirror-selfie flex rig (5-finger fist, phone grip), Brain/Biceps staff with 8 faces + lip sync from audio envelope, gym mirror set (rain + golden), office/cable-room set, zoom bubble + cutaway, UI bars, chunky red card, time card, save card, per-frame 48-colour quantize; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-19 — run 15
+- Pillar: 3 NUTRITION (next: 4 MYTH CHECK)
+- Topic: caffeine doesn't add energy, it blocks the "tired" signal (adenosine); small average gym boost when taken ~1 h before; late caffeine costs sleep
+- Situation: Rep curls at 10:40 p.m. mid-yawn; Brain hires CAFFEINE as a consultant, who "fixes" tiredness by taping over the TIRED inbox; at 2 a.m. Caffeine is still in the building and the night shift can't clock in
+- Hook: BICEPS "He's yawning. Mid-rep." (pattern: employee reports the human's own body language)
+- Best joke: CAFFEINE "I'm still in the building." (music stops dead, night shift go dead-eyed) / BRAIN "You said one hour!" CAFFEINE "That's when I start."
+- Last line: BRAIN "Quick one. New consultant. It's called... sleep." (callback to "I hired a consultant")
+- Main claim: late caffeine reduced total sleep by ~45 min on average (24 studies); coffee ≥8.8 h before bed. Supporting: caffeine blocks adenosine receptors (sleepiness signal) and can't replace sleep; ISSN: 3–6 mg/kg ~60 min before, very high doses not needed; small average strength boost; lower perceived effort
+- Sources (abstracts via web search; pubmed/pmc/jissn/springer/frontiers blocked by session network):
+  - Gardiner et al. 2023, Sleep Med Rev 69:101764, "The effect of caffeine on subsequent sleep: a systematic review and meta-analysis" — https://eprints.leedsbeckett.ac.uk/id/eprint/9625
+  - Guest et al. 2021, JISSN 18:1, "ISSN position stand: caffeine and exercise performance" — https://doi.org/10.1186/s12970-020-00383-4
+  - Grgic et al. 2018, JISSN 15:11, "Effects of caffeine intake on muscle strength and power: a systematic review and meta-analysis" — https://doi.org/10.1186/s12970-018-0216-0
+  - Doherty & Smith 2005, Scand J Med Sci Sports, "Effects of caffeine ingestion on rating of perceived exertion during and after exercise: a meta-analysis" — https://pubmed.ncbi.nlm.nih.gov/15773860/
+  - Reichert et al. 2022, J Sleep Res, "Adenosine, caffeine, and sleep-wake regulation: state of the science and perspectives" — https://pubmed.ncbi.nlm.nih.gov/35575450/
+  - Urry & Landolt 2015, Curr Top Behav Neurosci, "Adenosine, caffeine, and performance" (caffeine can't substitute for sleep) — https://pubmed.ncbi.nlm.nih.gov/24549722/
+- Characters (speaking): Biceps (am_puck), Brain (bm_george), CAFFEINE consultant (am_michael, NEW cast member); silent: Rep, Night Shift x3
+- Setting/weather: gym at 10:40 p.m., clear moonlit night (city lights, walker outside, lifter asleep on the bench) → Brain's pink office (TIRED mail-slot cabinet) → dark UI room → navy time card "2 a.m. ..." → navy night-shift lobby (REPAIR BAY door, bedroom CAM monitor) → chunky red card LATE COFFEE → navy time card "one week later..." → same gym, golden 7 a.m. → cream save card
+- Shot types: A (side-view curl rig + biceps cutaway + Biceps bubble + rep counter + Brain/Caffeine call windows), F (Brain's office, night-shift lobby), C (UI bars ~60 MIN / EASIER / +SMALL; SLEEP LOST ~45 MIN, "average, 24 studies"; ITEM GET COFFEE 10:40PM), D (chunky red card), time cards, G (save card)
+- Visual jokes: lifter asleep on the bench with Zs (gone in the morning, water bottle instead), monitor "INBOX 0 :)" while unread envelopes pile up, "LETS ALIGN" poster, door note "OPENS WHEN HE SLEEPS", bedroom CAM showing Rep wide awake at 2:00, BOSS mug
+- Save card: CAFFEINE RULES — NO MEGA DOSE · 1 HR BEFORE · NOT NEAR BED · SLEEP FIRST
+- Duration: 53.5 s, 1080x1920, 30 fps, -14.2 LUFS, -1.1 dBTP (ffmpeg ebur128), 95 words (1.78 w/s), 4.4 MB, ≤48 colours/frame, 4x4 block check passed
+- File: lastrep-2026-12-19-tired-not-fixed.mp4
+- Tsukuyomi: NOT accepted — HTTP 429 "No posting slot is available within the next two days for this account. Keep the video and submit it again later." Upload step succeeded; MP4 + caption attached to the run report for resubmission (reuse the same MP4 so the idempotency key matches)
+- Engine/cast: rebuilt v15 from scratch (no saved engine available): offset-mask cel shading, group outlines + inner lines, no-ligature hard-edged captions with shared baseline, Rep side-view curl rig (scale k, IK fist on dumbbell, biceps cutaway), Biceps/Brain/Caffeine/Night Shift with 8 faces + audio lip sync, gym set (night + golden), Brain's office, night-shift lobby, UI bars, chunky red card, time card, save card; Claude files not reachable from the cloud session, so not saved there (engine + cast attached to the run report instead)
