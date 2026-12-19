@@ -126,6 +126,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Drupada | Droo-puh-duh |
 | Shikhandi | Shi-khun-dee |
 | guru | goo-roo |
+| Janaka | Jun-uk |
+| viryashulka | veer-yuh-shool-kaa |
+| Ayodhya (Part 6) | Uh-yo-dhyaa |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -193,6 +196,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Rama / Lakshmana (Part 5): same teen designs; poses: walking behind Vishvamitra, bowing in namaste toward Ahalya.
 - Shiva's bow teaser (Part 5): huge golden bow on a maroon pedestal in a night hall at Mithila, light rays, three ink king silhouettes straining.
 - Rendering (Part 5): SVG frame(t) in HTML + Playwright Chromium (4 pages, ~70s) + ffmpeg; earshot catalogue SFX; numpy raga score (Yaman/Bhairav, tanpura, tabla, dhol); mono mix -16.8 LUFS -> -13.9 LUFS stereo.
+- Janaka (added Part 6): rajarshi (sage-king): warm-brown skin, white beard + moustache, grey-white hair, gold mukut with maroon jewel, saffron tilak, ivory upper robe with saffron sash, cream dhoti with gold hem, rudraksha mala + gold necklace; poses: ploughing with a golden plough, hand raised in a vow, mouth open in awe.
+- Sita (added Part 6): warm-brown skin, red sari with gold border, gold blouse, saffron pallu over the head with gold edge, gold head chain, red bindi, gold earrings; calm gentle smile, hands folded at the waist. Baby Sita: ivory swaddle with gold edge in a golden glow rising from a furrow.
+- Shiva's bow (Part 6): huge gold bow with maroon grip and maroon jewels, glowing; carried in a dark-iron chest with gold studs on eight wheels pulled by rows of gold-rimmed ink silhouettes; faint maroon trishul + ivory crescent behind it in the divine shot (no figure of Shiva). Breaks into two halves with shock rings and lightning.
+- Parashurama teaser (Part 6): ink silhouette with tall jata and long beard, gold rim glow, axe (parashu) raised, on a stormy blue road with rain and lightning. Full design in Part 7 (reverent: he is an avatar of Vishnu).
+- Rendering (Part 6): same pipeline (SVG frame(t) + Playwright 4 pages, ~2 min; earshot SFX; numpy raga score; -14.0 LUFS, -0.6 dBTP).
 - Explainers (Part 4): DHARMA in Rozha One with diya on ink + gold mandala frame; maroon-gold shield over ivory villager silhouettes; guard silhouette (gold rim) before a burning village.
 
 ## Character designs (Shivaji Maharaj set, used in Part 1; reuse these looks)
@@ -271,7 +279,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 3 | Vishvamitra's Demand | Sage takes teenage Ram and Lakshman | (O) A king is asked to hand over his son to fight demons | Into the forest | [x] 2026-12-16 |
 | 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [x] 2026-12-17 |
 | 5 | Ahalya | Ahalya, unseen in penance (never stone in Valmiki), freed when Rama arrives | (O) A woman appears out of thin air in an empty ashram (used) | Mithila awaits | [x] 2026-12-18 |
-| 6 | Shiva's Bow | Sita's swayamvara, the bow breaks | (O) Kings can't even lift it; Ram breaks it | Parashurama arrives furious | [ ] |
+| 6 | Shiva's Bow | Janaka's court: Rama lifts, strings and breaks Shiva's bow (Valmiki: no gathered swayamvara at that moment; kings had tried before) | (C) It takes five thousand men to drag one bow into King Janaka's hall (used) | Parashurama arrives furious | [~] rendered 2026-12-19, Tsukuyomi 429, awaiting resubmission |
 | 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) The axe-sage who destroyed kings blocks the wedding road | Ayodhya plans a coronation | [ ] |
 | 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) One maid's words change a kingdom | Two old boons | [ ] |
 | 9 | Two Boons | Kaikeyi's demands | (O) The night before his crowning, a king is asked to exile his son | Ram smiles | [ ] |
