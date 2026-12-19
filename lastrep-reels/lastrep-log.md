@@ -294,3 +294,27 @@
 - File: lastrep-2026-12-19-squat-or-nod.mp4
 - Tsukuyomi: post 6250f727-5f92-42f8-b8bc-f2ea16349d3c, status queued, publish_at 2026-12-21T15:12:07Z, account last.repclub
 - Engine/cast: rebuilt v13 from scratch (no saved engine available): 3D-normal cel-shaded capsules/ellipses with group outlines, Bunty side-view goblet-squat rig (FK legs from planted ankle, IK arms locked to the dumbbell), Quads/Glutes/Brain staff with 10 faces, gym set (noon + golden), inside-leg two-floor set, UI bars, chunky cards, save card, 48-colour quantize per frame; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-19 — run 14
+- Pillar: 2 MUSCLE SCIENCE (next: 3 NUTRITION)
+- Topic: beginners get stronger before they look bigger — early strength gains come partly from the nervous system learning the lift; muscle growth starts too but is slower to see
+- Situation: Bunty takes a mirror selfie one month in and compares day-1 and day-30 photos; Brain finds no difference, Biceps points to the curl log (+3 kg); Brain discovers its own cables got tidy, takes the credit, then wants to switch programs
+- Hook: BRAIN "Day one. Day thirty. Spot the difference." (pattern: performance review / spot-the-difference on progress photos)
+- Best joke: BRAIN "So the strength... was me." (music stops dead, held beat, Brain's own photo appears in the EMPLOYEE OF THE MONTH frame) / BICEPS "...The haircut?"
+- Last line: BICEPS "Follow last rep club." / BRAIN "...Nice haircut, though." (callback to the hook)
+- Main claim: early in training, strength tends to rise faster than muscle size; neural adaptations contribute most early on while hypertrophy also starts at the onset. In one small study, 5 weeks of training raised strength ~39% and quadriceps size ~6.5–7.4%
+- Sources (abstracts via web search only; pubmed, pmc, springer, wiley, crossref blocked by session network):
+  - Folland & Williams 2007, Sports Med 37(2):145–168, "The adaptations to strength training: morphological and neurological contributions to increased strength" — https://doi.org/10.2165/00007256-200737020-00004
+  - Seynnes, de Boer & Narici 2007, J Appl Physiol 102:368–373, "Early skeletal muscle hypertrophy and architectural changes in response to high-intensity resistance training" — https://pubmed.ncbi.nlm.nih.gov/17053104/
+  - Siddique et al. 2020, Sports Med 50(6):1107–1128, "Determining the sites of neural adaptations to resistance training: a systematic review and meta-analysis" (small cortical + spinal changes) — https://doi.org/10.1007/s40279-020-01258-z
+  - Del Vecchio et al. 2019, J Physiol 597:1873–1887, force gain after 4 weeks mediated by motor unit recruitment and rate coding (small study) — https://pubmed.ncbi.nlm.nih.gov/30727028/
+  - ACSM 2009 position stand, progression models (progressive overload) — https://pubmed.ncbi.nlm.nih.gov/19204579/
+- Characters (speaking): Brain (bm_george), Biceps (am_puck); silent: Bunty
+- Setting/weather: gym mirror, rainy blue evening (city lights, walker with umbrella) → Brain's pink office / NERVOUS SYSTEM cable room → dark UI room → chunky red card → navy time card "12 weeks later..." → same mirror shot, golden morning → cream save card
+- Shot types: A (front-view mirror-selfie flex rig + arm cutaway + Biceps zoom bubble + Brain call window + polaroids), F (inside: nervous-system cable room), C (UI bars STRENGTH +39% / SIZE +7%, "one small study, 5 weeks"; CURL +3KG log bar), D (red card PLAN HOP?), time card, G (save card)
+- Visual jokes: "NO SELFIES" sticky note on the mirror, WEEK 1 photo of tangled cables, EMPLOYEE OF THE MONTH frame ("?" → Brain), PLAN 5 stack on the desk, BOSS mug
+- Save card: STRONGER FIRST — NERVES FAST · SIZE SLOWER · LOG LIFTS · SAME PLAN
+- Duration: 53.7 s, 1080x1920, 30 fps, -14.0 LUFS, -2.3 dBTP, 94 words (1.75 w/s), 4.9 MB, max 48 colours/frame
+- File: lastrep-2026-12-19-spot-the-difference.mp4 (sha256 dd663e5bfbab2e3b…)
+- Tsukuyomi: NOT accepted — HTTP 429 "No posting slot is available within the next two days for this account. Keep the video and submit it again later." Upload step succeeded; MP4 + caption attached to the run report for resubmission (reuse the same MP4 so the idempotency key matches)
+- Engine/cast: rebuilt v14 from scratch (no saved engine available): offset-mask cel shading + inner/outer outlines, Bunty front-view mirror-selfie flex rig (5-finger fist, phone grip), Brain/Biceps staff with 8 faces + lip sync from audio envelope, gym mirror set (rain + golden), office/cable-room set, zoom bubble + cutaway, UI bars, chunky red card, time card, save card, per-frame 48-colour quantize; Claude files not reachable from the cloud session, so not saved there
