@@ -120,6 +120,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Murumbdev | Moo-rumb-dave |
 | Rajgad | Raaj-gudd |
 | Bijapur (Part 5) | Bee-jaa-poor |
+| Parashurama (Part 6) | Puh-ruh-shoo-raam |
+| Shiva | Shiv |
+| tapasya (Mahabharat) | tuh-pus-yaa |
+| Drupada | Droo-puh-duh |
+| Shikhandi | Shi-khun-dee |
+| guru | goo-roo |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -149,6 +155,13 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Shalva (added Part 5): warm-brown skin, black moustache, silver crown with blue jewel, deep-blue dhoti, silver sash; chariot with a blue flag and brown horses; defeated = ink silhouette with silver crown; Amba's memory of him = gold ghost silhouette.
 - Kashi swayamvara hall (Part 5): golden arches, garlands, palace with three gold domes and saffron flags, kings as dark silhouettes with gold crowns.
 - Rendering (Part 5): SVG frame(t) in HTML + Playwright Chromium (4 pages, ~45s) + ffmpeg; earshot catalogue SFX (--sound ids: horse/trot, bow/shot, clash/sword, boom/wide, gong/hit, timpani/hit); numpy raga score; mono mix at -16.6 LUFS before the limiter gives -13.9 LUFS stereo.
+- Amba (Part 6): same Kashi design (saffron sari, maroon pallu, gold tiara, top bun, bindi); poses: hook close-up with stern brows between two glowing ghost silhouettes of herself (ivory = this life, gold = next life) before a fire on indigo; pleading/sad before Shalva; kneeling namaste before Parashurama; seated tapasya with closed eyes between two diyas; gold silhouette fading into rising sparks (leaving this life, abstract, never shown burning).
+- Shalva (Part 6 pose): turned away with arm thrust out (rejection) in an indigo hall.
+- Parashurama (Part 6): same design; axe raised in right hand, forest ashram with hut and fire; battle as ink silhouette with a bow (duel at Kurukshetra, 23-day counter on a sun disc).
+- Lord Shiva (added Part 6, reverent): pale ash-blue skin, eyes closed and calm, dark jata topknot with gold bands and an ivory crescent moon, gold third-eye mark, rudraksha mala, gold necklace/armlets, ochre-brown dhoti, right hand raised in blessing (abhaya), golden trishul with maroon damaru in left hand, large golden halo, body glow, gold light rays and falling petals. Never comedic.
+- Ichha-mrityu explainer (Part 6): maroon gold-studded door with a gold padlock on ink, gold Bhishma silhouette inside holding a gold key.
+- Drupada's palace (Part 6): indigo night, domed palace silhouette with gold-lit arched windows, saffron flag, moon; newborn Shikhandi in a maroon-gold cradle with halo glow and the name in Rozha One.
+- Rendering (Part 6): hyperframes/earshot skills not installed as skills; SVG frame(t) in HTML + Playwright Chromium (4 pages, ~85s) + ffmpeg; earshot CLI catalogue SFX; numpy raga score (Bhairav/Yaman/Bhairavi, tanpura, tabla, dhol); mono mix -14 LUFS then -3 dB for stereo = -14.2 LUFS.
 - Elders: ink silhouettes. Devas showering flowers: glowing gold silhouettes on clouds with halos, arms raised, no faces (reverent).
 
 ## Character designs (Ramayan set, used in Part 1; reuse these looks)
@@ -214,7 +227,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 3 | Bhishma's Terrible Vow | Devavrata renounces throne and marriage for Satyavati's father | (O) A crown prince gives up his throne and his right to ever marry, in one sentence | The gods shower flowers: "Bhishma!" | [x] 2026-12-16 |
 | 4 | The Gift of Chosen Death | Shantanu grants Bhishma ichha-mrityu | (C) Bhishma could choose the exact day he would die | Hastinapur's throne grows empty | [x] 2026-12-17 |
 | 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [x] 2026-12-18 |
-| 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [ ] |
+| 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [x] 2026-12-19 |
 | 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (C) Three princes, one father, and one is born blind because his mother shut her eyes | Who will be king? | [ ] |
 | 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (O) A princess meets her husband and blindfolds herself forever | Her sons will be a hundred | [ ] |
 | 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [ ] |
