@@ -121,3 +121,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 32.0s (2026-12-19-eleven-voice-notes.mp4, 6.9 MB)
 - Tsukuyomi: post fd356418-5f2b-468c-b58a-ea63e9f4a967, status queued, publish_at 2026-12-20T14:22:59Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from ~/.claude/skills (no earshot SKILL.md, used its CLI); GSAP from npm; crowd gasp layered from pitched earshot gasps; audio muxed from own mix, -14.0 LUFS, true peak -1.2 dBTP
+
+## Case 009 — 2026-12-20
+- Category: 3. FRIENDS & PLANS
+- Crime: ordered steak, dessert and three drinks, then said "let's just split it equally"
+- Hook: "She ordered steak, dessert, and three drinks. Then she said: let's just split it equally."
+- Charge: grand theft, divided by four
+- Evidence: A) you had a side salad and tap water; B) she said "let's tip well. Twenty-five percent." (TIP 25% circled on the bill)
+- Excuse: "It's not about the money. It's about friendship."
+- Verdict: Guilty
+- Sentence: "For one year, you will only eat side salads. And every bill will be split with the birthday party at the next table."
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: medium-brown skin, auburn curly high puff, round black glasses, lilac turtleneck, orange trousers, blue shoes; plus three birthday guests in party hats (black hair / blue top; blonde / orange top; brown hair / green top)
+- Duration: 33.6s (2026-12-20-split-it-equally.mp4, 7.8 MB)
+- Tsukuyomi: post 7fb7491d-096f-4b76-a238-b41c7528ef44, status queued, publish_at 2026-12-21T06:35:25Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npx package (dist/skills), earshot via its CLI; GSAP from npm; crowd gasp layered from pitched earshot gasps, cricket synthesized in numpy; audio muxed from own mix, -14.0 LUFS, peak -1.3 dBFS
