@@ -343,3 +343,26 @@
 - File: lastrep-2026-12-19-tired-not-fixed.mp4
 - Tsukuyomi: NOT accepted — HTTP 429 "No posting slot is available within the next two days for this account. Keep the video and submit it again later." Upload step succeeded; MP4 + caption attached to the run report for resubmission (reuse the same MP4 so the idempotency key matches)
 - Engine/cast: rebuilt v15 from scratch (no saved engine available): offset-mask cel shading, group outlines + inner lines, no-ligature hard-edged captions with shared baseline, Rep side-view curl rig (scale k, IK fist on dumbbell, biceps cutaway), Biceps/Brain/Caffeine/Night Shift with 8 faces + audio lip sync, gym set (night + golden), Brain's office, night-shift lobby, UI bars, chunky red card, time card, save card; Claude files not reachable from the cloud session, so not saved there (engine + cast attached to the run report instead)
+
+## 2026-12-20 — run 16
+- Pillar: 4 MYTH CHECK (next: 5 WORKOUT)
+- Topic: the "30-minute protein window" — protein before or after training gave the same gains in one 10-week study; total daily protein matters more than exact timing
+- Situation: Bunty finishes his last set of curls and sprints through the gym with a shaker while Brain runs a 29:59 countdown; Stomach is still unpacking the dal and eggs from lunch
+- Hook: BRAIN "Code red. The protein window is closing!" (pattern: fake emergency countdown / evacuation drill)
+- Best joke: BRAIN "But the window!" / STOMACH "It's more of a garage door." (music stops dead, shutter rolls up to reveal "OPEN ALL DAY")
+- Last line: BICEPS "Follow last rep club." / "Walk. The gains aren't leaving." (callback to "Or the gains vanish!")
+- Main claim: in one 10-week RCT (21 trained men, 25 g protein), protein before vs after training gave similar strength and muscle gains; in a meta-analysis the apparent timing benefit went away once total protein was accounted for; ISSN: aim for ~1.4–2.0 g/kg/day total, 20–40 g per meal, every 3–4 h (healthy adults who exercise)
+- Sources (abstracts via web search only; pubmed, pmc, jissn, peerj blocked by session network):
+  - Schoenfeld et al. 2017, PeerJ 5:e2825, "Pre- versus post-exercise protein intake has similar effects on muscular adaptations" — https://peerj.com/articles/2825
+  - Schoenfeld, Aragon & Krieger 2013, JISSN 10:53, "The effect of protein timing on muscle strength and hypertrophy: a meta-analysis" — https://doi.org/10.1186/1550-2783-10-53
+  - Aragon & Schoenfeld 2013, JISSN 10:5, "Nutrient timing revisited: is there a post-exercise anabolic window?" — https://doi.org/10.1186/1550-2783-10-5
+  - Jäger et al. 2017, JISSN 14:20, "ISSN Position Stand: protein and exercise" — https://doi.org/10.1186/s12970-017-0177-8
+- Characters (speaking): Brain (bm_george), Biceps (am_puck), Stomach (am_onyx); silent: Bunty, a second lifter sprinting with a shaker (payoff)
+- Setting/weather: gym on a rainy grey afternoon (running camera pan, NO RUNNING signs) → stomach canteen (warm orange, PROTEIN WINDOW shutter, chute, DAL/EGGS crates) → chunky red card 30-MIN PANIC → dark UI room → chunky green card DAILY TOTAL → UI room → navy time card "two weeks later..." → same gym, golden evening, Bunty walking calmly → cream save card
+- Shot types: A (side-view run/walk rig + biceps cutaway + Biceps zoom bubble + Brain call window + countdown timer), F (stomach canteen), C (UI bars BEFORE LIFT 25 G / AFTER LIFT 25 G / MUSCLE GAIN SAME; DAILY TOTAL 1.4-2G/KG / EVERY MEAL 20-40 G / MEALS 3-4 H APART), D (red + green chunky cards), time card, G (save card)
+- Visual jokes: NO RUNNING signs Bunty sprints past, "NO PANIC ORDERS" sign on the canteen counter, tiny "30 MIN" hatch that turns out to be a garage door, timer becomes "NO RUSH", another lifter sprinting with a shaker in the payoff, BOSS mug
+- Save card: PROTEIN TIMING — DAILY TOTAL · EVERY 3-4 H · NO SPRINT
+- Duration: 50.0 s, 1080x1920, 30 fps, -14.0 LUFS, -1.2 dBTP (ffmpeg ebur128), 93 words (1.86 w/s), 4.9 MB, ≤48 colours/frame (fixed palette per scene), 4x4 block check passed
+- File: lastrep-2026-12-20-protein-window.mp4
+- Tsukuyomi: post e2be8556-6b55-4ac4-bde5-bd6e1059052a, status queued, publish_at 2026-12-22T09:58:32Z, account last.repclub
+- Engine/cast: rebuilt v16 from scratch (no saved engine available): offset-mask cel shading, Bunty side-view run/walk FK rig with ground-contact solve + shaker hand, Brain/Biceps/Stomach staff with 8 faces + skin-coloured lids + audio lip sync, scrolling gym strip (rain + golden, parallax foreground), canteen set with roll-up shutter, UI bars, chunky cards, time card, save card, game-bar handle; Claude files not reachable from the cloud session, so not saved there
