@@ -388,3 +388,27 @@
 - File: lastrep-2026-12-20-monday-only.mp4
 - Tsukuyomi: post 5763a0a5-89e7-4161-9209-fb7552275e60, status queued, publish_at 2026-12-22T11:17:33Z, account last.repclub
 - Engine/cast: rebuilt v17 from scratch (no saved engine available): supine dumbbell-press rig (scaled redraw, IK elbow, end-on hex dumbbells), Chest staff character (two-lobe pec, badge, 9 faces), Brain, gym set (dusk/night/golden + queue silhouettes), inside-chest office, UI bars, chunky card, time card, save card; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-20 — run 18
+- Pillar: 6 RECOVERY & HABITS (next: 1 EXERCISE)
+- Topic: warm-ups — warming up tended to improve performance (79% of results across 32 studies); warm muscle is less stiff and nerve signals travel faster; long static stretching as the only warm-up can dip strength a little on average, short holds matter least
+- Situation: Rep walks into a cold 6 a.m. gym still in his hoodie and goes straight to the heavy squat; Quads are wearing a sweater; Brain says skip the warm-up; Heart (heating dept) was never called; Brain overcorrects to 20 minutes of stretching
+- Hook: QUADS "Wait. That's the heavy bar." (pattern: employee spots the boss's plan in real time and panics)
+- Best joke: QUADS "We're still in sweaters, sir." (held look to camera); runner-up: BRAIN "Great plan, team. Mine, obviously." / HEART "I'll invoice you." (music stops dead)
+- Last line: QUADS "Follow last rep club." / "And lose the sweater, sir." (callback: Brain now in a sweater)
+- Main claim: warm-up improved performance in 79% of criteria examined (32 studies, warm-ups beyond stretching); supporting: temperature-related mechanisms (less stiffness, faster nerve conduction); static stretching only: about -5% strength on average, smallest effects with holds ≤45 s (≤60 s fine per Kay & Blazevich); specific progressive warm-up evidence mixed
+- Sources (abstracts via web search only; pubmed, revistas.rcaap.pt, anatomytrains, usp blocked by session network):
+  - Fradkin, Zazryn & Smoliga 2010, J Strength Cond Res 24(1):140-148, "Effects of warming-up on physical performance: a systematic review with meta-analysis" — https://pubmed.ncbi.nlm.nih.gov/19996770/
+  - Šimić, Šarabon & Marković 2013, Scand J Med Sci Sports 23(2):131-148, "Does pre-exercise static stretching inhibit maximal muscular performance? A meta-analytical review" — https://pubmed.ncbi.nlm.nih.gov/22316148/
+  - Kay & Blazevich 2012, Med Sci Sports Exerc, "Effect of acute static stretch on maximal muscle performance: a systematic review" — https://pubmed.ncbi.nlm.nih.gov/21659901/
+  - Bishop 2003, Sports Med 33(6):439-454, "Warm up I: potential mechanisms and the effects of passive warm up on exercise performance" — https://pubmed.ncbi.nlm.nih.gov/12744717/
+  - Ribeiro et al. 2021, Motricidade, "The effect of warm-up in resistance training and strength performance: a systematic review" (specific warm-up evidence mixed) — https://revistas.rcaap.pt/motricidade/article/view/21143
+- Characters (speaking): Quads (af_bella), Brain (bm_george), Heart (af_heart, heating dept headset); silent: Rep, fibre workers
+- Setting/weather: gym at 6 a.m., cold fog (thermometer COLD, walker in shawl, flickering tube light, cobweb on the WARM UP sign) → chunky red card SKIP WARM-UP? → inside the quads (frosted maroon fibre bands, thermostat COLD→WARM, nerve sparks) → same set, STRETCH ONLY 20:00 timer with workers asleep → dark UI room → chunky green card → navy time card "10 minutes later..." → same gym, golden sunrise, hoodie hung on the rack → cream save card
+- Shot types: A (front-view back squat in power rack with safety pins, thigh cutaway + Quads zoom bubble, rep counter, Brain/Heart call windows), F (inside quads), D (red + green chunky cards), C (UI bars WARM-UP HELPED 79% / STRETCH ONLY -5% / SHORT HOLDS OK), time card, G (save card)
+- Visual jokes: cobweb on the WARM UP sign, "DAYS OFF:0" under Heart, STRETCH ONLY timer, fibre workers in sweaters then asleep, hoodie on the rack, Brain in a sweater at the end, BOSS mug
+- Save card: WARM UP FIRST — MOVE A BIT · LIGHTER SETS · THEN HEAVY
+- Duration: 54.0 s, 1080x1920, 30 fps, -14.0 LUFS, -1.3 dBTP (ffmpeg ebur128), 97 words (1.80 w/s), 6.0 MB, ≤48 colours/frame, 4x4 block check passed
+- File: lastrep-2026-12-20-cold-start.mp4
+- Tsukuyomi: NOT accepted — HTTP 429 "No posting slot is available within the next two days for this account. Keep the video and submit it again later." Upload step succeeded; MP4 + caption attached to the run report for resubmission (reuse the same MP4 so the idempotency key matches)
+- Engine/cast: rebuilt v18 from scratch (no saved engine available): front-view squat rig (knees over toes, both hands on bar, equal plates, power rack with safety pins), thigh cutaway window, new Quads staff design (teardrop with sweater/scarf), Heart staff with headset, talking-ring highlight on call windows, width-aware caption chunking; Claude files not reachable from the cloud session, so not saved there (attached to the run report instead)
