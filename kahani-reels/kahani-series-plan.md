@@ -78,6 +78,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 1630 (year) | Sixteen thirty |
 | Ramayana (in sentence) | Raa-maa-yun |
 | Rishyashringa | Rish-yuh-shring-guh |
+| Konkan | Kon-kun |
+| More (family) | Mo-ray |
+| Rairi | Rye-ree |
+| 1656 (year) | sixteen fifty-six |
 | yajna | yug-nyuh |
 | payasam | Paa-yuh-sum |
 | Kausalya | Kow-sull-yaa |
@@ -179,6 +183,8 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Lord Shiva (added Part 6, reverent): pale ash-blue skin, eyes closed and calm, dark jata topknot with gold bands and an ivory crescent moon, gold third-eye mark, rudraksha mala, gold necklace/armlets, ochre-brown dhoti, right hand raised in blessing (abhaya), golden trishul with maroon damaru in left hand, large golden halo, body glow, gold light rays and falling petals. Never comedic.
 - Ichha-mrityu explainer (Part 6): maroon gold-studded door with a gold padlock on ink, gold Bhishma silhouette inside holding a gold key.
 - Drupada's palace (Part 6): indigo night, domed palace silhouette with gold-lit arched windows, saffron flag, moon; newborn Shikhandi in a maroon-gold cradle with halo glow and the name in Rozha One.
+- Javli (Part 7): indigo jungle with hanging vines; gorge with dashed hidden path; More stronghold = wooden stockade with plain maroon pennant (no insignia) and ink guard silhouettes; Mavlas marching as ink silhouettes on red-orange with one colour Mavla in front; saffron flag rising over the stockade; Rairi = stone fort on a hill; explainer = maroon door with gold arch opening onto a road to the sea; Pratapgad = stone fort on a dusk cliff with lit windows, distant army silhouettes on the horizon. Shivaji (adult design, age ~26) pointing, colour.
+- Rendering (Part 7): same SVG-in-HTML + Playwright (6 pages, 47s) + ffmpeg; earshot make() SFX; numpy raga score (Bhairav suspense, dhol build, Yaman divine); -14 LUFS. hyperframes/manim skills not installed, so the SVG fallback was used.
 - Rendering (Part 6): hyperframes/earshot skills not installed as skills; SVG frame(t) in HTML + Playwright Chromium (4 pages, ~85s) + ffmpeg; earshot CLI catalogue SFX; numpy raga score (Bhairav/Yaman/Bhairavi, tanpura, tabla, dhol); mono mix -14 LUFS then -3 dB for stereo = -14.2 LUFS.
 - Vyasa (added Mahabharat Part 7, reverent great sage): dark-brown skin (#5B3A26, "Krishna Dvaipayana"), very tall tawny-brown matted jata with darker strands and a dark band, long dark grey-brown beard and moustache, white three-line tilak with red dot, ochre bark-cloth (valkala) robe with brown sash, rudraksha mala, tall wooden staff; poses: hook close-up with eyes glowing amber ("blazing", awe not menace), standing on a sand island in the Yamuna under gold rays with halo, seated with eyes closed holding a palm-leaf manuscript (composing the Mahabharata); night walk as ink silhouette with staff toward maroon gold-studded palace doors.
 - Satyavati (Part 7, as queen mother): same design (deep-teal sari, saffron pallu, jasmine side bun, red bindi) plus small gold crown and a grey streak in her hair.
@@ -346,7 +352,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 4 | Torna | 16-year-old takes Torna (1646) | (O) A teenager walks into a fort and takes it | (Legend) treasure found | [x] 2026-12-17 |
 | 5 | Rajgad | Building the first capital | (C) He built a capital on a mountaintop | Bijapur notices | [x] 2026-12-19 |
 | 6 | Shahaji Arrested | Bijapur arrests his father (1648) | (O) To stop the son, they jail the father | Diplomacy frees him | [x] 2026-12-20 |
-| 7 | Javli | Taking the Javli valley (1656) | (C) The forest gate to the Konkan | Pratapgad rises | [ ] |
+| 7 | Javli | Taking the Javli valley (1656) | (C) The forest gate to the Konkan | Pratapgad rises | [x] 2026-12-21 |
 | 8 | Afzal Khan Marches | Bijapur sends its general (1659) | (C) A giant army comes for a man in the hills | The tent meeting is set | [ ] |
 | 9 | The Embrace at Pratapgad | Meeting, the clash, the wagh-nakh | (O) Afzal Khan pulls him into an embrace, and a blade comes out | The ambush below | [ ] |
 | 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (C) Trapped in monsoon rain for months | A night escape | [ ] |
