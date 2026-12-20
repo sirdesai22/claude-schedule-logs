@@ -151,3 +151,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 32.8s (2026-12-20-sixteen-degrees.mp4, 4.9 MB)
 - Tsukuyomi: post c3544efc-1bde-4339-8fdc-039b57442408, status queued, publish_at 2026-12-21T14:36:50Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npx package (dist/skills), earshot via its CLI (cricket loop, gavel, stamp, gasps, teeth chatter, wind); GSAP from npm; audio muxed from own mix, -14.0 LUFS, peak -2.2 dBFS
+
+## Case 011 — 2026-12-20
+- Category: 5. COUPLES
+- Crime: promised "we watch this show together", then watched three episodes alone
+- Hook: "He said, we watch this show together. Then he watched three episodes. Alone."
+- Charge: unauthorised bingeing, three counts
+- Evidence: A) the progress bar: "we stopped here: EP 3", now EP 6 — it moved; B) when you got home he said "no spoilers, I haven't seen it", then gasped at the twist two seconds early
+- Excuse: "I was just checking it still works."
+- Verdict: NOT GUILTY (first not-guilty; the court is also guilty)
+- Sentence: "The court is on episode nine. With the volume low. This case never happened." (Coo on a tiny couch, then shreds the CASE 011 file)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: deep brown skin, short black locs, brass hoop earring, orange hoodie, grey joggers, green slides
+- Duration: 34.7s (2026-12-20-binge-alone.mp4, 4.3 MB)
+- Tsukuyomi: post 783e5b37-5cb0-4c90-9aa6-bfe883871c7f, status queued, publish_at 2026-12-22T10:27:10Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npx package (dist/skills), earshot via its CLI (gavel, stamp, paper, gasps, crowd_gasp recipe, crickets, wings, shredder, crunch, clicks); GSAP from npm; audio muxed from own mix, -14.0 LUFS, peak -1.2 dBFS
