@@ -136,3 +136,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.6s (2026-12-20-split-it-equally.mp4, 7.8 MB)
 - Tsukuyomi: post 7fb7491d-096f-4b76-a238-b41c7528ef44, status queued, publish_at 2026-12-21T06:35:25Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npx package (dist/skills), earshot via its CLI; GSAP from npm; crowd gasp layered from pitched earshot gasps, cricket synthesized in numpy; audio muxed from own mix, -14.0 LUFS, peak -1.3 dBFS
+
+## Case 010 — 2026-12-20
+- Category: 4. HOME & FAMILY
+- Crime: set the AC to sixteen degrees, then got under three blankets
+- Hook: "This man set the AC to sixteen degrees. Then he got under three blankets."
+- Charge: manufacturing winter, indoors
+- Evidence: A) the remote, hidden inside his pillowcase; B) he then asked you to make him a hot chocolate, "because it's cold" (chat bubble + mug)
+- Excuse: "I like being cold. From under a blanket."
+- Verdict: Guilty
+- Sentence: "You love sixteen degrees. You may keep them. For six months. Without a single blanket." (Coo sits on the three confiscated blankets)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: light peach skin with freckles, messy ginger hair, blue-and-white striped pyjamas, yellow fuzzy socks
+- Duration: 32.8s (2026-12-20-sixteen-degrees.mp4, 4.9 MB)
+- Tsukuyomi: post c3544efc-1bde-4339-8fdc-039b57442408, status queued, publish_at 2026-12-21T14:36:50Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npx package (dist/skills), earshot via its CLI (cricket loop, gavel, stamp, gasps, teeth chatter, wind); GSAP from npm; audio muxed from own mix, -14.0 LUFS, peak -2.2 dBFS
