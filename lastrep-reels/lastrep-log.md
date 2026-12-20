@@ -366,3 +366,25 @@
 - File: lastrep-2026-12-20-protein-window.mp4
 - Tsukuyomi: post e2be8556-6b55-4ac4-bde5-bd6e1059052a, status queued, publish_at 2026-12-22T09:58:32Z, account last.repclub
 - Engine/cast: rebuilt v16 from scratch (no saved engine available): offset-mask cel shading, Bunty side-view run/walk FK rig with ground-contact solve + shaker hand, Brain/Biceps/Stomach staff with 8 faces + skin-coloured lids + audio lip sync, scrolling gym strip (rain + golden, parallax foreground), canteen set with roll-up shutter, UI bars, chunky cards, time card, save card, game-bar handle; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-20 — run 17
+- Pillar: 5 WORKOUT (next: 6 RECOVERY & HABITS)
+- Topic: training frequency vs weekly sets — growth tends to follow weekly hard sets per muscle; once vs twice a week matters little when weekly sets are equal (2016 review favoured 2x/week, newer 2019 review found similar growth with equal sets); programming idea: count the week, split 12 chest sets into 6 Mon + 6 Thu
+- Situation: Rep on the dumbbell bench at a crowded Monday 7 p.m. gym (international chest day, BENCH Q "NOW 47"); Chest celebrates set 12, Brain says "see you next Monday"; on Thursday the gym is empty and a tumbleweed rolls past
+- Hook: CHEST "Set twelve! Happy Monday, everyone!" (pattern: employee celebrating, then told the next shift is a week away)
+- Best joke: CHEST "Why is it all on Monday?" / BRAIN "...Tradition." (music stops, cricket, Chest dead inside, red card MON ONLY); runner-up: "Nobody trains chest on Thursday." + tumbleweed
+- Last line: CHEST "Follow last rep club." / "Happy Monday. And Thursday." (callback to the hook)
+- Main claim: in healthy adults who lift, growth tends to rise with weekly sets (dose-response); twice a week tended to beat once a week in a 2016 review, but a 2019 review of 25 studies found similar growth when weekly sets were matched — so count weekly sets and split them however suits you
+- Sources (abstracts via web search only; pubmed, springer, semanticscholar, tandfonline blocked by session network):
+  - Schoenfeld, Grgic & Krieger 2019, J Sports Sci 37(11):1286-1295, "How many times per week should a muscle be trained to maximize muscle hypertrophy?" — https://doi.org/10.1080/02640414.2018.1555906 (PubMed 30558493)
+  - Schoenfeld, Ogborn & Krieger 2016, Sports Med 46(11):1689-1697, "Effects of Resistance Training Frequency on Measures of Muscle Hypertrophy" — https://doi.org/10.1007/s40279-016-0543-8 (PubMed 27102172)
+  - Schoenfeld, Ogborn & Krieger 2017, J Sports Sci, "Dose-response relationship between weekly resistance training volume and increases in muscle mass" — https://doi.org/10.1080/02640414.2016.1210197 (PubMed 27433992)
+- Characters (speaking): Chest (am_puck), Brain (bm_george); silent: Rep, queue of gym-goers, sleeping fibre workers
+- Setting/weather: gym at Monday dusk (orange-purple sunset, power line + birds, bench queue) → inside the chest (maroon, MUSCLE FIBRES bands, THIS WEEK calendar with 12 tallies on Monday) → chunky red card MON ONLY → dark UI room → navy time card "thursday..." → same gym, rainy Thursday night, empty, tumbleweed → same gym, golden Monday evening → cream save card
+- Shot types: A (side-view dumbbell bench press rig with IK, chest cutaway + Chest zoom bubble, SET counter, Brain call window, dotted bar path), F (inside chest office), D (chunky red card), C (UI bars MON ONLY 12 SETS / MON + THU 6+6 SETS + review plates), time card, G (save card)
+- Visual jokes: BENCH Q "NOW 47" → "NOW 1" on Thursday, MON = CHEST poster, sticky note BACK MON, fibre workers asleep Tue–Sun, tumbleweed, BOSS mug
+- Save card: WEEKLY SETS — COUNT THE WEEK · SPLIT IN TWO · KEEP IT HARD
+- Duration: 48.9 s, 1080x1920, 30 fps, -14.0 LUFS, -2.9 dBTP (ffmpeg ebur128), 91 words (1.86 w/s), 3.5 MB, ≤48 colours/frame (fixed palette per scene), 4x4 block check passed
+- File: lastrep-2026-12-20-monday-only.mp4
+- Tsukuyomi: post 5763a0a5-89e7-4161-9209-fb7552275e60, status queued, publish_at 2026-12-22T11:17:33Z, account last.repclub
+- Engine/cast: rebuilt v17 from scratch (no saved engine available): supine dumbbell-press rig (scaled redraw, IK elbow, end-on hex dumbbells), Chest staff character (two-lobe pec, badge, 9 faces), Brain, gym set (dusk/night/golden + queue silhouettes), inside-chest office, UI bars, chunky card, time card, save card; Claude files not reachable from the cloud session, so not saved there
