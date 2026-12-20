@@ -435,3 +435,27 @@
 - File: lastrep-2026-12-20-behind-the-neck.mp4
 - Tsukuyomi: post 8d7cc268-c30e-4e82-a364-90ef84dfb0a0, status queued, publish_at 2026-12-21T07:22:06Z, account last.repclub
 - Engine/cast: rebuilt v19 from scratch (no saved engine available): side-view seated lat-pulldown rig (2-bone IK with natural-elbow pick, foreshortened behind-neck arms, head-forward on the wrong rep), pulldown machine with moving stack/cable/pulleys, background lifter re-using the rig at small scale, new BACK staff design (V-shaped lat wings + badge), Brain, inside-back set, 4-wide chunky glyph support; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-21 — run 20
+- Pillar: 2 MUSCLE SCIENCE (next: 3 NUTRITION)
+- Topic: the pump — the swollen look right after a hard set is mostly fluid moving into the muscle and fades within about a day (small studies); the pump itself has no causal evidence for growth; real growth comes from hard sets (tension = signal) + food and sleep (building), visible over weeks
+- Situation: Rep finishes a hard set of curls and Brain tells him to take a pump selfie "before it leaves"; next morning the photo and the arm don't match; Night Shift shows Biceps the one brick that actually got laid
+- Hook: BICEPS "Look at me. I already grew!" (pattern: employee mistakes a temporary perk for a promotion)
+- Best joke: BRAIN "Quick one. That's mostly water." / BICEPS "Water?!" (music stops dead, crickets, then red card PUMP = GROWTH?); runner-up BICEPS "I've been robbed." + tiny cough
+- Last line: BICEPS "Follow last rep club." / BRAIN "Photo first, though." (callback to "take a photo before it leaves")
+- Main claim: post-exercise muscle swelling ("the pump") is an increase in fluid inside the muscle; in one study of 22 untrained men muscle thickness rose ~8.3% right after the first session vs ~2.9% after 6 weeks of training; in small studies swelling returned to baseline within ~24 h; a 2025 review finds no causal evidence that the pump/cell swelling drives growth, mechanical tension is the main driver, and realistic gains are ~1–2 kg lean mass over 8–12 weeks
+- Sources (abstracts/summaries via web search only; pubmed, pmc, springer, kyoto-u and shareok hosts blocked by the session network):
+  - Van Every DW, Lees MJ, Wilson B, Nippard J, Phillips SM 2025, J Sport Health Sci, "Load-induced human skeletal muscle hypertrophy: Mechanisms, myths, and misconceptions" — https://doi.org/10.1016/j.jshs.2025.101104
+  - Hirono T et al. 2022 (online 2020), J Strength Cond Res 36(2):359–364, "Relationship Between Muscle Swelling and Hypertrophy Induced by Resistance Training" — https://pubmed.ncbi.nlm.nih.gov/31904714/
+  - Damas F et al. 2016, Eur J Appl Physiol 116(1):49–56, "Early resistance training-induced increases in muscle cross-sectional area are concomitant with edema-induced muscle swelling" — https://doi.org/10.1007/s00421-015-3243-4
+  - Schoenfeld BJ & Contreras B 2014, Strength Cond J 36(3):21–25, "The muscle pump: potential mechanisms and applications for enhancing hypertrophic adaptations" (defines the pump as increased intracellular hydration; authors note few direct studies)
+  - Small time-course studies (thesis abstract, 10 men, pQCT; 2024 ultrasound study in untrained women): swelling back to baseline within 24 h — https://shareok.org/handle/11244/318785 (abstract via search; author/year not confirmed)
+- Characters (speaking): Biceps (am_puck), Brain (bm_george), Night Shift (bf_emma); silent: Rep
+- Setting/weather: gym on a hazy grey winter afternoon (pale sun, power line with birds, walker outside, NO FLASH sign) → inside the biceps (maroon fibre bands flooding with blue water, pipe, WET FLOOR sign) → chunky red card PUMP =GROWTH? → navy time card "next morning..." → phone POV gallery (YESTERDAY 7:42 PM vs TODAY 8:05 AM) → night-shift repair bay (navy, FOOD crate, SLEEP sign, GROWTH bar with one brick, STAFF NEEDED note) → time card "12 weeks later..." (calendar) → same gym, golden afternoon → cream save card
+- Shot types: A (side-view standing dumbbell curl rig, biceps cutaway + zoom bubble, rep counter, Brain call window, selfie arm + flash), F (inside the biceps with water; night-shift repair bay), D (chunky red card), B (phone POV gallery swipe), C (UI bar PUMP LASTS ~1 DAY, GROWTH progress bar), time cards, G (save card)
+- Visual jokes: NO FLASH sign right where the selfie flash goes off, WET FLOOR sign inside the muscle, STAFF NEEDED note in the repair bay, tiny cough after "I've been robbed"
+- Save card: THE PUMP IS MOSTLY WATER — PUMP=WATER · HARD SETS · FOOD+SLEEP · WEEKS
+- Duration: 53.5 s, 1080x1920, 30 fps, -14.0 LUFS, -1.1 dBFS peak (ffmpeg ebur128), 95 words (1.78 w/s), ≤48 colours/frame, 4x4 block check passed
+- File: lastrep-2026-12-21-pump-is-water.mp4
+- Tsukuyomi: post cdf77341-40bb-4425-ac8c-366bc2af2f84, status queued, publish_at 2026-12-23T08:35:55Z, account last.repclub
+- Engine/cast: rebuilt v20 from scratch (no saved engine available): edge-band cel-shading sprite pipeline with auto stepped outlines, side-view standing dumbbell-curl rig (elbow-pinned forearm arc, near-end-on dumbbell with fist + thumb, selfie arm with phone + flash), Biceps staff design (two-headed belly, tendons, badge, pump/gain states), Brain call window, Night Shift cells with headlamps/lunchboxes, underwater tint for inside-body water, phone gallery POV with swipe, calendar/clock time cards, frequency-based 48-colour limiter; Claude files not reachable from the cloud session, so not saved there
