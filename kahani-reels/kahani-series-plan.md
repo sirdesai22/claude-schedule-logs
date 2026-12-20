@@ -137,6 +137,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Janaka | Jun-uk |
 | viryashulka | veer-yuh-shool-kaa |
 | Ayodhya (Part 6) | Uh-yo-dhyaa |
+| Vyasa | Vyaa-suh |
+| niyoga | ni-yo-guh |
+| Vidura | Vi-doo-ruh |
+| Hastinapur's | Hus-tee-naa-poor's |
+| Part 8 (CTA number) | Part eight |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -173,6 +178,14 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Ichha-mrityu explainer (Part 6): maroon gold-studded door with a gold padlock on ink, gold Bhishma silhouette inside holding a gold key.
 - Drupada's palace (Part 6): indigo night, domed palace silhouette with gold-lit arched windows, saffron flag, moon; newborn Shikhandi in a maroon-gold cradle with halo glow and the name in Rozha One.
 - Rendering (Part 6): hyperframes/earshot skills not installed as skills; SVG frame(t) in HTML + Playwright Chromium (4 pages, ~85s) + ffmpeg; earshot CLI catalogue SFX; numpy raga score (Bhairav/Yaman/Bhairavi, tanpura, tabla, dhol); mono mix -14 LUFS then -3 dB for stereo = -14.2 LUFS.
+- Vyasa (added Mahabharat Part 7, reverent great sage): dark-brown skin (#5B3A26, "Krishna Dvaipayana"), very tall tawny-brown matted jata with darker strands and a dark band, long dark grey-brown beard and moustache, white three-line tilak with red dot, ochre bark-cloth (valkala) robe with brown sash, rudraksha mala, tall wooden staff; poses: hook close-up with eyes glowing amber ("blazing", awe not menace), standing on a sand island in the Yamuna under gold rays with halo, seated with eyes closed holding a palm-leaf manuscript (composing the Mahabharata); night walk as ink silhouette with staff toward maroon gold-studded palace doors.
+- Satyavati (Part 7, as queen mother): same design (deep-teal sari, saffron pallu, jasmine side bun, red bindi) plus small gold crown and a grey streak in her hair.
+- Ambika / Ambalika (Part 7, widowed queens): same Kashi colours (Ambika deep-teal + light-teal pallu, Ambalika rose-pink + light-pink pallu) with the pallu over the head and a gold head band; Ambika squeezes her eyes shut (closed arcs + crease lines); Ambalika's skin fades to pale ivory-grey.
+- Palace maid (added Part 7): medium-brown skin, plain bun, small bindi, tiny earrings, ochre cotton sari with maroon border, no crown; calm smile, namaste hands with brown bangles.
+- Three babies (Part 7): ivory swaddles in maroon-and-gold cradles, eyes closed; Dhritarashtra brown skin with dim halo on indigo; Pandu pale ivory skin; Vidura brown skin with gold ring and full gold glow, gold rays. Names shown in Rozha One above.
+- Three princes (Part 7 climax teaser): ink silhouettes with gold rim and crowns before the Hastinapur throne (blind = closed gold eye arcs, pale = pale face wash, wise = soft halo).
+- Explainers (Part 7): NIYOGA in Rozha One on ink with gold mandala frame, one diya lighting a second; "one rain, three harvests" cloud over three plants (grey, pale, gold).
+- Rendering (Part 7): SVG frame(t) + Playwright Chromium (4 node workers, ~31s for 1347 frames) + ffmpeg; earshot catalogue SFX; numpy raga score (Bhairav/Yaman/Bhairavi, tanpura, tabla, dhol build); mono -14 LUFS with a look-ahead-style limiter, then -3 dB for dual-mono stereo = -14.0 LUFS, -3.9 dBTP.
 - Elders: ink silhouettes. Devas showering flowers: glowing gold silhouettes on clouds with halos, arms raised, no faces (reverent).
 
 ## Character designs (Ramayan set, used in Part 1; reuse these looks)
@@ -246,7 +259,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 4 | The Gift of Chosen Death | Shantanu grants Bhishma ichha-mrityu | (C) Bhishma could choose the exact day he would die | Hastinapur's throne grows empty | [x] 2026-12-17 |
 | 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [x] 2026-12-18 |
 | 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [x] 2026-12-19 |
-| 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (C) Three princes, one father, and one is born blind because his mother shut her eyes | Who will be king? | [ ] |
+| 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (O, used to alternate after Part 6's C) A young queen sees a sage's blazing eyes, and squeezes her own shut | Who will be king? | [x] 2026-12-20 |
 | 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (O) A princess meets her husband and blindfolds herself forever | Her sons will be a hundred | [ ] |
 | 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [ ] |
 | 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow at a deer cost a king his children | Kunti's mantra returns | [ ] |
