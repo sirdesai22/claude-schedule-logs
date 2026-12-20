@@ -412,3 +412,26 @@
 - File: lastrep-2026-12-20-cold-start.mp4
 - Tsukuyomi: NOT accepted — HTTP 429 "No posting slot is available within the next two days for this account. Keep the video and submit it again later." Upload step succeeded; MP4 + caption attached to the run report for resubmission (reuse the same MP4 so the idempotency key matches)
 - Engine/cast: rebuilt v18 from scratch (no saved engine available): front-view squat rig (knees over toes, both hands on bar, equal plates, power rack with safety pins), thigh cutaway window, new Quads staff design (teardrop with sweater/scarf), Heart staff with headset, talking-ring highlight on call windows, width-aware caption chunking; Claude files not reachable from the cloud session, so not saved there (attached to the run report instead)
+
+## 2026-12-20 — run 19
+- Pillar: 1 EXERCISE (next: 2 MUSCLE SCIENCE)
+- Topic: lat pulldown bar path — behind-the-neck vs to the front (upper chest); in small EMG studies the front pull worked the lats as much or more; cues: chest up, bar to upper chest, elbows down, arms long at the top
+- Situation: Bunty copies a big guy in sunglasses doing behind-the-neck pulldowns; Back (lats) complains, Brain defends the copying, inside the back the lats feel underused; fixed version pulls to the chest and the big guy starts copying Bunty
+- Hook: BACK "Why is the bar behind his head?" (pattern: employee questions what the human is copying)
+- Best joke: BRAIN "Quick one. That big guy does it." / BACK "That big guy wears sunglasses indoors." (music stops dead, cricket, Back looks at viewer)
+- Last line: BACK "Follow last rep club." / BRAIN "...I bought sunglasses." (callback; Brain appears in sunglasses)
+- Main claim: in small surface-EMG studies of trained/healthy men, the front (wide-grip anterior) pulldown gave the most lat activity in one study (Signorile 2002, n=10), a tie for the lats in another (Sperandei 2009, n=24), and greater overall prime-mover excitation in a third (Padovan 2024, n=14); EMG = activity, not growth; full range of motion tended to beat partial for strength (Pallarés 2021 meta-analysis) — supports "arms long at the top"
+- Sources (abstracts via web search only; pubmed, pmc, johk.pl, vuir blocked by session network):
+  - Signorile, Zink & Szwed 2002, J Strength Cond Res 16(4):539-546, "A comparative electromyographical investigation of muscle utilization patterns using various hand positions during the lat pull-down" — https://pubmed.ncbi.nlm.nih.gov/12423182/
+  - Sperandei et al. 2009, J Strength Cond Res, "Electromyographic analysis of three different types of lat pull-down" — https://pubmed.ncbi.nlm.nih.gov/19855327/
+  - Padovan et al. 2024, J Hum Kinet 91:47-60, "High-Density Electromyography Excitation in Front vs. Back Lat Pull-Down Prime Movers" — https://doi.org/10.5114/jhk/185211
+  - Pallarés et al. 2021, Scand J Med Sci Sports 31(10):1866-1881, "Effects of range of motion on resistance training adaptations: a systematic review and meta-analysis" — https://doi.org/10.1111/sms.14006
+- Characters (speaking): Back (am_puck), Brain (bm_george); silent: Bunty, big guy in sunglasses, lats workers
+- Setting/weather: gym at clear blue-hour evening (city lights, moon, kite, pigeons on the ledge, walker) → chunky red card BEHIND NECK? → inside the back (maroon, LATS DEPT., workers playing cards in the BREAK ROOM, whiteboard NECK vs CHEST) → dark UI room → chunky green card BAR TO CHEST → same gym, golden sunset → cream save card
+- Shot types: A (side-view seated lat pulldown rig with IK arms, moving weight stack, cable + pulleys, lat cutaway + Back zoom bubble, rep counter, Brain call window, dotted bar path red/green), F (inside the back), D (red + green chunky cards), C (UI bars 2002 STUDY FRONT / 2009 STUDY TIE / 2024 STUDY FRONT, "SMALL EMG STUDIES / EMG = ACTIVITY, NOT GROWTH"), G (save card)
+- Visual jokes: big guy's sunglasses indoors, workers playing cards on a crate, BREAK ROOM sticky note, big guy copying Bunty in the payoff, BOSS mug, Brain in sunglasses
+- Save card: LAT PULLDOWN — BAR TO CHEST · ELBOWS DOWN · ARMS LONG · CHEST UP
+- Duration: 48.8 s, 1080x1920, 30 fps, -14.1 LUFS, -1.7 dBFS peak (ffmpeg ebur128), 88 words (1.80 w/s), 4.1 MB, ≤47 colours/frame, 4x4 block check passed
+- File: lastrep-2026-12-20-behind-the-neck.mp4
+- Tsukuyomi: post 8d7cc268-c30e-4e82-a364-90ef84dfb0a0, status queued, publish_at 2026-12-21T07:22:06Z, account last.repclub
+- Engine/cast: rebuilt v19 from scratch (no saved engine available): side-view seated lat-pulldown rig (2-bone IK with natural-elbow pick, foreshortened behind-neck arms, head-forward on the wrong rep), pulldown machine with moving stack/cable/pulleys, background lifter re-using the rig at small scale, new BACK staff design (V-shaped lat wings + badge), Brain, inside-back set, 4-wide chunky glyph support; Claude files not reachable from the cloud session, so not saved there
