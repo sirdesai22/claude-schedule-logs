@@ -166,3 +166,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.7s (2026-12-20-binge-alone.mp4, 4.3 MB)
 - Tsukuyomi: post 783e5b37-5cb0-4c90-9aa6-bfe883871c7f, status queued, publish_at 2026-12-22T10:27:10Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npx package (dist/skills), earshot via its CLI (gavel, stamp, paper, gasps, crowd_gasp recipe, crickets, wings, shredder, crunch, clicks); GSAP from npm; audio muxed from own mix, -14.0 LUFS, peak -1.2 dBFS
+
+## Case 012 — 2026-12-21
+- Category: 6. WORK & PUBLIC LIFE
+- Crime: took a video call on speaker on a full bus
+- Hook: "She took a video call on speaker. On a full bus."
+- Charge: hosting a talk show, on public transport
+- Evidence: A) the whole bus now knows her cousin is getting married (phone + rings); B) she asked "can you hear me?" twelve times, and the whole bus said yes (tally x12, three passengers: YES.)
+- Excuse: "I'm not loud. The bus is quiet."
+- Verdict: Guilty
+- Sentence: "For one year, your phone will answer every call by itself. On speaker. In a library." (librarian: SHHHH!)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: tan skin, long straight black hair with brass clip, mustard puffer jacket, teal trousers, white sneakers, unused pink headphones round her neck; plus passengers (grey-haired man in flat cap / green top; dark-skinned woman with bun / purple coat; teen in blue beanie / red top) and a grey-bun librarian with glasses
+- Duration: 34.2s (2026-12-21-speaker-on-the-bus.mp4, 6.5 MB)
+- Tsukuyomi: post 6ce4c9c4-6565-48a4-af04-f93b8746c8c9, status queued, publish_at 2026-12-22T10:47:27Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npx package (dist/skills), earshot via its CLI (gavel, stamp, card slap, crowd_gasp recipe, crickets, wings, phone ring/vibrate, bus rumble, page, shh); GSAP from npm; audio muxed from own mix, -14.0 LUFS, true peak -1.6 dBFS
