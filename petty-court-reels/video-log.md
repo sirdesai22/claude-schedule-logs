@@ -196,3 +196,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 31.6s (2026-12-21-one-bite-left.mp4, 4.0 MB)
 - Tsukuyomi: post c86a24d7-4bc5-480e-a78f-34f7ecbc9dcc, status queued, publish_at 2026-12-23T04:42:54Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, card slap, crowd_gasp recipe, crickets, wings, plate, faucet, cupboard, metal tick); GSAP from npm; audio muxed from own mix, -14.0 LUFS, peak -1.3 dBFS
+
+## Case 014 — 2026-12-21
+- Category: 1. TEXTING & GROUP CHATS
+- Crime: texted "we need to talk", then went offline for four hours
+- Hook: "She texted: we need to talk. Then she went offline. For four hours."
+- Charge: unlawful detention of a heartbeat
+- Evidence: A) you refreshed the chat two hundred times (refresh counter 0→200); B) what she needed to talk about: "Pineapple on pizza. Yes or no." (envelope "THE TALK", TOP SECRET, reveals pizza slice)
+- Excuse: "I wanted you to be emotionally prepared."
+- Verdict: Guilty
+- Sentence: "For one year, every text you get will begin: we need to talk. The rest will arrive. Four hours later." (three "we need to talk." bubbles; 4 HOURS LATER, cobweb; then "ok so. cereal first, or milk first?")
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: light peach skin, black hair in two space buns, yellow raincoat, mint trousers, purple sneakers, red headphones in the crime scene
+- Duration: 34.5s (2026-12-21-we-need-to-talk.mp4, 4.3 MB)
+- Tsukuyomi: post d8ab7200-59b9-48a9-ad21-f6d98f8a2b89, status queued, publish_at 2026-12-23T12:33:29Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, card slap, crowd_gasp recipe, crickets, wings, phone vibrate, send/receive blips, page, whoosh); GSAP from npm; audio muxed from own mix, -14.0 LUFS, peak -0.6 dBFS after AAC
