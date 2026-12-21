@@ -152,6 +152,8 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Shakuni | Shuh-koo-nee |
 | mantra | mun-truh |
 | Part 9 (CTA number) | Part nine |
+| Shiva's (Ramayan) | Shiv's |
+| Vishnu's | Vish-noo's |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -241,6 +243,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Parashurama teaser (Part 6): ink silhouette with tall jata and long beard, gold rim glow, axe (parashu) raised, on a stormy blue road with rain and lightning. Full design in Part 7 (reverent: he is an avatar of Vishnu).
 - Part 6 remake (2026-12-20): same Janaka/Sita/bow/teen Rama/Lakshmana/Vishvamitra designs; baby Sita rising in a golden glow from the furrow; Parashurama still a silhouette (tall jata, beard, crescent axe raised) on a stormy road. Pipeline: SVG frame(t) + Playwright 4 pages (~50s), earshot catalogue SFX, numpy raga score; -14.0 LUFS, -0.5 dBTP.
 - Rendering (Part 6): same pipeline (SVG frame(t) + Playwright 4 pages, ~2 min; earshot SFX; numpy raga score; -14.0 LUFS, -0.6 dBTP).
+- Parashurama (full design, Part 7): reverent warrior-sage (avatar of Vishnu): warm-brown skin #8a5a3c, tall dark matted jata topknot, long grey-black beard, white three-line tilak with red dot, bare chest with tan deerskin upper cloth (brown spots), saffron-ochre dhoti with maroon hem, dark-brown belt, rudraksha mala, brown bow on his back, parashu (axe) with brown handle and silver crescent blade held raised in right hand; poses: axe raised (orange glow aura), turning away, holding out Vishnu's bow, hands folded and head bowed (aura fading), walking off to the mountains.
+- Vishnu's bow (Part 7): tall bow with a sky-blue to gold to deep-blue gradient, soft blue glow. Rama draws it with a blazing gold arrow.
+- Rama (Part 7): same teen design; divine reveal = gold halo ring + rays on a gold sky. Manthara teaser: plain ink silhouette with a soft gold rim peeking from behind a palace pillar (no features, nothing mocking).
+- Rendering (Part 7): SVG frame(t) in HTML + Playwright 4 pages (~52s) + ffmpeg; earshot make SFX; numpy raga score (Bhairav/Yaman, tanpura, tabla, dhol); -14.0 LUFS, -0.7 dBTP.
 - Explainers (Part 4): DHARMA in Rozha One with diya on ink + gold mandala frame; maroon-gold shield over ivory villager silhouettes; guard silhouette (gold rim) before a burning village.
 
 ## Character designs (Shivaji Maharaj set, used in Part 1; reuse these looks)
@@ -322,7 +328,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 4 | Tataka | Ram's first battle | (C) His first enemy can't be fought with mercy | Divine astras given | [x] 2026-12-17 |
 | 5 | Ahalya | Ahalya, unseen in penance (never stone in Valmiki), freed when Rama arrives | (O) A woman appears out of thin air in an empty ashram (used) | Mithila awaits | [x] 2026-12-18 |
 | 6 | Shiva's Bow | Janaka's court: Rama lifts, strings and breaks Shiva's bow (Valmiki: no gathered swayamvara at that moment; kings had tried before) | (C) It takes five thousand men to drag one bow into King Janaka's hall (used, never posted); remake hook (C) Sita has no human mother (used) | Parashurama arrives furious | [x] 2026-12-20 (remake) |
-| 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) The axe-sage who destroyed kings blocks the wedding road | Ayodhya plans a coronation | [ ] |
+| 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) A wedding party rides home, the sky turns black, a sage with an axe blocks the road (used) | Rama to be crowned; a palace maid is listening | [x] 2026-12-21 |
 | 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) One maid's words change a kingdom | Two old boons | [ ] |
 | 9 | Two Boons | Kaikeyi's demands | (O) The night before his crowning, a king is asked to exile his son | Ram smiles | [ ] |
 | 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Lakshman leaves his wife to guard a brother | Dasharatha's last breath | [ ] |
