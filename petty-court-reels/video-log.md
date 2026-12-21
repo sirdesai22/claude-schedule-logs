@@ -181,3 +181,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.2s (2026-12-21-speaker-on-the-bus.mp4, 6.5 MB)
 - Tsukuyomi: post 6ce4c9c4-6565-48a4-af04-f93b8746c8c9, status queued, publish_at 2026-12-22T10:47:27Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npx package (dist/skills), earshot via its CLI (gavel, stamp, card slap, crowd_gasp recipe, crickets, wings, phone ring/vibrate, bus rumble, page, shh); GSAP from npm; audio muxed from own mix, -14.0 LUFS, true peak -1.6 dBFS
+
+## Case 013 — 2026-12-21
+- Category: 2. FOOD
+- Crime: left one bite of cake in the box so he wouldn't have to wash it
+- Hook: "He left one bite of cake in the box. So he wouldn't have to wash it."
+- Charge: possession of a box, with intent to abandon
+- Evidence: A) the bite, the size of a stamp (stamp placed beside it); B) a sticky note on the lid: "saved this for you :)"
+- Excuse: "I didn't want to be greedy."
+- Verdict: Guilty
+- Sentence: "For one year, every slice of cake you are served will be exactly this big. And you will wash the plate." (crumb lowered by tweezers onto a giant party plate; then he scrubs the plate)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: medium-brown skin, black side-swept quiff, thin moustache, lime-green tee, brown cargo shorts, red socks, grey sneakers, brass wristwatch
+- Duration: 31.6s (2026-12-21-one-bite-left.mp4, 4.0 MB)
+- Tsukuyomi: post c86a24d7-4bc5-480e-a78f-34f7ecbc9dcc, status queued, publish_at 2026-12-23T04:42:54Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, card slap, crowd_gasp recipe, crickets, wings, plate, faucet, cupboard, metal tick); GSAP from npm; audio muxed from own mix, -14.0 LUFS, peak -1.3 dBFS
