@@ -211,3 +211,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.5s (2026-12-21-we-need-to-talk.mp4, 4.3 MB)
 - Tsukuyomi: post d8ab7200-59b9-48a9-ad21-f6d98f8a2b89, status queued, publish_at 2026-12-23T12:33:29Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, card slap, crowd_gasp recipe, crickets, wings, phone vibrate, send/receive blips, page, whoosh); GSAP from npm; audio muxed from own mix, -14.0 LUFS, peak -0.6 dBFS after AAC
+
+## Case 015 — 2026-12-22
+- Category: 3. FRIENDS & PLANS
+- Crime: borrowed money for one coffee, "I'll pay you back tomorrow", eight months ago
+- Hook: "He borrowed money for one coffee. Eight months ago."
+- Charge: grand theft latte
+- Evidence: A) his message: "i'll pay you back tomorrow" (8 MONTHS AGO); B) last week he asked to borrow money again. For a coffee. From you. (Coo shocked)
+- Excuse: "I was waiting for you to forget."
+- Verdict: Guilty
+- Sentence: "For one year, you will pay for every coffee today. And it will arrive tomorrow. Cold." (receipt stamped READY: TOMORROW; THE NEXT DAY, frosted cup, he shivers; CTA: Coo sips his own hot coffee)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: light peach skin, ginger curly hair, round glasses, teal cardigan over white tee, navy trousers, yellow sneakers; victim friend: dark brown skin, short black flat-top, purple sweater
+- Duration: 32.3s (2026-12-22-coffee-iou.mp4, 5.3 MB)
+- Tsukuyomi: post e5af49f0-e347-4cd2-a035-cacd960589b0, status queued, publish_at 2026-12-24T14:37:40Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, card slap, crowd_gasp recipe, crickets, wings, coin, cash register, page turn, clock, swoosh, ice crack); GSAP from npm; whistle + music synthesized; audio muxed from own mix, -14.0 LUFS, peak -3.7 dBFS
