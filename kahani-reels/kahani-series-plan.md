@@ -58,6 +58,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Raigad | Rai-gudd |
 | Pratapgad | Pruh-taap-gudd |
 | Sinhagad | Sing-huh-gudd |
+| Afzal Khan | Uf-zul Khaan |
+| Wai | Why |
+| swaraj | swuh-raaj |
+| 1659 | sixteen fifty-nine |
 | swaraj | swuh-raaj |
 | dharma | dhur-muh |
 | Valmiki | Vaal-mee-kee |
@@ -269,6 +273,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Rohideshwar temple (Part 3): small stone shikhara temple on a hilltop at dusk, saffron flag rising, lamp glowing in the doorway; shown with a "LEGEND" tag.
 - Rajgad (Part 5): brown peak with three ridges (Padmavati, Suvela, Sanjivani machis), tan walls appearing ridge by ridge, balekilla citadel with saffron flag on the summit; night version with gold lamps on every wall; ink map explainer = maroon peak dot with three gold dashed ridges. Mavlas (Part 5 poses): leaning forward hauling a stone block on a rope up a slope; standing guard with lathi (colour and ink-silhouette versions). Shivaji ~16 (Part 5): pointing east, colour close-up and ink silhouette. Bijapur court (Part 5, neutral): indigo arched hall, lamps, three ink courtier silhouettes, scroll with a fort sketch.
 - Shahaji (Part 6 poses): chained wrists with iron cuffs and chain; ink silhouette behind prison bars; walking free with arms open in gold dawn. Shivaji ~18 (Part 6): faint moustache, pointing at forts; ink silhouette writing with a gold quill. Bijapur army: neutral ink silhouettes (spears, round shields, horses), no insignia. Map explainer: dashed gold Deccan outline, maroon Bijapur dot, gold Mughal arrow from north, saffron Shivaji arrow from west.
+- Afzal Khan (added Shivaji Part 8, neutral, never mocking): tall and broad, warm-brown skin #8a5a3c, full black beard and moustache, heavy brows; tall white turban with a deep-blue band and silver jewel; deep-blue jama coat with silver hem, silver chest plate (round boss), maroon waist sash, ivory trousers, brown shoes, curved sword at left hip; poses: arm raised (commanding / boasting), standing, blink; close-up facing left in the split "meeting or trap?" shot.
+- Shivaji Part 8: adult design (pagdi, kalgi, beard) walking into an indigo-green jungle; walking up to Pratapgad (dusk cliff fort, flag rising); small figure in a gold glow on the "home ground" explainer; close-up facing right in the split shot. Bijapur court with a fort scroll (forts crossed out in maroon) and "1659" in Rozha One; army as ink silhouettes on red-orange; open-plain army on warm daylight; Wai camp = rows of maroon/indigo tents at dusk; messenger rider (ink silhouette with ivory scroll); maroon-gold meeting tent (shamiana) rising below Pratapgad with lamps; SWARAJ explainer = saffron flag on a gold stand on ink with a dark army shadow rising.
+- Rendering (Shivaji Part 8): SVG frame(t) in HTML + Playwright (4 pages) + ffmpeg; earshot make --sound SFX (19 sounds, ~55 cues); numpy raga score (Bhairav suspense, Yaman at Pratapgad/explainer/end, tanpura drone, dhol/tabla); mono -14 LUFS, stereo written at -3 dB → -14.0 LUFS, -3.3 dBTP. hyperframes/manim skills not installed, SVG fallback used.
 - Rendering (Part 6): same SVG-in-HTML + Playwright (6 pages, 38s) + ffmpeg; earshot make() SFX; numpy raga score; stereo mix target -16 mono → -13.4 LUFS stereo.
 - Rendering (Part 4): SVG frame(t) in HTML + Playwright Chromium (4 pages, ~45s render) + ffmpeg; earshot film-set SFX; numpy raga score (Bhairav suspense, Yaman divine, tabla/dhol); look-ahead limiter to -14 LUFS (write stereo at -3 dB vs mono target).
 - Rendering (Part 3): same SVG-in-HTML + Playwright Chromium frame capture (4 parallel pages) + ffmpeg; SFX from earshot catalogue; raga score synthesized in numpy (Yaman, tanpura drone, tabla theka, dhol build).
@@ -369,8 +376,8 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 5 | Rajgad | Building the first capital | (C) He built a capital on a mountaintop | Bijapur notices | [x] 2026-12-19 |
 | 6 | Shahaji Arrested | Bijapur arrests his father (1648) | (O) To stop the son, they jail the father | Diplomacy frees him | [x] 2026-12-20 |
 | 7 | Javli | Taking the Javli valley (1656) | (C) The forest gate to the Konkan | Pratapgad rises | [x] 2026-12-21 |
-| 8 | Afzal Khan Marches | Bijapur sends its general (1659) | (C) A giant army comes for a man in the hills | The tent meeting is set | [ ] |
-| 9 | The Embrace at Pratapgad | Meeting, the clash, the wagh-nakh | (O) Afzal Khan pulls him into an embrace, and a blade comes out | The ambush below | [ ] |
+| 8 | Afzal Khan Marches | Bijapur sends its general (1659) | (O, used to alternate after Part 7's C) A huge army marches to crush Shivaji, and he walks away, into the jungle | The tent meeting is set | [x] 2026-12-22 |
+| 9 | The Embrace at Pratapgad | Meeting, the clash, the wagh-nakh | (C, to alternate after Part 8's O) e.g. "Shivaji walks into a peace meeting wearing armour under his clothes." (keep the embrace as the payoff, not the hook wording) | The ambush below | [ ] |
 | 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (C) Trapped in monsoon rain for months | A night escape | [ ] |
 | 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire | [ ] |
 | 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) The enemy moves into his boyhood house | The wedding procession trick | [ ] |
