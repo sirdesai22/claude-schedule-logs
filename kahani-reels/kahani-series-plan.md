@@ -148,6 +148,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Part 8 (CTA number) | Part eight |
 | Mithila | Mith-ee-laa |
 | Part 7 (CTA number) | Part seven |
+| Gandhara | Gaan-dhaa-ruh |
+| Shakuni | Shuh-koo-nee |
+| mantra | mun-truh |
+| Part 9 (CTA number) | Part nine |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -194,6 +198,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Three princes (Part 7 climax teaser): ink silhouettes with gold rim and crowns before the Hastinapur throne (blind = closed gold eye arcs, pale = pale face wash, wise = soft halo).
 - Explainers (Part 7): NIYOGA in Rozha One on ink with gold mandala frame, one diya lighting a second; "one rain, three harvests" cloud over three plants (grey, pale, gold).
 - Rendering (Part 7): SVG frame(t) + Playwright Chromium (4 node workers, ~31s for 1347 frames) + ffmpeg; earshot catalogue SFX; numpy raga score (Bhairav/Yaman/Bhairavi, tanpura, tabla, dhol build); mono -14 LUFS with a look-ahead-style limiter, then -3 dB for dual-mono stereo = -14.0 LUFS, -3.9 dBTP.
+- Gandhari (added Mahabharat Part 8): warm skin (#E2A97C), long black hair with center parting, small gold tiara with teal jewel, red bindi, gold earrings and necklace, deep-green sari (#2F6B4F) with lighter green pallu and gold border, maroon blouse, gold bangles. Blindfold: maroon cloth band with two gold border lines, knot on her right with two fluttering tails. Poses: hook close-up eyes open with the maroon cloth drifting past; holding cloth at chest; folding (close-up hands); tying it over her eyes; blindfolded close-up; namaste before Shiva; led by Shakuni's hand.
+- Dhritarashtra (adult, added Part 8): dark-brown skin (#8C5A3A), short black beard, gold mukut with deep-blue jewel, deep-blue sash, ivory dhoti with gold hem, eyes always closed (gold closed arcs on the reveal); seated on the maroon-and-gold Hastinapur throne.
+- Shakuni (added Part 8, neutral, not villainous yet): light warm skin, black moustache, slate-teal Gandhara turban with gold band and jewel, deep-green sash, ivory dhoti with green hem.
+- Lord Shiva (Part 8): same reverent design as Part 6, shown as a bust above clouds in a gold halo with rays, eyes closed, right hand in blessing.
+- Kunti (teaser, Part 8): ink silhouette with gold rim in another palace (white domes, red flag) at night, gold sparks rising toward a rising sun disc (hint of Surya).
+- Rendering (Part 8): SVG frame(t) + Playwright Chromium (6 node workers, ~35s for 1338 frames) + ffmpeg; earshot catalogue SFX; numpy raga score (Bhairav suspense, Yaman divine/explainer, Bhairavi + dhol build for the blindfold); mono -14 LUFS, soft limiter, -3 dB dual-mono stereo = -14.0 LUFS, -4.9 dBFS peak. hyperframes/manim not installed as skills, so the SVG fallback was used.
 - Elders: ink silhouettes. Devas showering flowers: glowing gold silhouettes on clouds with halos, arms raised, no faces (reverent).
 
 ## Character designs (Ramayan set, used in Part 1; reuse these looks)
@@ -269,7 +279,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 5 | Three Princesses, One Chariot | Bhishma wins Amba, Ambika, Ambalika at the swayamvara | (O) Bhishma, sworn never to marry, storms a bride-choosing and carries off three princesses | Amba says her heart belongs to another | [x] 2026-12-18 |
 | 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [x] 2026-12-19 |
 | 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (O, used to alternate after Part 6's C) A young queen sees a sage's blazing eyes, and squeezes her own shut | Who will be king? | [x] 2026-12-20 |
-| 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (O) A princess meets her husband and blindfolds herself forever | Her sons will be a hundred | [ ] |
+| 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (C, used to alternate after Part 7's O) Gandhari's eyes are perfect, yet she chooses a lifetime of darkness | A hundred sons are coming; Kunti learns a mantra | [x] 2026-12-21 |
 | 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [ ] |
 | 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow at a deer cost a king his children | Kunti's mantra returns | [ ] |
 | 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (C) Five brothers, each with a god for a father | Pandu dies; Madri follows | [ ] |
