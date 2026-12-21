@@ -459,3 +459,26 @@
 - File: lastrep-2026-12-21-pump-is-water.mp4
 - Tsukuyomi: post cdf77341-40bb-4425-ac8c-366bc2af2f84, status queued, publish_at 2026-12-23T08:35:55Z, account last.repclub
 - Engine/cast: rebuilt v20 from scratch (no saved engine available): edge-band cel-shading sprite pipeline with auto stepped outlines, side-view standing dumbbell-curl rig (elbow-pinned forearm arc, near-end-on dumbbell with fist + thumb, selfie arm with phone + flash), Biceps staff design (two-headed belly, tendons, badge, pump/gain states), Brain call window, Night Shift cells with headlamps/lunchboxes, underwater tint for inside-body water, phone gallery POV with swipe, calendar/clock time cards, frequency-based 48-colour limiter; Claude files not reachable from the cloud session, so not saved there
+
+## 2026-12-21 — run 21
+- Pillar: 3 NUTRITION (next: 4 MYTH CHECK)
+- Topic: where lost fat goes — sweat is water (you drink it back); burned fat mostly leaves as carbon dioxide you breathe out, the rest as water; fat loss needs a sustained energy deficit (eat a bit less / move more)
+- Situation: Bunty pours sweat on a stationary bike at a hot noon gym; Brain celebrates "fat melting"; Heart (never had a day off) sends the question to the Stomach canteen; after the workout Bunty drinks water back and orders a reward pizza
+- Hook: BRAIN "Look at that sweat. Fat's melting!" (pattern: manager misreads a visible side effect as the result)
+- Best joke: STOMACH "Mostly... you breathe it out." / BRAIN "Through the nose?!" (record scratch, music stops, punch-in on Brain); runner-up STOMACH "Then he ordered a reward pizza." (crickets) / BRAIN "...We breathe out the pizza first?"
+- Last line: HEART "Follow last rep club." / BRAIN "Look at that breath. Fat's leaving!" (callback to the hook)
+- Main claim: when fat is fully oxidised, about 84% of its mass leaves via the lungs as CO2 and about 16% as water (10 kg fat → 8.4 kg CO2-bound, 1.6 kg water); fat loss needs a sustained energy deficit; post-exercise body-mass loss is mostly sweat (fluid), to be replaced
+- Sources (abstracts/summaries via web search only; bmj.com, jissn.biomedcentral.com, pubmed, doaj, unsw.edu.au, osaa.org hosts blocked by the session network):
+  - Meerman R, Brown AJ 2014, BMJ 349:g7257, "When somebody loses weight, where does the fat go?" — https://doi.org/10.1136/bmj.g7257
+  - Aragon AA et al. 2017, J Int Soc Sports Nutr 14:16, "International society of sports nutrition position stand: diets and body composition" — https://doi.org/10.1186/s12970-017-0174-y
+  - Sawka MN et al. 2007, Med Sci Sports Exerc 39(2):377–390, "ACSM position stand: Exercise and fluid replacement" — https://pubmed.ncbi.nlm.nih.gov/17277604/
+- Characters (speaking): Brain (bm_george), Heart (af_heart), Stomach (am_onyx); silent: Bunty
+- Setting/weather: gym at hot, bright noon (spinning ceiling fans, flickering tube light, walker outside, poster "SWEAT IS JUST FAT CRYING") → chunky red card SWEAT =FAT? → stomach canteen (warm orange, FAT STORE shelves, MENU DAL/CURD/EGGS board, FROM MOUTH chute, STORED ENERGY label) → chunky breath-cloud icon beat CO2 → punch-in on Brain → dark UI room (10 KG FAT / 8.4 KG BREATHED OUT / 1.6 KG WATER) → navy time card "after the workout..." → canteen (water pours into H2O bucket, REWARD pizza box slides down the chute) → time card "8 weeks later..." → same gym, golden evening, calm pedalling with CO2 breath puffs → cream save card
+- Shot types: A (side-view stationary bike rig, 2-bone IK legs on rotating cranks + IK arms on the bars, chest cutaway + Heart inset with BPM counter, Brain call window), D (chunky red card, chunky CO2 icon beat), F (stomach canteen), C (UI bars), time cards, G (save card + game-bar handle)
+- Visual jokes: "SWEAT IS JUST FAT CRYING" gym poster, Heart's sticky note "DAYS OFF 0", REWARD pizza landing on the H2O bucket, CO2 written in the payoff breath puffs, tiny cough after the pizza line
+- Save card: WHERE FAT GOES — SWEAT=WATER · DRINK IT BACK · EAT A BIT LESS · MOVE MORE
+- Duration: 51.8 s, 1080x1920, 30 fps, -14.0 LUFS (stereo, ffmpeg ebur128), -4.1 dBFS peak, 96 words (1.85 w/s), ≤49 colours/frame, 4x4 block check passed
+- File: lastrep-2026-12-21-fat-leaves-as-breath.mp4
+- Tsukuyomi: post aa68a9fe-6d9e-4803-aa3f-d1189902a9eb, status queued, publish_at 2026-12-23T13:20:54Z, account last.repclub
+- Engine/cast: rebuilt v21 from scratch (no saved engine available): normal-map cel shading for capsules/ellipses + band shading for polygons, per-part outlines, side-view stationary-bike rig (2-bone IK legs on rotating cranks, far-side darker limbs, IK arms locked to the bars), Heart/Brain/Stomach staff rigs with 11 face states + audio-envelope lip sync, Heart inset with BPM counter + DAYS OFF note, gym set (hot noon + golden evening, spinning fans), stomach canteen set, chunky red card + icon beat, UI bars, time card with clock, save card, game-bar handle, 44-colour limiter; Claude files not reachable from the cloud session, so not saved there (copies left in the session scratchpad only)
+- Notes: no earshot SKILL.md found on disk; used the earshot CLI catalogue (`earshot make --sound`) directly. Loudness first measured mono (-11 LUFS in stereo); fixed by normalising the stereo mix before the final render
