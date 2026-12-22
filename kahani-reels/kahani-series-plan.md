@@ -158,6 +158,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Part 9 (CTA number) | Part nine |
 | Shiva's (Ramayan) | Shiv's |
 | Vishnu's | Vish-noo's |
+| Kunti (in sentence) | Koon-tee |
+| Kuntibhoja | Koon-tee-bho-juh |
+| Durvasa | Door-vaa-saa |
+| Surya | Soor-yuh |
+| Part 10 (CTA number) | Part ten |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -210,6 +215,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Lord Shiva (Part 8): same reverent design as Part 6, shown as a bust above clouds in a gold halo with rays, eyes closed, right hand in blessing.
 - Kunti (teaser, Part 8): ink silhouette with gold rim in another palace (white domes, red flag) at night, gold sparks rising toward a rising sun disc (hint of Surya).
 - Rendering (Part 8): SVG frame(t) + Playwright Chromium (6 node workers, ~35s for 1338 frames) + ffmpeg; earshot catalogue SFX; numpy raga score (Bhairav suspense, Yaman divine/explainer, Bhairavi + dhol build for the blindfold); mono -14 LUFS, soft limiter, -3 dB dual-mono stereo = -14.0 LUFS, -4.9 dBFS peak. hyperframes/manim not installed as skills, so the SVG fallback was used.
+- Kunti (full design, added Mahabharat Part 9): warm skin (#D99A6C), black hair with top bun ringed by white jasmine and a long braid, small gold tiara with red jewel, red bindi, gold earrings, gold necklace with maroon pendant, deep-red sari (#B3262E) with gold hem, ivory pallu with gold edge over the left shoulder, maroon blouse, gold bangles. Poses: shock (hands raised), hold (tray / baby at chest), namaste, whisper (hand at mouth), reach (laying the basket), sad with tears.
+- Durvasa (added Part 9, great sage, stern then pleased): brown skin, tall ash-white jata, white flowing beard, ash tripundra with red dot, saffron robe, rudraksha mala, seated on deer skin with tall wooden staff; blessing pose with a glowing right palm. Ashram: hills, trees, hut, small fire; sun arc for passing days + "Day N / 365" counter.
+- Surya (added Part 9, reverent): golden skin, tall gold crown with red jewel, calm eyes (closed on hook), gold scale-armour chest, red-orange dhoti with gold hem, a pink lotus in each raised hand (one hand in abhaya when Kunti pleads), large sun-disc halo with alternating gold/saffron rays slowly rotating, white light rays. Never comedic.
+- Baby Karna (Part 9): brown skin, closed eyes, small smile, gold kundala earrings with glints, gold scale kavacha (armour) on the chest with a sun boss, ivory swaddle, golden glow and rays; in a woven basket floating on the river (night with moon, then dawn with sun-path on water). Mantra = ring of small gold glyphs.
+- Rendering (Part 9): SVG frame(t) + Playwright Chromium (6 node workers, 1335 frames) + ffmpeg; earshot catalogue SFX; numpy raga score (Yaman divine, Bhairav suspense/climax with dhol builds, Bhairavi sorrow); voice compressor + smoothed limiter, -3 dB dual-mono = -14.0 LUFS, -4.3 dBFS peak. manim failed to install (no libpango1.0-dev); hyperframes not installed as a skill.
 - Elders: ink silhouettes. Devas showering flowers: glowing gold silhouettes on clouds with halos, arms raised, no faces (reverent).
 
 ## Character designs (Ramayan set, used in Part 1; reuse these looks)
@@ -293,7 +303,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 6 | Amba's Revenge | Amba rejected everywhere; vows Bhishma's death | (C) One woman spends two lifetimes planning one man's death | She is reborn as Shikhandi | [x] 2026-12-19 |
 | 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (O, used to alternate after Part 6's C) A young queen sees a sage's blazing eyes, and squeezes her own shut | Who will be king? | [x] 2026-12-20 |
 | 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (C, used to alternate after Part 7's O) Gandhari's eyes are perfect, yet she chooses a lifetime of darkness | A hundred sons are coming; Kunti learns a mantra | [x] 2026-12-21 |
-| 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [ ] |
+| 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [x] |
 | 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow at a deer cost a king his children | Kunti's mantra returns | [ ] |
 | 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (C) Five brothers, each with a god for a father | Pandu dies; Madri follows | [ ] |
 | 12 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (C) One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [ ] |
