@@ -58,6 +58,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Raigad | Rai-gudd |
 | Pratapgad | Pruh-taap-gudd |
 | Sinhagad | Sing-huh-gudd |
+| Manthara | Mun-thuh-raa |
+| Bharata | Bhuh-ruth |
+| Kausalya | Kow-shuh-lyaa |
 | Afzal Khan | Uf-zul Khaan |
 | Wai | Why |
 | swaraj | swuh-raaj |
@@ -261,6 +264,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Vishnu's bow (Part 7): tall bow with a sky-blue to gold to deep-blue gradient, soft blue glow. Rama draws it with a blazing gold arrow.
 - Rama (Part 7): same teen design; divine reveal = gold halo ring + rays on a gold sky. Manthara teaser: plain ink silhouette with a soft gold rim peeking from behind a palace pillar (no features, nothing mocking).
 - Rendering (Part 7): SVG frame(t) in HTML + Playwright 4 pages (~52s) + ffmpeg; earshot make SFX; numpy raga score (Bhairav/Yaman, tanpura, tabla, dhol); -14.0 LUFS, -0.7 dBTP.
+- Manthara (full design, Part 8): older woman, warm-brown skin #9a6a48, grey hair, dark-green sari #2f5a3a with maroon border, green pallu over the head with maroon edge, ivory blouse, no jewels; dignified, never mocked (no hunched caricature). Poses: whispering (hand at mouth), rushing, arm raised flinging the jewel.
+- Kaikeyi (full design, Part 8): warm-brown skin #b07850, maroon sari with gold border, saffron pallu over head with gold edge, gold blouse, gold necklace + maroon pendant, earrings, red bindi. Poses: joyful hands at chest, offering a jewel, worried listening, tearing off jewels, lying on the floor of the krodhagara (room of anger), eyes closed.
+- Kausalya (Part 8): ivory sari, gold pallu, maroon border, under a gold chhatra (parasol) on a dais. Bharata (Part 8): tiny figure in green robe with gold mukut on distant blue hills (Kekaya). Battle flashback: ink chariot silhouette with gold rim, Kaikeyi driving, Dasharatha slumped (no wounds shown); two gold boon orbs numbered 1 and 2.
+- Rendering (Part 8): SVG frame(t) HTML + Playwright 4 pages (~2 min) + ffmpeg; earshot catalogue SFX; numpy raga score (Yaman/Bhairav, tanpura, tabla, dhol); -14.0 LUFS, -1.2 dBTP. Note: write stereo at -3 dB vs the mono-normalized mix, or it lands at -11 LUFS.
 - Explainers (Part 4): DHARMA in Rozha One with diya on ink + gold mandala frame; maroon-gold shield over ivory villager silhouettes; guard silhouette (gold rim) before a burning village.
 
 ## Character designs (Shivaji Maharaj set, used in Part 1; reuse these looks)
@@ -346,7 +353,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 5 | Ahalya | Ahalya, unseen in penance (never stone in Valmiki), freed when Rama arrives | (O) A woman appears out of thin air in an empty ashram (used) | Mithila awaits | [x] 2026-12-18 |
 | 6 | Shiva's Bow | Janaka's court: Rama lifts, strings and breaks Shiva's bow (Valmiki: no gathered swayamvara at that moment; kings had tried before) | (C) It takes five thousand men to drag one bow into King Janaka's hall (used, never posted); remake hook (C) Sita has no human mother (used) | Parashurama arrives furious | [x] 2026-12-20 (remake) |
 | 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) A wedding party rides home, the sky turns black, a sage with an axe blocks the road (used) | Rama to be crowned; a palace maid is listening | [x] 2026-12-21 |
-| 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) One maid's words change a kingdom | Two old boons | [ ] |
+| 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) Kaikeyi is overjoyed, one conversation later she wants him gone (used) | Two old boons; Kaikeyi waits in the room of anger | [x] 2026-12-22 |
 | 9 | Two Boons | Kaikeyi's demands | (O) The night before his crowning, a king is asked to exile his son | Ram smiles | [ ] |
 | 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Lakshman leaves his wife to guard a brother | Dasharatha's last breath | [ ] |
 | 11 | Shravana's Curse | Dasharatha remembers his old sin | (C) An old curse ends a king's life | Bharata returns | [ ] |
