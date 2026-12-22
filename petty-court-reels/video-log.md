@@ -256,3 +256,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 35.6s (2026-12-22-blanket-burrito.mp4, 5.3 MB)
 - Tsukuyomi: post 770b433c-96c2-4797-ac45-80799ccbfb27, status queued, publish_at 2026-12-22T13:38:44Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, paper card, crowd_gasp recipe, crickets, wings, cloth rustle/flag, snore, teeth chatter, wind, whoosh, wood thud); GSAP from npm; music synthesized; audio muxed from own mix, -14.0 LUFS (stereo), peak -2.1 dBFS
+
+## Case 018 — 2026-12-23
+- Category: 6. WORK & PUBLIC LIFE
+- Crime: replied "Thanks!" with reply all to a 400-person work email ("The printer is fixed.")
+- Hook: "She got an email from work. She replied: thanks! And pressed reply all. Four hundred people."
+- Charge: aggravated gratitude
+- Evidence: A) forty people replied all, just to say: please stop replying all (inbox counter 0→40); B) she replied to that one too. "Thanks!" (Coo shocked, crowd gasp)
+- Excuse: "I was raised to be polite."
+- Verdict: Guilty
+- Sentence: "For one year, all four hundred people will thank you back. In person. One at a time. Every morning." (queue of people at her front door, THANK-YOUS 1→3 / 400, DAY 2 6:00 AM clock; CTA: Coo end card)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: medium-brown skin, short lilac bob with bangs, gold hoop earrings, forest-green blazer over pink top, blue office lanyard + ID badge, grey trousers, white sneakers
+- Duration: 35.3s (2026-12-23-reply-all-thanks.mp4, 5.7 MB)
+- Tsukuyomi: post d5b0c4ef-3306-4531-a642-8883bd63f19d, status queued, publish_at 2026-12-25T09:15:37Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, card/book, page turn, crowd_gasp recipe, crickets, wings, mouse click, typing, pings, notify, swipe whoosh, knock); alarm beeps + gavel boom + music synthesized; generic invented "mailbox" email UI; audio muxed from own mix, -14.0 LUFS, peak -0.6 dBFS
