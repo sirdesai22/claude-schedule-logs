@@ -241,3 +241,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.3s (2026-12-22-nine-snoozes.mp4, 3.5 MB)
 - Tsukuyomi: post 34061b70-0f41-40ae-b099-3b5615afff3e, status queued, publish_at 2026-12-24T15:07:25Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, slap, book, crowd_gasp recipe, crickets, wings, phone vibrate, alarm, toggles, snore, yawn, rooster crow, whoosh, thump); GSAP from npm; music synthesized; audio muxed from own mix, -14.0 LUFS (measured stereo), peak -2.4 dBFS
+
+## Case 017 — 2026-12-22
+- Category: 5. COUPLES
+- Crime: rolled himself into the entire blanket (blanket burrito); partner got one corner
+- Hook: "He rolled himself into the entire blanket. You got one corner."
+- Charge: first-degree burrito
+- Evidence: A) your corner: it covered one knee. Barely. ("YOUR SHARE" label); B) at 4 a.m. he got too hot and kicked the blanket onto the floor. His side. (clock 4:00 AM, TEMP: TOO HOT; Coo shocked, crowd gasp)
+- Excuse: "I was keeping it warm for you."
+- Verdict: Guilty
+- Sentence: "For one year, every blanket you sleep under will be ten centimetres too short. Your feet will always be outside. Both of them." (short blanket pulled up/down, -10 CM ruler, frozen blue feet; CTA: Coo wrapped in the confiscated blanket)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: tan skin, black hair in a top bun, light stubble, mint pyjamas with navy stripes; partner: dark-brown skin, short black curls, orange pyjama tee, slate trousers
+- Duration: 35.6s (2026-12-22-blanket-burrito.mp4, 5.3 MB)
+- Tsukuyomi: post 770b433c-96c2-4797-ac45-80799ccbfb27, status queued, publish_at 2026-12-22T13:38:44Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, paper card, crowd_gasp recipe, crickets, wings, cloth rustle/flag, snore, teeth chatter, wind, whoosh, wood thud); GSAP from npm; music synthesized; audio muxed from own mix, -14.0 LUFS (stereo), peak -2.1 dBFS
