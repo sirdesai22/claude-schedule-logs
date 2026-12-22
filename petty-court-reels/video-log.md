@@ -226,3 +226,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 32.3s (2026-12-22-coffee-iou.mp4, 5.3 MB)
 - Tsukuyomi: post e5af49f0-e347-4cd2-a035-cacd960589b0, status queued, publish_at 2026-12-24T14:37:40Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, card slap, crowd_gasp recipe, crickets, wings, coin, cash register, page turn, clock, swoosh, ice crack); GSAP from npm; whistle + music synthesized; audio muxed from own mix, -14.0 LUFS, peak -3.7 dBFS
+
+## Case 016 — 2026-12-22
+- Category: 4. HOME & FAMILY
+- Crime: alarm went off nine times (snoozed every nine minutes from 5:00 a.m.); she slept through all nine, the roommate did not
+- Hook: "Her alarm went off nine times. She slept through all nine. You did not."
+- Charge: disturbing the peace, every nine minutes
+- Evidence: A) the first alarm was at five a.m. — she had nowhere to be until ten (alarm list 5:00→6:12, planner "nothing" until 10 am brunch); B) when she finally woke up, she said she slept badly ("i slept SO badly" bubble)
+- Excuse: "The first eight are just warnings."
+- Verdict: Guilty
+- Sentence: "For one year, you will sleep next to a rooster. He crows every nine minutes. He cannot be snoozed." (she slaps the rooster like a snooze button: SNOOZE not found; CTA: Coo puts in earplugs)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: dark-brown skin, black braids with brass beads under a teal satin bonnet, coral pyjamas with cream dots; roommate: pale skin, messy brown hair, grey tee, purple eye bags; plus an unimpressed rooster
+- Duration: 33.3s (2026-12-22-nine-snoozes.mp4, 3.5 MB)
+- Tsukuyomi: post 34061b70-0f41-40ae-b099-3b5615afff3e, status queued, publish_at 2026-12-24T15:07:25Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, slap, book, crowd_gasp recipe, crickets, wings, phone vibrate, alarm, toggles, snore, yawn, rooster crow, whoosh, thump); GSAP from npm; music synthesized; audio muxed from own mix, -14.0 LUFS (measured stereo), peak -2.4 dBFS
