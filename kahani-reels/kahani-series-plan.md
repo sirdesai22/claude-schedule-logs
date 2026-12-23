@@ -172,6 +172,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Part 11 (CTA number) | Part eleven |
 | Madri | Maad-ree |
 | Kindama | Kin-duh-muh |
+| Dasharatha (Part 9) | Duh-shuh-ruth |
+| Kaikeyi (Part 9) | Kai-kay-ee |
+| Bharata (Part 9) | Bhuh-rut |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -361,7 +364,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 6 | Shiva's Bow | Janaka's court: Rama lifts, strings and breaks Shiva's bow (Valmiki: no gathered swayamvara at that moment; kings had tried before) | (C) It takes five thousand men to drag one bow into King Janaka's hall (used, never posted); remake hook (C) Sita has no human mother (used) | Parashurama arrives furious | [x] 2026-12-20 (remake) |
 | 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) A wedding party rides home, the sky turns black, a sage with an axe blocks the road (used) | Rama to be crowned; a palace maid is listening | [x] 2026-12-21 |
 | 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) Kaikeyi is overjoyed, one conversation later she wants him gone (used) | Two old boons; Kaikeyi waits in the room of anger | [x] 2026-12-22 |
-| 9 | Two Boons | Kaikeyi's demands | (O) The night before his crowning, a king is asked to exile his son | Ram smiles | [ ] |
+| 9 | Two Boons | Kaikeyi's demands | (O) A king finds his queen lying on the bare floor, her jewels scattered in the dark (used) | Rama hears it all; his face doesn't change | [x] 2026-12-23 |
 | 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Lakshman leaves his wife to guard a brother | Dasharatha's last breath | [ ] |
 | 11 | Shravana's Curse | Dasharatha remembers his old sin | (C) An old curse ends a king's life | Bharata returns | [ ] |
 | 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (O) A brother is offered the throne and refuses it | Deeper into the forest | [ ] |
@@ -432,3 +435,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Madri: light warm skin (#E2AF84), gold tiara with red jewel, jasmine bun, deep-green sari (#1F6E5A) with gold hem, golden pallu, maroon blouse, green pendant.
 - Sage Kindama (reverent): white jata topknot and long white beard, ochre robe, eyes closed, gold halo, blessing/raised hand; his wife in ochre sari with soft halo. Deer form: spotted brown stag with pale antlers (side view; lying pose for the fall, no blood).
 - Rendering (Part 10): SVG frame(t) in HTML + Playwright Chromium (6 node workers, ~38s for 1347 frames) + ffmpeg; earshot catalogue SFX (26 sounds, ~40 cues); numpy raga score (Bhairav suspense/climax with tabla, Yaman explainer/divine, Bhairavi sorrow, tanpura drone); -14.2 LUFS, -3.2 dBFS peak. manim failed (no libpango1.0-dev package); hyperframes not installed as a skill, so the SVG fallback was used.
+
+## Ramayan Part 9 designs (2026-12-23; reuse these looks)
+- Kaikeyi: same Part 8 design (maroon sari, gold border, saffron pallu over head, gold blouse); new poses: lying on the floor of the krodhagara (eyes closed, firm mouth) with gold jewels scattered around, close-up hard brows, standing pointing (demand).
+- Dasharatha: same design (white beard/hair, gold mukut with maroon jewel, saffron robe, maroon sash, ivory dhoti); poses: walking in (worried), kneeling with hand raised in oath, falling sideways eyes closed (collapse, no injury).
+- Rama: same blue-skinned design with gold mukut, saffron robe, quiver and bow; small haloed vision when Dasharatha swears on him; dawn entrance through a glowing palace doorway; calm close-up with folded hands and halo. Walking into a green forest from behind for the exile beat.
+- Bharata: small figure in green robe with gold mukut in a gold glow (Part 8 design).
+- Battle flashback: ink chariot with gold rim, two horses, Kaikeyi driving, Dasharatha slumped; two gold boon orbs "1" and "2".
+- Explainer: gold brick dam labelled "dharma" on ink with gold mandala; a crack spreads and water leaks onto ivory villager silhouettes.
+- Rendering (Part 9): SVG frame(t) + Playwright Chromium (6 node workers) + ffmpeg; earshot catalogue SFX (21 sounds, ~28 cues); numpy raga score (Bhairav suspense/battle with tabla+dhol, Bhairavi explainer, Yaman dawn); -14.0 LUFS stereo, -0.7 dBFS peak. hyperframes/manim skills not installed; libpango1.0-dev apt package unavailable.
