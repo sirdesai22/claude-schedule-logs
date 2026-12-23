@@ -301,3 +301,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.0s (2026-12-23-blinking-group-photo.mp4, 5.7 MB)
 - Tsukuyomi: post 746b8041-e8f5-4823-9eaf-2eeeb74fe885, status queued, publish_at 2026-12-23T13:32:51Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, timpani, stamp, card slap, camera shutter, crowd_gasp recipe, crickets, wings, pops, whoosh, click); music synthesized (plucks + bassoon); generic invented social post UI; audio muxed from own mix + limiter, -13.7 LUFS, true peak -2.1 dBFS
+
+## Case 021 — 2026-12-24
+- Category: 4. HOME & FAMILY
+- Crime: roommate ate your leftovers even though the box had your name on it ("ALEX'S — DO NOT EAT")
+- Hook: "He ate your leftovers. The box had your name on it. In capitals."
+- Charge: identity theft. Of noodles.
+- Evidence: A) the label: your name, underlined, twice (double red underline drawn on); B) he left a sticky note on the empty box: "needed more salt." (Coo shocked, wig jumps, crowd gasp)
+- Excuse: "It didn't say please."
+- Verdict: Guilty
+- Sentence: "For one year, every meal you eat will come with a note from the court. Every note will say: needed more salt." (sealed FROM THE COURT note lands on his plate; "needed more salt." sticky notes pile onto plate/table/hoodie/forehead; DAY 1 → DAY 365; CTA: Coo eats the confiscated box, label crossed out, "EVIDENCE")
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: dark-brown skin, short black curls, round glasses, orange hoodie with white drawstrings, teal joggers, yellow slippers
+- Duration: 33.0s (2026-12-24-leftovers-with-your-name.mp4, 4.5 MB)
+- Tsukuyomi: post f94671ed-4d65-48ef-bf81-b228ad8de83e, status queued, publish_at 2026-12-26T09:58:51Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, timpani, book slap/shut as stamp, crowd_gasp recipe, cricket, wings, door opening as fridge, apple bite, marker, tape, pops, plate, whoosh); music synthesized (plucks + bassoon); audio muxed from own mix, -14.1 LUFS (stereo), peak -2.0 dBFS
