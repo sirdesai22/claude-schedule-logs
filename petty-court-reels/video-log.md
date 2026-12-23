@@ -271,3 +271,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 35.3s (2026-12-23-reply-all-thanks.mp4, 5.7 MB)
 - Tsukuyomi: post d5b0c4ef-3306-4531-a642-8883bd63f19d, status queued, publish_at 2026-12-25T09:15:37Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, card/book, page turn, crowd_gasp recipe, crickets, wings, mouse click, typing, pings, notify, swipe whoosh, knock); alarm beeps + gavel boom + music synthesized; generic invented "mailbox" email UI; audio muxed from own mix, -14.0 LUFS, peak -0.6 dBFS
+
+## Case 019 — 2026-12-23
+- Category: 2. FOOD
+- Crime: asked "does anyone want the last slice?" while already chewing it
+- Hook: "He asked if anyone wanted the last slice of pizza. While chewing it."
+- Charge: fraudulent generosity, with extra cheese
+- Evidence: A) by the time he finished the question, half the slice was gone (QUESTION bar fills to 100% as SLICE bar drops to 50%); B) when you said yes, he handed you the crust and said "enjoy." (card: ITEM GIVEN: 1 CRUST, 0% pizza; Coo shocked, crowd gasp)
+- Excuse: "I asked. Nobody said no."
+- Verdict: Guilty
+- Sentence: "For one year, you will receive every last slice. Every single one. And it will always be just the crust." (LAST SLICE box slides in, crust inside; tower of 7 LAST SLICE boxes, DAY 365; he holds a crust, one tear; CTA: Coo eats the confiscated full slice, unsmiling)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: light-brown skin, black curls under a red knit beanie with cream pom, purple top, khaki trousers, orange sneakers; friend (victim): pale skin, blonde ponytail with teal tie, teal sweater, navy trousers
+- Duration: 35.0s (2026-12-23-last-slice-while-chewing.mp4, 5.1 MB)
+- Tsukuyomi: post a77d194e-718d-4c2c-a12e-b6256ef1df94, status queued, publish_at 2026-12-25T09:55:33Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, book slap/place, crowd_gasp recipe, cricket, wings, apple-bite chewing, pops, swipe, whoosh, boom); music synthesized (plucks + bassoon); audio muxed from own mix, -14.1 LUFS, peak -1.1 dBFS; removed voices-v1.0.bin (TTS model file) that an earlier run had committed to this log folder
