@@ -44,6 +44,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Ayodhya | Uh-yo-dhyaa |
 | Vishvamitra | Vish-vaa-mit-ruh |
 | Shivaji | Shi-vaa-jee |
+| Panhala | Pun-haa-laa |
+| Kolhapur | Kol-haa-poor |
+| Siddi Jauhar | Sid-dee Jow-har |
+| Mughal | Moo-gul |
+| 1660 (year) | Sixteen sixty |
 | Jijabai | Jee-jaa-bai |
 | Shahaji | Shaa-haa-jee |
 | Jinji | Jin-jee |
@@ -405,7 +410,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 7 | Javli | Taking the Javli valley (1656) | (C) The forest gate to the Konkan | Pratapgad rises | [x] 2026-12-21 |
 | 8 | Afzal Khan Marches | Bijapur sends its general (1659) | (O, used to alternate after Part 7's C) A huge army marches to crush Shivaji, and he walks away, into the jungle | The tent meeting is set | [x] 2026-12-22 |
 | 9 | The Embrace at Pratapgad | Meeting, the clash, the wagh-nakh | (C, to alternate after Part 8's O) e.g. "Shivaji walks into a peace meeting wearing armour under his clothes." (keep the embrace as the payoff, not the hook wording) | The ambush below | [x] 2026-12-23 |
-| 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (C) Trapped in monsoon rain for months | A night escape | [ ] |
+| 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (O, to alternate after Part 9's C) "Every monsoon, armies in the Sahyadri hills pack up and go home. This army doesn't." | A hidden gate opens in the storm | [x] 2026-12-24 |
 | 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire | [ ] |
 | 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) The enemy moves into his boyhood house | The wedding procession trick | [ ] |
 | 13 | The Night Raid | Lal Mahal raid (1663) | (O) At midnight, a few hundred men walk into a camp of thousands | Fingers lost, pride lost | [ ] |
@@ -428,6 +433,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 30 | Last Days | Death at Raigad, April 1680 | (C) He left 300 forts and an idea | The legacy | [ ] |
 | 31 | The Forts Today | Legacy, UNESCO forts (2025) | (C) Twelve of his forts became world heritage | Swaraj idea | [ ] |
 | 32 | Swaraj | Legacy summary | (C) Swaraj meant self-rule | The end | [ ] |
+
+- Siddi Jauhar (added Shivaji Part 10, neutral, never mocking): dark-brown skin #5c3b28, full short black beard and moustache, straight stern brows; wrapped ivory turban with a deep-green band (#1f4f3f) and silver jewel; deep-green jama with gold placket and hem, silver chest boss. Pose: bust, blink.
+- Shivaji Part 10: adult bust on Panhala's rampart (saffron flag, gold glow); bust writing a peace message on an ivory scroll with a gold quill. Panhala = long tan wall with five rounded bastions on a flat-topped brown hill, saffron flag; storm version in grey-violet. Top-down siege map: hill with dashed wall ring, ring of maroon/brown tents closing around it, roads with maroon X marks. Cannons = dark barrel on brown spoked wheel with gold flash and grey smoke. Grain jar emptying (food runs low); riders (ink silhouettes) charging then turning back; ink soldiers standing in rain and mud; explainer = maroon arched door with a gold bar, ivory figure holding it from outside, gold grain bowl emptying; night camp with two guards by a fire; storm-night stone wall with a small wooden gate opening onto gold light and three ink figures.
+- Rendering (Shivaji Part 10): SVG frame(t) + Playwright Chromium (6 node workers, ~41s for 1338 frames) + ffmpeg; earshot catalogue SFX (21 sounds incl. generated rain/riser/murmur, ~50 cues); numpy raga score (Bhairav suspense/battle/climax with tabla+dhol, Bhairavi rain/explainer, Yaman message/end, tanpura drone); -14.2 LUFS stereo, -2.7 dBFS peak. hyperframes/manim skills not installed; libpango1.0-dev apt package unavailable.
 
 ## Mahabharat Part 10 designs (2026-12-23; reuse these looks)
 - Pandu (full design): pale ivory skin (#EBD3B0), tall gold mukut with maroon jewel, thin black moustache, saffron tilak, maroon angavastram with gold edge, saffron dhoti with gold hem, maroon sash, gold necklace and bangles; maroon quiver and brown bow when hunting. Poses: standing, holding bow, drawing bow, shock (arms raised), holding crown (sorrow, eyes closed).
