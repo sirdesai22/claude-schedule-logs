@@ -169,6 +169,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Durvasa | Door-vaa-saa |
 | Surya | Soor-yuh |
 | Part 10 (CTA number) | Part ten |
+| Part 11 (CTA number) | Part eleven |
+| Madri | Maad-ree |
+| Kindama | Kin-duh-muh |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -315,7 +318,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 7 | Vyasa's Sons | Niyoga: Dhritarashtra blind, Pandu pale, Vidura wise | (O, used to alternate after Part 6's C) A young queen sees a sage's blazing eyes, and squeezes her own shut | Who will be king? | [x] 2026-12-20 |
 | 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (C, used to alternate after Part 7's O) Gandhari's eyes are perfect, yet she chooses a lifetime of darkness | A hundred sons are coming; Kunti learns a mantra | [x] 2026-12-21 |
 | 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [x] |
-| 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow at a deer cost a king his children | Kunti's mantra returns | [ ] |
+| 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow, fired at a deer, takes away a king's hope of children | Kunti's mantra returns | [x] 2026-12-23 |
 | 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (C) Five brothers, each with a god for a father | Pandu dies; Madri follows | [ ] |
 | 12 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (C) One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [ ] |
 | 13 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [ ] |
@@ -422,3 +425,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 30 | Last Days | Death at Raigad, April 1680 | (C) He left 300 forts and an idea | The legacy | [ ] |
 | 31 | The Forts Today | Legacy, UNESCO forts (2025) | (C) Twelve of his forts became world heritage | Swaraj idea | [ ] |
 | 32 | Swaraj | Legacy summary | (C) Swaraj meant self-rule | The end | [ ] |
+
+## Mahabharat Part 10 designs (2026-12-23; reuse these looks)
+- Pandu (full design): pale ivory skin (#EBD3B0), tall gold mukut with maroon jewel, thin black moustache, saffron tilak, maroon angavastram with gold edge, saffron dhoti with gold hem, maroon sash, gold necklace and bangles; maroon quiver and brown bow when hunting. Poses: standing, holding bow, drawing bow, shock (arms raised), holding crown (sorrow, eyes closed).
+- Dhritarashtra (adult): brown skin, short black beard, gold mukut with blue jewel, eyes always closed, gold angavastram, indigo dhoti.
+- Madri: light warm skin (#E2AF84), gold tiara with red jewel, jasmine bun, deep-green sari (#1F6E5A) with gold hem, golden pallu, maroon blouse, green pendant.
+- Sage Kindama (reverent): white jata topknot and long white beard, ochre robe, eyes closed, gold halo, blessing/raised hand; his wife in ochre sari with soft halo. Deer form: spotted brown stag with pale antlers (side view; lying pose for the fall, no blood).
+- Rendering (Part 10): SVG frame(t) in HTML + Playwright Chromium (6 node workers, ~38s for 1347 frames) + ffmpeg; earshot catalogue SFX (26 sounds, ~40 cues); numpy raga score (Bhairav suspense/climax with tabla, Yaman explainer/divine, Bhairavi sorrow, tanpura drone); -14.2 LUFS, -3.2 dBFS peak. manim failed (no libpango1.0-dev package); hyperframes not installed as a skill, so the SVG fallback was used.
