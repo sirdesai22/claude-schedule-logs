@@ -410,7 +410,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 7 | Javli | Taking the Javli valley (1656) | (C) The forest gate to the Konkan | Pratapgad rises | [x] 2026-12-21 |
 | 8 | Afzal Khan Marches | Bijapur sends its general (1659) | (O, used to alternate after Part 7's C) A huge army marches to crush Shivaji, and he walks away, into the jungle | The tent meeting is set | [x] 2026-12-22 |
 | 9 | The Embrace at Pratapgad | Meeting, the clash, the wagh-nakh | (C, to alternate after Part 8's O) e.g. "Shivaji walks into a peace meeting wearing armour under his clothes." (keep the embrace as the payoff, not the hook wording) | The ambush below | [x] 2026-12-23 |
-| 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (O, to alternate after Part 9's C) "Every monsoon, armies in the Sahyadri hills pack up and go home. This army doesn't." | A hidden gate opens in the storm | [x] 2026-12-24 |
+| 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (C, same type as Part 9; next part goes back to O) "Every monsoon, armies in the Sahyadri hills pack up and go home. This army doesn't." | A hidden gate opens in the storm | [x] 2026-12-24 |
 | 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire | [ ] |
 | 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) The enemy moves into his boyhood house | The wedding procession trick | [ ] |
 | 13 | The Night Raid | Lal Mahal raid (1663) | (O) At midnight, a few hundred men walk into a camp of thousands | Fingers lost, pride lost | [ ] |
