@@ -286,3 +286,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 35.0s (2026-12-23-last-slice-while-chewing.mp4, 5.1 MB)
 - Tsukuyomi: post a77d194e-718d-4c2c-a12e-b6256ef1df94, status queued, publish_at 2026-12-25T09:55:33Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, stamp, book slap/place, crowd_gasp recipe, cricket, wings, apple-bite chewing, pops, swipe, whoosh, boom); music synthesized (plucks + bassoon); audio muxed from own mix, -14.1 LUFS, peak -1.1 dBFS; removed voices-v1.0.bin (TTS model file) that an earlier run had committed to this log folder
+
+## Case 020 — 2026-12-23
+- Category: 3. FRIENDS & PLANS
+- Crime: took two hundred group photos, then posted the one where you're blinking
+- Hook: "She took two hundred photos of the group. She posted the one where you're blinking."
+- Charge: public exposure of an eyelid
+- Evidence: A) photo one hundred and twelve: everyone looked perfect, except her (mid-sneeze). Deleted. (IMG_0112 card, DELETED stamp); B) she tagged you. Twice. Once on each eye. (two "@you" tags on the closed eyes; Coo shocked, crowd gasp)
+- Excuse: "My face was ready. Yours wasn't."
+- Verdict: Guilty
+- Sentence: "For one year, you will blink in every photo. Every single one. Including your passport." (polaroids DAY 1 / DAY 112 / DAY 365 all eyes-closed; passport page "EYES: CLOSED" stamped APPROVED; CTA: her closed-eye photo pinned beside Coo's bench)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: tan skin, black high ponytail with yellow scrunchie, sunglasses on head (worn in the dock), cobalt-blue jacket over white star tee, dark trousers, pink sneakers; friends: victim (pale skin, short brown hair, green top), blonde bob / purple top, afro / orange top
+- Duration: 33.0s (2026-12-23-blinking-group-photo.mp4, 5.7 MB)
+- Tsukuyomi: post 746b8041-e8f5-4823-9eaf-2eeeb74fe885, status queued, publish_at 2026-12-23T13:32:51Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, timpani, stamp, card slap, camera shutter, crowd_gasp recipe, crickets, wings, pops, whoosh, click); music synthesized (plucks + bassoon); generic invented social post UI; audio muxed from own mix + limiter, -13.7 LUFS, true peak -2.1 dBFS
