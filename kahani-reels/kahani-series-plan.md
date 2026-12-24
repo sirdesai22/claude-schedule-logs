@@ -189,6 +189,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Part 12 (CTA number) | Part twelve |
 | Ayodhya (in sentence) | Uh-yo-dhyaa |
 | Kaikeyi's | Kai-kay-ee's |
+| Vishalgad | Vi-shaal-gudd |
+| Baji Prabhu Deshpande | Baa-jee Prub-hoo Desh-paan-day |
+| Pavan Khind | Puh-vun Khind |
+| Mughals | Moo-guls |
+| Pune (Part 11) | Poo-nay |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -420,7 +425,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 8 | Afzal Khan Marches | Bijapur sends its general (1659) | (O, used to alternate after Part 7's C) A huge army marches to crush Shivaji, and he walks away, into the jungle | The tent meeting is set | [x] 2026-12-22 |
 | 9 | The Embrace at Pratapgad | Meeting, the clash, the wagh-nakh | (C, to alternate after Part 8's O) e.g. "Shivaji walks into a peace meeting wearing armour under his clothes." (keep the embrace as the payoff, not the hook wording) | The ambush below | [x] 2026-12-23 |
 | 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (C, same type as Part 9; next part goes back to O) "Every monsoon, armies in the Sahyadri hills pack up and go home. This army doesn't." | A hidden gate opens in the storm | [x] 2026-12-24 |
-| 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire | [ ] |
+| 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire (used: "But in Pune, a bigger army has arrived. The Mughals.") | [x] 2026-12-25 |
 | 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) The enemy moves into his boyhood house | The wedding procession trick | [ ] |
 | 13 | The Night Raid | Lal Mahal raid (1663) | (O) At midnight, a few hundred men walk into a camp of thousands | Fingers lost, pride lost | [ ] |
 | 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [ ] |
@@ -487,3 +492,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Chariot: ink silhouette with gold rim, maroon canopy, saffron flag, spinning gold wheel, two horses; crowd = ink runners with gold rim.
 - Explainers: DHARMA in Rozha with a diya on ink + gold mandala; gold bridge with ivory walkers that cracks and splits on "break".
 - Rendering (Part 10): HyperFrames 0.9.88 CLI render (index.html with hf-seek renderAt(t) drawing SVG + a GSAP proxy timeline; 4 workers, screenshot mode) + ffmpeg mux; earshot catalogue SFX (25 sounds, ~45 cues); numpy raga score (Bhairav suspense/chariot with tabla+dhol, Yaman devotion, Bhairavi explainer/cliff, tanpura drone); -14.0 LUFS, -3.1 dBFS peak. manim not used (libpango1.0-dev unavailable).
+
+## Shivaji Part 11 designs (2026-12-25; reuse these looks)
+- Baji Prabhu Deshpande (added, heroic, never gory): warm-brown skin #8a5634, big curled black moustache, no beard, maroon tilak; maroon pheta with gold bands and a saffron-maroon tail; ivory angarkha with maroon trim, grey steel chain armour on the chest, saffron kamarband, cream churidar, maroon mojari; sword (steel blade, gold hilt) in the right hand and a maroon dhal shield with gold ring and four gold bosses on the left arm. Poses: turning to face the enemy (hook), sword raised close-up with name plate, ink silhouette with gold rim fighting in the pass, kneeling silhouette with the sword lowering under gold light (the fall, no blood).
+- Pass (khind): two dark cliffs with a narrow gap, rain, dust of approaching riders; red-orange in battle, gold rays and petals for Pavan Khind with a saffron flag planted.
+- Vishalgad: tan fort on a high dark hill with saffron flag; two cannons (dark barrel, brown spoked wheel) firing with gold flash.
+- Explainers: top-down gap between two gold-outlined cliffs with a maroon crowd blocked; maroon arched door with a crowd of ivory silhouettes ("one door"); "ONE SIGN" cannon in a gold dashed ring.
+- Pune cliffhanger: Lal Mahal at indigo dusk with rows of indigo/maroon tents and ink spear silhouettes (neutral, no insignia).
+- Rendering (Shivaji Part 11): SVG frame(t) in HTML + Playwright Chromium (6 node workers, ~35s for 1347 frames) + ffmpeg; earshot catalogue SFX (24 sounds incl. generated rain/riser/battle cry, ~50 cues); numpy raga score (Bhairav hook/suspense/battle with dhol, Yaman explainer/divine/end, Bhairavi at the fall, tanpura drone); -14.0 LUFS, -3.3 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
