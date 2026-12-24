@@ -187,6 +187,8 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Sahadeva | Suh-huh-day-vuh |
 | Madri (Part 11) | Maad-ree |
 | Part 12 (CTA number) | Part twelve |
+| Ayodhya (in sentence) | Uh-yo-dhyaa |
+| Kaikeyi's | Kai-kay-ee's |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -377,7 +379,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 7 | Parashurama's Challenge | Ram strings Vishnu's bow | (O) A wedding party rides home, the sky turns black, a sage with an axe blocks the road (used) | Rama to be crowned; a palace maid is listening | [x] 2026-12-21 |
 | 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) Kaikeyi is overjoyed, one conversation later she wants him gone (used) | Two old boons; Kaikeyi waits in the room of anger | [x] 2026-12-22 |
 | 9 | Two Boons | Kaikeyi's demands | (O) A king finds his queen lying on the bare floor, her jewels scattered in the dark (used) | Rama hears it all; his face doesn't change | [x] 2026-12-23 |
-| 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Lakshman leaves his wife to guard a brother | Dasharatha's last breath | [ ] |
+| 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Nobody sends Lakshmana into exile. He begs to go (used) | Grief crushing the king; an old curse coming due | [x] 2026-12-24 |
 | 11 | Shravana's Curse | Dasharatha remembers his old sin | (C) An old curse ends a king's life | Bharata returns | [ ] |
 | 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (O) A brother is offered the throne and refuses it | Deeper into the forest | [ ] |
 | 13 | Panchavati | Life in the forest; Shurpanakha | (O) A princess of Lanka proposes, then attacks | Her brother hears | [ ] |
@@ -473,3 +475,15 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Explainer: gold-outlined hand on ink inside a gold sun ring, five fingertips light saffron one by one with the five names; "Pandavas" below.
 - Finale: spring scene with pink blossom tree, Pandu as ink silhouette, red tint rising, a diya flame goes out.
 - Rendering (Part 11): SVG frame(t) in HTML + Playwright Chromium (4 node workers, 1347 frames) + ffmpeg; earshot catalogue SFX (25 sounds, ~45 cues); numpy raga score (Bhairav hook/suspense with dhol, Yaman divine with tabla build, Bhairavi finale, tanpura drone); -14.0 LUFS, -0.2 dBFS peak after soft limiter. hyperframes/manim skills not installed (manim not attempted), so the SVG fallback was used.
+
+## Ramayan Part 10 designs (2026-12-24; reuse these looks)
+- Rama: blue skin #3b6fb6, gold mukut with maroon jewel, saffron upper robe, maroon diagonal sash, light-gold dhoti, maroon quiver, brown bow; soft gold halo; poses: standing with bow, hand at chest, namaste eyes closed (calm close-up), bless (hand raised over kneeling Lakshmana).
+- Lakshmana: light skin #e6b98f, gold mukut with green jewel, maroon robe, saffron sash, cream dhoti, quiver + bow; poses: kneeling namaste (hook/payoff), bow raised in fury (red grade, embers, shake).
+- Sita: red sari #c0262d with gold border, saffron pallu over head with gold edge, gold blouse, maang tikka, bindi; poses: hands at chest stepping in, namaste in forest.
+- Kaikeyi: maroon sari, saffron pallu (Part 8 look); pointing pose with two gold boon orbs "1" and "2".
+- Bharata: dark-brown skin, green robe, gold sash, standing before a maroon-gold throne.
+- Dasharatha: white beard/hair, gold mukut, saffron robe, maroon sash; falling/reaching in dust; kneeling eyes closed at night beside a diya.
+- Bark cloth (valkala): robes morph from silk colours to brown bark texture, crowns fade into hermit topknots.
+- Chariot: ink silhouette with gold rim, maroon canopy, saffron flag, spinning gold wheel, two horses; crowd = ink runners with gold rim.
+- Explainers: DHARMA in Rozha with a diya on ink + gold mandala; gold bridge with ivory walkers that cracks and splits on "break".
+- Rendering (Part 10): HyperFrames 0.9.88 CLI render (index.html with hf-seek renderAt(t) drawing SVG + a GSAP proxy timeline; 4 workers, screenshot mode) + ffmpeg mux; earshot catalogue SFX (25 sounds, ~45 cues); numpy raga score (Bhairav suspense/chariot with tabla+dhol, Yaman devotion, Bhairavi explainer/cliff, tanpura drone); -14.0 LUFS, -3.1 dBFS peak. manim not used (libpango1.0-dev unavailable).
