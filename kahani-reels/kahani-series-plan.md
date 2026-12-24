@@ -180,6 +180,13 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Dasharatha (Part 9) | Duh-shuh-ruth |
 | Kaikeyi (Part 9) | Kai-kay-ee |
 | Bharata (Part 9) | Bhuh-rut |
+| Vayu | Vaa-yoo |
+| Indra (Mahabharat) | In-druh |
+| Ashvin | Ush-vin |
+| Nakula | Nuh-koo-luh |
+| Sahadeva | Suh-huh-day-vuh |
+| Madri (Part 11) | Maad-ree |
+| Part 12 (CTA number) | Part twelve |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -327,7 +334,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 8 | Gandhari's Blindfold | Gandhari ties a cloth over her eyes for life | (C, used to alternate after Part 7's O) Gandhari's eyes are perfect, yet she chooses a lifetime of darkness | A hundred sons are coming; Kunti learns a mantra | [x] 2026-12-21 |
 | 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [x] |
 | 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow, fired at a deer, takes away a king's hope of children | Kunti's mantra returns | [x] 2026-12-23 |
-| 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (C) Five brothers, each with a god for a father | Pandu dies; Madri follows | [ ] |
+| 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (O, used to alternate after Part 10's C) A baby slips from his mother's lap onto a mountain rock, and the rock shatters | Pandu forgets his curse (Part 12: Pandu dies; Madri follows) | [x] 2026-12-24 |
 | 12 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (C) One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [ ] |
 | 13 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [ ] |
 | 14 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [ ] |
@@ -453,3 +460,16 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Battle flashback: ink chariot with gold rim, two horses, Kaikeyi driving, Dasharatha slumped; two gold boon orbs "1" and "2".
 - Explainer: gold brick dam labelled "dharma" on ink with gold mandala; a crack spreads and water leaks onto ivory villager silhouettes.
 - Rendering (Part 9): SVG frame(t) + Playwright Chromium (6 node workers) + ffmpeg; earshot catalogue SFX (21 sounds, ~28 cues); numpy raga score (Bhairav suspense/battle with tabla+dhol, Bhairavi explainer, Yaman dawn); -14.0 LUFS stereo, -0.7 dBFS peak. hyperframes/manim skills not installed; libpango1.0-dev apt package unavailable.
+
+## Mahabharat Part 11 designs (2026-12-24; reuse these looks)
+- Kunti: same Part 9 design; new poses: holding baby Bhima (hook, Himalaya dusk), whisper (hand at mouth) by a forest hut and fire, namaste with eyes closed inside a spinning gold mantra-glyph ring, "give" (right arm out with a glowing gold orb = sharing the chant).
+- Madri: same Part 10 design (deep-green sari, golden pallu, jasmine bun, gold tiara with red jewel); namaste in a gold glow.
+- Pandu: same Part 10 design; poses: holding his crown, eyes closed, sad (with an empty maroon-gold cradle), namaste under gold rays.
+- Vayu (added, reverent): pale smoky-blue skin (#C9DDE6), gold crown with blue jewel, ivory robe, light-blue sash, two white wind-scarves billowing out, eyes closed, gold halo and rays, wind streaks.
+- Dharma (added, reverent): warm-brown skin, gold crown with gold jewel, ivory robe and sash, right hand in abhaya (blessing), gold halo and rays above clouds.
+- Indra (added, reverent): golden-fair skin, gold crown with blue jewel, gold robe, red sash, gold vajra raised in right hand, lightning on a violet storm sky.
+- Ashvins (added, reverent): twin youths side by side, same design: warm skin, gold crowns with green jewels, green robe, gold sash, halos and rays.
+- Babies: ivory swaddles in maroon-gold cradles with gold glow, names in Rozha One (Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva). Rock-shatter hook: grey rock bursts into shards with a gold flash; the baby glows unharmed.
+- Explainer: gold-outlined hand on ink inside a gold sun ring, five fingertips light saffron one by one with the five names; "Pandavas" below.
+- Finale: spring scene with pink blossom tree, Pandu as ink silhouette, red tint rising, a diya flame goes out.
+- Rendering (Part 11): SVG frame(t) in HTML + Playwright Chromium (4 node workers, 1347 frames) + ffmpeg; earshot catalogue SFX (25 sounds, ~45 cues); numpy raga score (Bhairav hook/suspense with dhol, Yaman divine with tabla build, Bhairavi finale, tanpura drone); -14.0 LUFS, -0.2 dBFS peak after soft limiter. hyperframes/manim skills not installed (manim not attempted), so the SVG fallback was used.
