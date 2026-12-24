@@ -331,3 +331,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 35.0s (2026-12-24-hoodie-custody.mp4, 5.7 MB)
 - Tsukuyomi: post e264b2fd-5a9a-438f-9cf9-4033d3ef43b2, status queued, publish_at 2026-12-26T13:32:44Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, crickets, wings, cloth rustle, zipper, whoosh, swipe, knock, pops, page turn); music synthesized (plucks + bassoon); GSAP from npm; svgOrigin is global in GSAP, so the stamps use transformOrigin with smoothOrigin off; audio muxed from own mix, -14.0 LUFS, peak -6.1 dBFS
+
+## Case 023 — 2026-12-24
+- Category: 6. WORK & PUBLIC LIFE
+- Crime: reclined his plane seat all the way back on a forty-minute flight, before takeoff
+- Hook: "This man reclined his seat all the way back. On a forty-minute flight."
+- Charge: unlawful occupation of airspace
+- Evidence: A) he reclined before the plane left the ground (window card: runway, cone, ALTITUDE: 0 FT stamp, red circle); B) his head is now on your tray table. Next to your orange juice. (polaroid → close-up of his sleeping head on her tray beside the juice; Coo shocked, wig jumps, crowd gasp)
+- Excuse: "It's called a reclining seat."
+- Verdict: Guilty
+- Sentence: "For one year, you will fly in the last row. The one that doesn't recline. Behind someone who does. All the way." (ROW 99 · LAST ROW sign, DOES NOT RECLINE sticker, button clicks do nothing; Justice Coo slides into the seat in front and reclines it into his face; CTA: Coo wearing the CONFISCATED neck pillow + sleep mask)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: light freckled skin, buzzed blond hair, lilac sleep mask on forehead, mint neck pillow, raspberry sweater, navy trousers, cream shoes; victim: deep-brown skin, black braided bun, gold studs, yellow top, green trousers
+- Duration: 33.0s (2026-12-24-reclined-before-takeoff.mp4, 5.4 MB)
+- Tsukuyomi: post e51f88b6-5b2c-44b8-a891-1367e2659651, status queued, publish_at 2026-12-24T13:08:29Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition (lint: 0 errors, editability warnings only); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, crickets, wings, dial click as recline button, car-boot slam as seat thud, cabin chime, pops, whoosh, rustle); cabin hum + music synthesized (plucks + bassoon); audio muxed from own mix, -14.0 LUFS (stereo), peak -6.7 dBFS
