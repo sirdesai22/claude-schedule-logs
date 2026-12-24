@@ -346,3 +346,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.0s (2026-12-24-reclined-before-takeoff.mp4, 5.4 MB)
 - Tsukuyomi: post e51f88b6-5b2c-44b8-a891-1367e2659651, status queued, publish_at 2026-12-24T13:08:29Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition (lint: 0 errors, editability warnings only); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, crickets, wings, dial click as recline button, car-boot slam as seat thud, cabin chime, pops, whoosh, rustle); cabin hum + music synthesized (plucks + bassoon); audio muxed from own mix, -14.0 LUFS (stereo), peak -6.7 dBFS
+
+## Case 024 — 2026-12-25
+- Category: 2. FOOD
+- Crime: asked for "one bite" of your burger, then took half (bit straight to the middle)
+- Hook: "She asked for one bite of your burger. She took half."
+- Charge: aggravated sampling
+- Evidence: A) she said "just a tiny one". Then her mouth opened like a suitcase. (EXHIBIT A card: innocent face, pinch fingers, speech bubble; close-up mouth grows huge, suitcase pops in); B) she bit straight to the middle. You are now holding two edges. (EXHIBIT B: bitten burger, red circle, BITE DEPTH: 50%; victim holding one edge in each hand; Coo shocked, wig jumps, crowd gasp)
+- Excuse: "That was one bite. Technically."
+- Verdict: Guilty
+- Sentence: "For one year, every burger you order will arrive with the middle missing. You may keep the edges." (plate slides in with two edges, ORDER OF THE COURT · MIDDLE: CONFISCATED note; DAY 1 / DAY 180 / DAY 365 plates of edges; she holds two edges, satisfied Coo pops up; CTA: Coo at the bench with THE MIDDLE in an EVIDENCE bag)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: medium-brown skin, black space buns, red headband, yellow-orange striped tee, green dungarees, white sneakers; victim: pale skin, short ginger hair, navy tee, grey trousers, red shoes
+- Duration: 32.0s (2026-12-25-one-bite-took-half.mp4, 5.8 MB)
+- Tsukuyomi: post 56954fe6-6bb8-4755-be4c-30855dd0f5ec, status queued, publish_at 2026-12-27T08:47:15Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec (gavel moved beside Coo so it no longer covers his face); hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88; earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, crickets, wings, apple bite, lock latch as suitcase clasp, plate, cutlery, pops, whoosh, rustle); music synthesized (Karplus-Strong plucks + bassoon); audio muxed from own mix, -14.0 LUFS (stereo), peak -2.0 dBFS
