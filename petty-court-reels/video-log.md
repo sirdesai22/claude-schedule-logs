@@ -316,3 +316,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.0s (2026-12-24-leftovers-with-your-name.mp4, 4.5 MB)
 - Tsukuyomi: post f94671ed-4d65-48ef-bf81-b228ad8de83e, status queued, publish_at 2026-12-26T09:58:51Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, timpani, book slap/shut as stamp, crowd_gasp recipe, cricket, wings, door opening as fridge, apple bite, marker, tape, pops, plate, whoosh); music synthesized (plucks + bassoon); audio muxed from own mix, -14.1 LUFS (stereo), peak -2.0 dBFS
+
+## Case 022 — 2026-12-24
+- Category: 5. COUPLES
+- Crime: borrowed your hoodie "just for tonight"; it never came home (now she calls it her new hoodie)
+- Hook: "She borrowed your hoodie for one evening. It never came home."
+- Charge: unlawful adoption of a hoodie
+- Evidence: A) it now smells like her shampoo. Not yours. Hers. (scent lines, shampoo bottle, SCENT: HERS stamp; Coo sniffs); B) yesterday she wore it in front of you and asked "do you like my new hoodie?" (polaroid, then speech bubble; victim shivering in a tee; Coo shocked, crowd gasp)
+- Excuse: "It's ours. It just lives with me."
+- Verdict: Guilty
+- Sentence: "Custody of the hoodie returns to its owner. You may visit it. Every second Sunday. Supervised." (CUSTODY ORDER stamped RETURNED; visiting room, hoodie on a chair, VISITING HOURS: 2ND SUNDAY · 15 MIN; Coo lands on the table between them, SUPERVISED stamp; CTA: Coo beside the hoodie in an EVIDENCE bag)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: olive skin, long black side braid with brass tie, white pearl stud earrings, the victim's oversized blue star hoodie (sleeves past hands), dark leggings, pink sneakers; plain cream tee in the visiting room; victim: pale-peach skin, short brown curls, white tee, grey joggers
+- Duration: 35.0s (2026-12-24-hoodie-custody.mp4, 5.7 MB)
+- Tsukuyomi: post e264b2fd-5a9a-438f-9cf9-4033d3ef43b2, status queued, publish_at 2026-12-26T13:32:44Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, crickets, wings, cloth rustle, zipper, whoosh, swipe, knock, pops, page turn); music synthesized (plucks + bassoon); GSAP from npm; svgOrigin is global in GSAP, so the stamps use transformOrigin with smoothOrigin off; audio muxed from own mix, -14.0 LUFS, peak -6.1 dBFS
