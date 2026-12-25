@@ -376,3 +376,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.67s (2026-12-25-muted-the-group-chat.mp4, 4.5 MB)
 - Tsukuyomi: post 30936bdb-1897-49a4-89c2-cdd10d5a2d77, status queued, publish_at 2026-12-27T11:18:50Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88; earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, phone vibrate, notify, keyboard, buzzer deny, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), stops for the silence, sparse under the sentence, lighter major for the CTA; -14.8 LUFS integrated (stereo), peak -1.5 dBFS
+
+## Case 026 — 2026-12-25
+- Category: 3. FRIENDS & PLANS
+- Crime: made you watch her favourite film, then watched your face the whole time instead of the film
+- Hook: "She made you watch her favourite film. Then she watched you. The whole time."
+- Charge: illegal supervision of enjoyment
+- Evidence: A) she paused it nine times, to say "wait, this part." (EXHIBIT A: paused TV, PAUSED tally to 9, "wait, this part." bubble); B) she said the best line before the actor did. Louder. (EXHIBIT B polaroid: actor's tiny "we leave at…" vs her huge yellow "WE LEAVE AT DAWN!"; Coo shocked, wig jumps, crowd gasp)
+- Excuse: "I just need to see you love it."
+- Verdict: Guilty
+- Sentence: "For one year, the court will sit beside you for every film. Staring at you. Saying every line first. Slightly wrong." (Coo drops onto the couch beside her, SENTENCE: 1 YEAR tag, stare lines, Coo bubble "we leave at lunch." then TV subtitle "we leave at dawn."; she goes defeated, Coo quietly satisfied; CTA: Coo pauses the TV with the remote)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: medium-deep brown skin, long straight black hair with blunt bangs and a pink clip, lime-green cardigan over white tee, red pyjama trousers, white socks/shoes; victim: pale-peach skin, short dark-brown hair, sky-blue sweater, grey trousers
+- Duration: 34.09s (2026-12-25-watched-you-watch.mp4, 4.5 MB)
+- Tsukuyomi: post 829e5d25-0a62-4677-99dc-b5a136dde240, status queued, publish_at 2026-12-25T13:33:18Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (screenshot mode); stamps moved to HTML overlays and camera tweens always set x/y/scale (fixes offset stamps/cards and black edges); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, rocker switch as remote, crisp packet + apple bite as popcorn, sofa sit, pops, whoosh, rustle); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated, peak -1.7 dBFS
