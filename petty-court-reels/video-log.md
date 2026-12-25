@@ -361,3 +361,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 32.0s (2026-12-25-one-bite-took-half.mp4, 5.8 MB)
 - Tsukuyomi: post 56954fe6-6bb8-4755-be4c-30855dd0f5ec, status queued, publish_at 2026-12-27T08:47:15Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec (gavel moved beside Coo so it no longer covers his face); hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88; earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, crickets, wings, apple bite, lock latch as suitcase clasp, plate, cutlery, pops, whoosh, rustle); music synthesized (Karplus-Strong plucks + bassoon); audio muxed from own mix, -14.0 LUFS (stereo), peak -2.0 dBFS
+
+## Case 025 — 2026-12-25
+- Category: 1. TEXTING & GROUP CHATS
+- Crime: muted the group chat for a month, then on the day asked "what's the plan?"
+- Hook: "He muted the group chat. For a month. Then, on the day, he asked: what's the plan?"
+- Charge: wilful ignorance, with a question mark
+- Evidence: A) four hundred unread messages; B) the plan was his idea (pinned: "bowling, saturday! i'll plan it all.", stamped HIS IDEA)
+- Excuse: "I was waiting for the final version."
+- Verdict: Guilty
+- Sentence: "For one year, you will be added to every group chat in your city. None of them can be muted. One of them is only about parking." (stacking "you were added to…" notifications incl. City Pigeon Fans; locked mute toggle, MUTING NOT PERMITTED · by order of the court; PARKING ONLY chat "who's in spot 12?", 1,204 → 2,931 unread, he slumps on the couch at night; CTA: Coo mutes PARKING ONLY on his own phone, quietly satisfied)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: curly dark hair, brown skin, round glasses, teal hoodie
+- Duration: 34.67s (2026-12-25-muted-the-group-chat.mp4, 4.5 MB)
+- Tsukuyomi: post 30936bdb-1897-49a4-89c2-cdd10d5a2d77, status queued, publish_at 2026-12-27T11:18:50Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88; earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, phone vibrate, notify, keyboard, buzzer deny, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), stops for the silence, sparse under the sentence, lighter major for the CTA; -14.8 LUFS integrated (stereo), peak -1.5 dBFS
