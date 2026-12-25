@@ -197,6 +197,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Part 13 (CTA number) | Part thirteen |
 | shaap (curse) | shaap |
 | Hastinapur (Part 12) | Hus-tee-naa-poor |
+| Shravana | Shruh-vun |
+| Sarayu (Part 11) | Suh-ruh-yoo |
+| Kausalya (Part 11) | Kow-sull-yaa |
+| kahani.mx (CTA, Part 11) | kuh-haa-nee dot M X |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -389,7 +393,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 8 | Manthara's Whisper | The maid turns Kaikeyi | (C) Kaikeyi is overjoyed, one conversation later she wants him gone (used) | Two old boons; Kaikeyi waits in the room of anger | [x] 2026-12-22 |
 | 9 | Two Boons | Kaikeyi's demands | (O) A king finds his queen lying on the bare floor, her jewels scattered in the dark (used) | Rama hears it all; his face doesn't change | [x] 2026-12-23 |
 | 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Nobody sends Lakshmana into exile. He begs to go (used) | Grief crushing the king; an old curse coming due | [x] 2026-12-24 |
-| 11 | Shravana's Curse | Dasharatha remembers his old sin | (C) An old curse ends a king's life | Bharata returns | [ ] |
+| 11 | Shravana's Curse | Dasharatha remembers his old sin | (O) In pitch dark by the Sarayu, a young prince hears an elephant drinking and shoots; the cry is human (used) | Dasharatha dies at midnight; Bharata, far away, knows nothing | [x] 2026-12-25 |
 | 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (O) A brother is offered the throne and refuses it | Deeper into the forest | [ ] |
 | 13 | Panchavati | Life in the forest; Shurpanakha | (O) A princess of Lanka proposes, then attacks | Her brother hears | [ ] |
 | 14 | The Golden Deer | Maricha's disguise | (C) A deer too beautiful to be real | "Ha Lakshmana!" | [ ] |
@@ -515,3 +519,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Hastinapur palace: maroon base, ivory domes, red flags, arches lit gold; rows of a hundred small ink silhouettes before it.
 - Rendering (Part 12): SVG frame(t) in HTML + Playwright Chromium (4 workers, 1347 frames) + ffmpeg; earshot catalogue SFX (24 sounds, ~45 cues); numpy raga score (Bhairav hook/suspense with dhol, Yaman spring with tabla, Bhairav build into the fall, Bhairavi sorrow, dhol build to a gong hit on the cliffhanger, tanpura drone); stereo -14.0 LUFS. hyperframes/manim skills not installed, so the SVG fallback was used. Note: measure loudness on the stereo file (mono measurement reads 3 dB low).
 
+
+## Ramayan Part 11 designs (2026-12-25; reuse these looks)
+- Young Dasharatha (added): same palette as old Dasharatha (warm-brown skin #c58a5c, gold mukut with maroon jewel, saffron robe, maroon sash, ivory dhoti with gold hem) but black hair and thin black moustache, no beard; brown bow. Poses: kneeling in reeds drawing the bow (hook), eyes closed listening with blue sound rings, shocked wide eyes, running, carrying a clay water pot, kneeling head bowed with a tear.
+- Hermit boy (Shravana in later tellings; unnamed in Valmiki): brown skin #a8714a, black topknot, white three-line tilak with red dot, bark-brown upper cloth, tan dhoti, rudraksha mala; shown lying still on the bank with a tipped clay pot (no wound or arrow shown); close-up face eyes closed in a soft gold glow.
+- Blind parents (ascetics): seated cross-legged before a thatched hut at night, eyes always closed; father with white beard and topknot, ochre robe; mother in ochre sari with pallu over head. Father's curse pose: right arm raised, red-orange grade, rays, red rings, embers, "shaap / a curse" text.
+- Old Dasharatha + Kausalya (ivory/gold sari, gold pallu, bindi): seated on a maroon bed in a night palace chamber with violet pillars, gold arch and a diya; inset gold circle shows Rama (blue skin, halo) walking into a forest. Death shown only as the diya flame going out under a midnight moon.
+- Bharata (far away in Kekaya): small figure in deep-green robe, gold sash, gold mukut on layered blue hills at dusk.
+- Explainer: ink + gold mandala, a gold scroll marked DEBT filling with tally marks ("years"), red "CALLED IN" stamp.
+- Rendering (Part 11): SVG frame(t) in HTML + Playwright Chromium (4 node workers, ~32s for 1289 frames) + ffmpeg; earshot catalogue SFX (25 sounds, ~45 cues); numpy raga score (Bhairav hook/curse with dhol, Yaman flashback with tabla, Bhairavi sorrow, dhol build to a gong hit on the cliffhanger, tanpura drone); -14.0 LUFS, -0.5 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
