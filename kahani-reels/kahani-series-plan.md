@@ -194,6 +194,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Pavan Khind | Puh-vun Khind |
 | Mughals | Moo-guls |
 | Pune (Part 11) | Poo-nay |
+| Part 13 (CTA number) | Part thirteen |
+| shaap (curse) | shaap |
+| Hastinapur (Part 12) | Hus-tee-naa-poor |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -328,7 +331,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Ruined Pune (1630): charred houses, smoke columns, flames, donkey-plough silhouettes with soldiers (silhouettes only).
 - Rendering: all art drawn as SVG (ink outlines #1A0F0A, 6px), rasterized with Playwright Chromium, composited in Pillow.
 
-## MAHABHARAT (40 parts)
+## MAHABHARAT (41 parts)
 | # | Title | Scene | Hook | Cliffhanger | Status |
 |---|---|---|---|---|---|
 | 1 | The River Queen's Promise | Ganga & Shantanu, seven sons given to the river, the eighth spared | (O) Seven times a queen carries her newborn son into the Ganga, and the king has sworn never to ask why | Ganga leaves with the eighth son | [x] 2026-12-14 |
@@ -342,35 +345,36 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 9 | Kunti's Secret Mantra | Durvasa's boon; Surya and baby Karna in a basket | (O) A teenage princess calls the Sun god, as a test, and he actually comes | A baby in golden armour floats away | [x] |
 | 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow, fired at a deer, takes away a king's hope of children | Kunti's mantra returns | [x] 2026-12-23 |
 | 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (O, used to alternate after Part 10's C) A baby slips from his mother's lap onto a mountain rock, and the rock shatters | Pandu forgets his curse (Part 12: Pandu dies; Madri follows) | [x] 2026-12-24 |
-| 12 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (C) One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [ ] |
-| 13 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [ ] |
-| 14 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [ ] |
-| 15 | The Eye of the Bird | Drona's archery test | (C) Every prince sees the tree; one sees only the eye | Drona promises Arjuna no equal | [ ] |
-| 16 | Ekalavya's Thumb | Ekalavya, the clay Drona and the guru-dakshina | (O) A teacher asks for a student's thumb, and gets it | A promise kept, at a terrible price | [ ] |
-| 17 | The Uninvited Champion | Karna at the tournament; made king of Anga | (O) A stranger matches Arjuna shot for shot, then is mocked for his birth | Duryodhana gains a friend for life | [ ] |
-| 18 | The House of Lac | Varanavata palace built to burn | (C) A palace built to burn | The Pandavas escape through a tunnel | [ ] |
-| 19 | Bhima and Hidimba | Forest, Hidimba and Ghatotkacha | (O) A rakshasi sent to kill Bhima falls in love with him | A son is born who will matter at Kurukshetra | [ ] |
-| 20 | Bakasura | Ekachakra village and the demon's cart of food | (C) A village sends one person a week to be eaten, and Bhima volunteers | News of Drupada's swayamvara | [ ] |
-| 21 | The Fish in the Ceiling | Draupadi's swayamvara, Arjuna's shot | (C) Hit a spinning fish, looking only at its reflection | "Share equally what you brought" | [ ] |
-| 22 | Five Husbands | Kunti's words; Draupadi weds five brothers | (O) A mother says "share it" before seeing it's a bride | Krishna meets the Pandavas | [ ] |
-| 23 | Khandava Forest | Arjuna and Krishna help Agni; Gandiva given | (C) Arjuna gets his bow from the god of fire | Maya builds a palace | [ ] |
-| 24 | Indraprastha | Maya Sabha; Duryodhana falls into the water | (O) A prince steps on a floor, and it's water | Humiliation turns to a plan | [ ] |
-| 25 | Rajasuya and Shishupala | Krishna's hundred forgivenesses | (C) Krishna promised to forgive one man exactly a hundred insults | The Sudarshana flies | [ ] |
-| 26 | The Loaded Dice | Shakuni invites Yudhishthira | (C) The dice obey only one player | Yudhishthira stakes everything | [ ] |
-| 27 | The Unending Sari | Draupadi in the hall, Krishna's grace | (O) A queen is dragged into court, and her sari won't end | Bhima's vow | [ ] |
-| 28 | Thirteen Years | The second game; exile terms | (C) Lose, and hide for a year; get caught and it restarts | Into the forest | [ ] |
-| 29 | Akshaya Patra | Surya's vessel; Durvasa's visit | (C) A bowl that never runs out, until one grain of rice saves them | Arjuna seeks divine weapons | [ ] |
-| 30 | Kirata | Arjuna fights a hunter, who is Shiva | (O) Arjuna loses a fight, to a hunter | The Pashupata weapon | [ ] |
-| 31 | The Yaksha's Questions | Poisoned lake, Yudhishthira's answers | (O) Four brothers drop dead drinking water | Dharma reveals himself | [ ] |
-| 32 | Hidden in Virata | Year of disguise; Arjuna as Brihannala | (C) The world's greatest archer spends a year as a dance teacher | Kichaka eyes Sairandhri | [ ] |
-| 33 | Uttara's Charioteer | Cattle raid; Arjuna revealed | (O) A dance teacher drives a chariot into a whole army | The year is over. Or is it? | [ ] |
-| 34 | Krishna the Messenger | Peace mission, five villages refused, Vishvarupa | (C) The war could have been avoided for five villages | Armies gather | [ ] |
-| 35 | Krishna and Karna | Krishna reveals Karna's birth; Kunti's request | (O) Karna learns the Pandavas are his brothers, days before war | He keeps his word to Duryodhana | [ ] |
-| 36 | The Song on the Battlefield | Arjuna lays down Gandiva; the Gita begins | (O) The greatest warrior drops his bow before the first arrow | Krishna's answer | [ ] |
-| 37 | Bhishma's Bed of Arrows | Shikhandi, Arjuna, the fall | (C) He falls, and chooses not to die | He waits for the sun to turn | [ ] |
-| 38 | Abhimanyu's Chakravyuha | The formation he could enter but not exit | (C) He learned to break in before he was born, never how to get out | Arjuna's vow | [ ] |
-| 39 | The Chariot Wheel | Karna's last day | (O) The wheel sinks, the mantra fails, the curse lands | Duryodhana alone | [ ] |
-| 40 | The Last Duel and After | Bhima vs Duryodhana, Gandhari's curse, Bhishma's teachings, peace | (C) The war is won, and the winners weep | The end | [ ] |
+| 12 | The Spring of Sorrow | Pandu forgets his curse in spring and dies; Madri follows him; Kunti must take the five boys to Hastinapur (inserted to pay off Part 11's cliffhanger; trust the log) | (C) The deadliest danger in King Pandu's life isn't a sword. It's love | A widow leads five boys to Hastinapur, where a hundred cousins wait | [x] 2026-12-25 |
+| 13 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (O, alternate after Part 12's C; can open "Years earlier, in Hastinapur…") One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [ ] |
+| 14 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [ ] |
+| 15 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [ ] |
+| 16 | The Eye of the Bird | Drona's archery test | (C) Every prince sees the tree; one sees only the eye | Drona promises Arjuna no equal | [ ] |
+| 17 | Ekalavya's Thumb | Ekalavya, the clay Drona and the guru-dakshina | (O) A teacher asks for a student's thumb, and gets it | A promise kept, at a terrible price | [ ] |
+| 18 | The Uninvited Champion | Karna at the tournament; made king of Anga | (O) A stranger matches Arjuna shot for shot, then is mocked for his birth | Duryodhana gains a friend for life | [ ] |
+| 19 | The House of Lac | Varanavata palace built to burn | (C) A palace built to burn | The Pandavas escape through a tunnel | [ ] |
+| 20 | Bhima and Hidimba | Forest, Hidimba and Ghatotkacha | (O) A rakshasi sent to kill Bhima falls in love with him | A son is born who will matter at Kurukshetra | [ ] |
+| 21 | Bakasura | Ekachakra village and the demon's cart of food | (C) A village sends one person a week to be eaten, and Bhima volunteers | News of Drupada's swayamvara | [ ] |
+| 22 | The Fish in the Ceiling | Draupadi's swayamvara, Arjuna's shot | (C) Hit a spinning fish, looking only at its reflection | "Share equally what you brought" | [ ] |
+| 23 | Five Husbands | Kunti's words; Draupadi weds five brothers | (O) A mother says "share it" before seeing it's a bride | Krishna meets the Pandavas | [ ] |
+| 24 | Khandava Forest | Arjuna and Krishna help Agni; Gandiva given | (C) Arjuna gets his bow from the god of fire | Maya builds a palace | [ ] |
+| 25 | Indraprastha | Maya Sabha; Duryodhana falls into the water | (O) A prince steps on a floor, and it's water | Humiliation turns to a plan | [ ] |
+| 26 | Rajasuya and Shishupala | Krishna's hundred forgivenesses | (C) Krishna promised to forgive one man exactly a hundred insults | The Sudarshana flies | [ ] |
+| 27 | The Loaded Dice | Shakuni invites Yudhishthira | (C) The dice obey only one player | Yudhishthira stakes everything | [ ] |
+| 28 | The Unending Sari | Draupadi in the hall, Krishna's grace | (O) A queen is dragged into court, and her sari won't end | Bhima's vow | [ ] |
+| 29 | Thirteen Years | The second game; exile terms | (C) Lose, and hide for a year; get caught and it restarts | Into the forest | [ ] |
+| 30 | Akshaya Patra | Surya's vessel; Durvasa's visit | (C) A bowl that never runs out, until one grain of rice saves them | Arjuna seeks divine weapons | [ ] |
+| 31 | Kirata | Arjuna fights a hunter, who is Shiva | (O) Arjuna loses a fight, to a hunter | The Pashupata weapon | [ ] |
+| 32 | The Yaksha's Questions | Poisoned lake, Yudhishthira's answers | (O) Four brothers drop dead drinking water | Dharma reveals himself | [ ] |
+| 33 | Hidden in Virata | Year of disguise; Arjuna as Brihannala | (C) The world's greatest archer spends a year as a dance teacher | Kichaka eyes Sairandhri | [ ] |
+| 34 | Uttara's Charioteer | Cattle raid; Arjuna revealed | (O) A dance teacher drives a chariot into a whole army | The year is over. Or is it? | [ ] |
+| 35 | Krishna the Messenger | Peace mission, five villages refused, Vishvarupa | (C) The war could have been avoided for five villages | Armies gather | [ ] |
+| 36 | Krishna and Karna | Krishna reveals Karna's birth; Kunti's request | (O) Karna learns the Pandavas are his brothers, days before war | He keeps his word to Duryodhana | [ ] |
+| 37 | The Song on the Battlefield | Arjuna lays down Gandiva; the Gita begins | (O) The greatest warrior drops his bow before the first arrow | Krishna's answer | [ ] |
+| 38 | Bhishma's Bed of Arrows | Shikhandi, Arjuna, the fall | (C) He falls, and chooses not to die | He waits for the sun to turn | [ ] |
+| 39 | Abhimanyu's Chakravyuha | The formation he could enter but not exit | (C) He learned to break in before he was born, never how to get out | Arjuna's vow | [ ] |
+| 40 | The Chariot Wheel | Karna's last day | (O) The wheel sinks, the mantra fails, the curse lands | Duryodhana alone | [ ] |
+| 41 | The Last Duel and After | Bhima vs Duryodhana, Gandhari's curse, Bhishma's teachings, peace | (C) The war is won, and the winners weep | The end | [ ] |
 
 ## RAMAYAN (Valmiki, 36 parts)
 | # | Title | Scene | Hook | Cliffhanger | Status |
@@ -500,3 +504,14 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Explainers: top-down gap between two gold-outlined cliffs with a maroon crowd blocked; maroon arched door with a crowd of ivory silhouettes ("one door"); "ONE SIGN" cannon in a gold dashed ring.
 - Pune cliffhanger: Lal Mahal at indigo dusk with rows of indigo/maroon tents and ink spear silhouettes (neutral, no insignia).
 - Rendering (Shivaji Part 11): SVG frame(t) in HTML + Playwright Chromium (6 node workers, ~35s for 1347 frames) + ffmpeg; earshot catalogue SFX (24 sounds incl. generated rain/riser/battle cry, ~50 cues); numpy raga score (Bhairav hook/suspense/battle with dhol, Yaman explainer/divine/end, Bhairavi at the fall, tanpura drone); -14.0 LUFS, -3.3 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Mahabharat Part 12 designs (2026-12-25; reuse these looks)
+- Pandu: same Part 10 design (pale ivory skin, gold mukut with maroon jewel, thin moustache, saffron tilak, maroon angavastram, saffron dhoti); poses: worried at night with a sword on the ground (hook), walking behind Madri in spring, close-up face, reaching arm; ink silhouette for the fall (rotates to the ground, no gore), a diya flame goes out.
+- Madri: same Part 10 design; poses: walking ahead through blossom trees, pulling away (arm raised, mouth open, worried), sad/eyes closed; her farewell shown as a gold light orb rising with rays while her figure fades (no pyre shown).
+- Kunti: same Part 9 design; sad with a tear; walking with the five boys toward Hastinapur.
+- Sage Kindama (flashback): spirit form with white beard and topknot, saffron robe, eyes closed, gold glow; red dashed curse ring. Stag and doe as ink silhouettes, arrow streak.
+- Boys (Pandavas, young): small figures in ivory dhoti, saffron angavastram, maroon sash; twins lighter skin (#E2AF84).
+- Explainer: ink panel with gold ornamental border, "shaap = a sage's curse", gold seed into soil, sprout, red-gold flower blooms on "blooms".
+- Hastinapur palace: maroon base, ivory domes, red flags, arches lit gold; rows of a hundred small ink silhouettes before it.
+- Rendering (Part 12): SVG frame(t) in HTML + Playwright Chromium (4 workers, 1347 frames) + ffmpeg; earshot catalogue SFX (24 sounds, ~45 cues); numpy raga score (Bhairav hook/suspense with dhol, Yaman spring with tabla, Bhairav build into the fall, Bhairavi sorrow, dhol build to a gong hit on the cliffhanger, tanpura drone); stereo -14.0 LUFS. hyperframes/manim skills not installed, so the SVG fallback was used. Note: measure loudness on the stereo file (mono measurement reads 3 dB low).
+
