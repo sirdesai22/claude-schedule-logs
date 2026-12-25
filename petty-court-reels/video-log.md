@@ -391,3 +391,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.09s (2026-12-25-watched-you-watch.mp4, 4.5 MB)
 - Tsukuyomi: post 829e5d25-0a62-4677-99dc-b5a136dde240, status queued, publish_at 2026-12-25T13:33:18Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (screenshot mode); stamps moved to HTML overlays and camera tweens always set x/y/scale (fixes offset stamps/cards and black edges); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, rocker switch as remote, crisp packet + apple bite as popcorn, sofa sit, pops, whoosh, rustle); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated, peak -1.7 dBFS
+
+## Case 027 — 2026-12-26
+- Category: 4. HOME & FAMILY
+- Crime: said "quick shower", took forty minutes and used up all the hot water
+- Hook: "He said: quick shower. Forty minutes later, there was no hot water left."
+- Charge: grand theft, hot water
+- Evidence: A) the steam set off the smoke alarm (EXHIBIT A card: ceiling alarm in steam, BEEP! BEEP!, punch zoom); B) he came out, pink like a shrimp, and said: it's all yours (EXHIBIT B polaroid: pink accused in towel turban, thumbs up, shrimp pops in, "all yours!" bubble; cut to victim under icy drips, crowd gasp)
+- Excuse: "I was thinking. About my life."
+- Verdict: Guilty
+- Sentence: "For one year, you will shower second. After the court. The court has a lot to think about." (bathroom door sign IN USE · THE COURT, DAY 1 OF 365 tag, accused shivering outside with towel; Coo in a pink shower cap peeking from the curtain, thought bubble: bread, gavel, ?; STILL WAITING · MIN 47, icicle on nose; CTA: Coo at the bench in shower cap + towel, rubber duck tagged EVIDENCE)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: tan/olive skin, black wavy hair, orange bathrobe, yellow slippers (pink skin + white towel turban after the shower); victim: deep-brown skin, lilac curly hair, green tee, navy trousers, coral shoes, blue towel
+- Duration: 33.2s (2026-12-26-quick-shower-no-hot-water.mp4, 5.2 MB)
+- Tsukuyomi: post 246d6859-5ec8-48ca-9c93-7ba22992ad78, status queued, publish_at 2026-12-28T13:16:33Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (lint 0 errors, editability warnings only); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, faucet as shower, smoke alarm, ice crack, door knock, toy squeak as rubber duck, cloth rustle as curtain, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo), peak -3.6 dBFS; word timings estimated by character length
