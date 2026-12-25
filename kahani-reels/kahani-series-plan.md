@@ -201,6 +201,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Sarayu (Part 11) | Suh-ruh-yoo |
 | Kausalya (Part 11) | Kow-sull-yaa |
 | kahani.mx (CTA, Part 11) | kuh-haa-nee dot M X |
+| Shaista Khan | Shaa-ist-aa Khaan |
+| Aurangzeb | Aw-rung-zayb |
+| Chakan | Chaa-kun |
+| Lal Mahal (Part 12) | Laal Muh-hull |
+| Deccan (Part 12) | Dekkan |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -434,7 +439,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 9 | The Embrace at Pratapgad | Meeting, the clash, the wagh-nakh | (C, to alternate after Part 8's O) e.g. "Shivaji walks into a peace meeting wearing armour under his clothes." (keep the embrace as the payoff, not the hook wording) | The ambush below | [x] 2026-12-23 |
 | 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (C, same type as Part 9; next part goes back to O) "Every monsoon, armies in the Sahyadri hills pack up and go home. This army doesn't." | A hidden gate opens in the storm | [x] 2026-12-24 |
 | 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire (used: "But in Pune, a bigger army has arrived. The Mughals.") | [x] 2026-12-25 |
-| 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) The enemy moves into his boyhood house | The wedding procession trick | [ ] |
+| 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) used: "The general sent to crush Shivaji sleeps in Shivaji's childhood home." | The wedding procession trick (used: "One night, a wedding procession, drums and all, dances into Pune.") | [x] 2026-12-26 |
 | 13 | The Night Raid | Lal Mahal raid (1663) | (O) At midnight, a few hundred men walk into a camp of thousands | Fingers lost, pride lost | [ ] |
 | 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [ ] |
 | 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [ ] |
@@ -528,3 +533,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Bharata (far away in Kekaya): small figure in deep-green robe, gold sash, gold mukut on layered blue hills at dusk.
 - Explainer: ink + gold mandala, a gold scroll marked DEBT filling with tally marks ("years"), red "CALLED IN" stamp.
 - Rendering (Part 11): SVG frame(t) in HTML + Playwright Chromium (4 node workers, ~32s for 1289 frames) + ffmpeg; earshot catalogue SFX (25 sounds, ~45 cues); numpy raga score (Bhairav hook/curse with dhol, Yaman flashback with tabla, Bhairavi sorrow, dhol build to a gong hit on the cliffhanger, tanpura drone); -14.0 LUFS, -0.5 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Shivaji Part 12 designs (2026-12-26; reuse these looks)
+- Shaista Khan (added, neutral, never mocking): medium-brown skin #b07a55, trimmed grey-white beard and moustache, heavy brows; ivory turban with a deep-purple band (#4a2c5a), gold jewel and a small white plume; deep-purple jama with gold placket and collar, gold chest boss with maroon centre, maroon sash. Poses: bust (blink, glance), full figure walking (ivory trousers, sword at hip), ink silhouette in a glowing doorway.
+- Lal Mahal: same Part 2 wada (red brick, darker upper storey, gold arched windows, dark arched gate with gold rim, saffron flag); night version with lamp-lit windows; interior = indigo arches with a small wooden toy horse and a child's sword on the wall (childhood home).
+- Pune: small houses, a temple shikhara, plain deep-green banners with a gold stripe rising (no insignia); Chakan fort = square land fort with two round bastions and cannons, flag lowering as it falls; growing camp = rows of indigo/maroon tents appearing with a year counter 1660 to 1663; night camp guards by a fire.
+- Memory: gold circle with Jijabai seated telling stories and young Shivaji seated by a diya (same costumes as Part 3).
+- Wedding procession (cliffhanger): ink silhouettes with torches, dhol drummers (maroon dhol, gold rim), dancers, a groom on a horse with maroon-gold cloth and saffron turban with a gold sehra, red-orange sky with rays and petals.
+- Explainer: ink + gold ornamental border, crossed gold swords in a saffron ring ("a rival beats you"), gold house outline with a bed and a purple figure lying on it, maroon stamp "YOUR HOME / IS OURS NOW" over the Lal Mahal outline.
+- Rendering (Shivaji Part 12): SVG frame(t) in HTML + Playwright Chromium (6 node workers, ~45s for 1341 frames) + ffmpeg; earshot catalogue SFX (30 sounds, ~60 cues); numpy raga score (Bhairav hook/battle/build with dhol, Yaman memory and end with tabla, Bhairavi explainer, accelerating dhol into the procession, hit on the cliffhanger, tanpura drone); -14.0 LUFS stereo, -0.9 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
