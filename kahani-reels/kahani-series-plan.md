@@ -211,6 +211,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Duryodhana (Part 13) | Door-yo-dhun |
 | Vidura (Part 13) | Vi-doo-ruh |
 | Part 14 (CTA number) | Part fourteen |
+| Chitrakuta | Chit-ruh-koot |
+| padukas | paa-doo-kaas |
+| Dandaka | Dun-duh-kaa |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -404,7 +407,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 9 | Two Boons | Kaikeyi's demands | (O) A king finds his queen lying on the bare floor, her jewels scattered in the dark (used) | Rama hears it all; his face doesn't change | [x] 2026-12-23 |
 | 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Nobody sends Lakshmana into exile. He begs to go (used) | Grief crushing the king; an old curse coming due | [x] 2026-12-24 |
 | 11 | Shravana's Curse | Dasharatha remembers his old sin | (O) In pitch dark by the Sarayu, a young prince hears an elephant drinking and shoots; the cry is human (used) | Dasharatha dies at midnight; Bharata, far away, knows nothing | [x] 2026-12-25 |
-| 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (O) A brother is offered the throne and refuses it | Deeper into the forest | [ ] |
+| 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (C) For fourteen years, Ayodhya's king is a pair of wooden sandals (used; planned O swapped to keep alternation) | Chitrakuta holds too many memories; deeper, into the Dandaka forest | [x] 2026-12-26 |
 | 13 | Panchavati | Life in the forest; Shurpanakha | (O) A princess of Lanka proposes, then attacks | Her brother hears | [ ] |
 | 14 | The Golden Deer | Maricha's disguise | (C) A deer too beautiful to be real | "Ha Lakshmana!" | [ ] |
 | 15 | The Mendicant | Ravan as holy man | (O) Ravan comes not as a demon but as a holy man asking for alms | Sita is taken | [ ] |
@@ -559,3 +562,13 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Explainer: ink + gold frame, seed sprouts, 100 small trees appear (orchard), a pink lotus for Duhshala, "KAURAVAS" in Rozha One.
 - Night omen: indigo sky, big moon, small palace silhouette, three ink jackals howling on a ridge.
 - Rendering (Part 13): SVG frame(t) in HTML + Playwright Chromium (4 node workers, ~42s for 1332 frames) + ffmpeg; earshot catalogue SFX (27 sounds, ~43 cues); numpy raga score (Bhairav hook/climax with dhol, Yaman divine/explainer with tabla, Bhairavi despair, dhol builds into the split, the pot crack and the cliffhanger hit, tanpura drone); -14.0 LUFS, -0.5 dBFS peak. hyperframes/manim not installed as skills and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Ramayan Part 12 designs (2026-12-26; reuse these looks)
+- Rama (forest): blue skin #3b6fb6, hermit topknot, bark-brown robe/dhoti (#8b5a2b/#6e4320), tan sash, bow + maroon quiver, gold halo; poses: standing calm, bless (right hand raised), eyes closed, walking.
+- Bharata (court): dark-brown skin #8a5a3a, green robe #2f6b3a, gold sash, gold mukut with green jewel, cream dhoti; poses: horror (hands at face), refuse (arm out, crown tumbling away), kneeling namaste with a tear, holding padukas at chest, carrying them above his head. Bharata (Nandigrama): same skin, bark robe and topknot, kneeling namaste before the throne.
+- Padukas: two wooden sandal soles (#9c6331) with gold inner rim, gold toe-knob with maroon centre, soft gold glow; placed on the maroon-gold throne under a saffron chhatra.
+- Kaikeyi: Part 8 look (maroon sari, saffron pallu), pointing/speaking. Night palace: indigo pillars, gold arch, diya that goes out.
+- Chitrakuta: green hills, river, thatched hut; memory bubbles (gold rims) of Ayodhya, Bharata, the queens. Dandaka: dark indigo forest, moon, fireflies, Rama-Sita-Lakshmana walking away down a path.
+- Explainer: ink + gold mandala, gold house outline, caretaker sweeping, lamp, door lights up as the owner returns.
+- Rendering (Part 12): SVG frame(t) in HTML + Playwright Chromium (4 node workers, ~43s for 1338 frames) + ffmpeg; earshot catalogue SFX (28 sounds, ~50 cues + synth bells); numpy raga score (Yaman hook/divine with tabla, Bhairav suspense with dhol build to the cliffhanger hit, Bhairavi for the plea, tanpura drone); -14.0 LUFS, -4.7 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+- Note: measure loudness on the stereo file (ffmpeg ebur128); pyloudnorm on the mono array reads ~3 dB low.
