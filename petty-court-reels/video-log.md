@@ -421,3 +421,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.2s (2026-12-26-ice-cold-feet.mp4, 4.2 MB)
 - Tsukuyomi: post 91b1ac03-64ef-4435-83f2-03549aba5b7e, status queued, publish_at 2026-12-28T14:25:43Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (lint 0 errors, editability warnings only); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, snore, bed creak, cloth rustle, ice crack, ice cubes, microwave door as fridge/freezer door, gasp, pop, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter for the CTA; -14.0 LUFS integrated (stereo; first mux was -11.7 because of mono-to-stereo, fixed before sending), peak -2.7 dBFS; word timings estimated by character length
+
+## Case 029 — 2026-12-26
+- Category: 6. WORK & PUBLIC LIFE
+- Crime: the lift button was already lit; he pressed it eleven more times (also pressed up AND down; was going up one floor, stairs right next to the lift)
+- Hook: "The lift button was already lit. He pressed it eleven more times."
+- Charge: aggravated button harassment
+- Evidence: A) he pressed up, and down, to keep his options open (EXHIBIT A card: panel with both arrows lit, punch zooms; two hands jabbing both buttons, disgusted Coo pops up); B) he was going up. One floor. (EXHIBIT B card: display G → 1, floor diagram; lift opens on floor 1 beside a STAIRS door, "trip: 1 floor" tag, crowd gasp, shocked Coo)
+- Excuse: "It comes faster if it knows I'm in a hurry."
+- Verdict: Guilty
+- Sentence: "For one year, every lift you call will open. Then close. Right in your face. It knows you're in a hurry." (SENTENCE: 1 YEAR tag, doors open with a ding, he steps forward, doors slam; close-up of his face against the doors, DAY 1 OF 365; he presses ▲, display says "NO." with a buzzer, quietly satisfied Coo pops up; CTA end card: Coo with gavel)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: light-medium skin, ginger curly hair, round glasses, teal hoodie with white office lanyard/badge, mustard trousers, white trainers
+- Duration: 32.23s (2026-12-26-lift-button-eleven-times.mp4, 4.1 MB)
+- Tsukuyomi: post 2b0f5e24-a1df-4a22-9a6a-fd876f7c7bf3, status queued, publish_at 2026-12-26T14:31:22Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check passed; caption hold-time warnings only; usage-note beacon skipped, unattended run); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, elevator ding, panel slide + sci-fi door slide as lift doors, small switch as button presses, buzzer deny, gasp, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo), sample peak -0.9 dBFS; cricket raised to ~-41 dB RMS in the silence (first mix was nearly inaudible, fixed before sending); word timings from character length aligned to detected pauses
