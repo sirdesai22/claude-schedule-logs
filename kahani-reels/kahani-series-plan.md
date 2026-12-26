@@ -205,6 +205,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Aurangzeb | Aw-rung-zayb |
 | Chakan | Chaa-kun |
 | Lal Mahal (Part 12) | Laal Muh-hull |
+| swaraj (Part 13) | swuh-raaj |
 | Deccan (Part 12) | Dekkan |
 | Kauravas | Kow-ruh-vuz |
 | Gandhari (Part 13) | Gaan-dhaa-ree |
@@ -448,7 +449,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 10 | Siege of Panhala | Siddi Jauhar's siege (1660) | (C, same type as Part 9; next part goes back to O) "Every monsoon, armies in the Sahyadri hills pack up and go home. This army doesn't." | A hidden gate opens in the storm | [x] 2026-12-24 |
 | 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire (used: "But in Pune, a bigger army has arrived. The Mughals.") | [x] 2026-12-25 |
 | 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) used: "The general sent to crush Shivaji sleeps in Shivaji's childhood home." | The wedding procession trick (used: "One night, a wedding procession, drums and all, dances into Pune.") | [x] 2026-12-26 |
-| 13 | The Night Raid | Lal Mahal raid (1663) | (O) At midnight, a few hundred men walk into a camp of thousands | Fingers lost, pride lost | [ ] |
+| 13 | The Night Raid | Lal Mahal raid (1663) | (O) used: "A kitchen wall crumbles at midnight, and Shivaji steps through it." | Used: "Now Shivaji needs gold for swaraj, self-rule. And the empire's richest port is waiting." | [x] 2026-12-27 |
 | 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [ ] |
 | 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [ ] |
 | 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [ ] |
@@ -572,3 +573,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Explainer: ink + gold mandala, gold house outline, caretaker sweeping, lamp, door lights up as the owner returns.
 - Rendering (Part 12): SVG frame(t) in HTML + Playwright Chromium (4 node workers, ~43s for 1338 frames) + ffmpeg; earshot catalogue SFX (28 sounds, ~50 cues + synth bells); numpy raga score (Yaman hook/divine with tabla, Bhairav suspense with dhol build to the cliffhanger hit, Bhairavi for the plea, tanpura drone); -14.0 LUFS, -4.7 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
 - Note: measure loudness on the stereo file (ffmpeg ebur128); pyloudnorm on the mono array reads ~3 dB low.
+
+## Shivaji Part 13 designs (2026-12-27; reuse these looks)
+- Shivaji adult bust and Shaista Khan bust redrawn from the descriptions above (same colours: saffron pagdi with gold bands, pearl string, maroon jewel, white kalgi; Shaista in ivory turban with purple band, purple jama, grey-white beard).
+- Hook: night interior brick wall (brown bricks, ink outlines) bursting outward from the centre, gold light behind, ink silhouette with a raised sword stepping through. Cookhouse = hearth fire, clay pots, cracking wall with gold light breaking through.
+- Lal Mahal at night ringed by maroon/indigo Mughal tents with camp fires; interior with indigo arches, toy horse and child's sword (childhood home).
+- Wedding procession: ink silhouettes with torches and maroon dhols, groom on horse, petals; darker Mavla silhouettes slipping behind. Battle: lamp goes out, violet silhouettes, white sword-flash arcs and sparks (no gore). Window: gold-rimmed arched window with moon, silhouette leaping, white sword arc (no gore), then Shaista bust.
+- Explainer: ink + gold border, grid of maroon guard dots with a dashed saffron path into a 'bedroom' box; rows of gold padlocks and one open maroon door. Map: stylised dashed-gold subcontinent outline, Pune -> Bengal dashed saffron arrow, small Shaista bust travelling, ivory 'ORDER: TO BENGAL' scroll. Cliffhanger: silhouette on a dark cliff over a moonlit sea, distant glowing port with ships and floating gold coins, gold '?'.
+- Rendering (Shivaji Part 13): SVG frame(t) + Playwright Chromium (6 workers, ~48s for 1344 frames) + ffmpeg; earshot make() SFX (17 sounds used, ~45 cues, bell synthesized); numpy raga score (Bhairav hook/suspense/battle/cliff, Yaman procession/hills/end, Bhairavi explainer, accelerating dhol, tabla, tanpura drone); -14.0 LUFS, -4.2 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
