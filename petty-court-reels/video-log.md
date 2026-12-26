@@ -436,3 +436,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 32.23s (2026-12-26-lift-button-eleven-times.mp4, 4.1 MB)
 - Tsukuyomi: post 2b0f5e24-a1df-4a22-9a6a-fd876f7c7bf3, status queued, publish_at 2026-12-26T14:31:22Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check passed; caption hold-time warnings only; usage-note beacon skipped, unattended run); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, elevator ding, panel slide + sci-fi door slide as lift doors, small switch as button presses, buzzer deny, gasp, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo), sample peak -0.9 dBFS; cricket raised to ~-41 dB RMS in the silence (first mix was nearly inaudible, fixed before sending); word timings from character length aligned to detected pauses
+
+## Case 030 — 2026-12-27
+- Category: 1. TEXTING & GROUP CHATS
+- Crime: you sent her a 400-word paragraph about your feelings; she replied "haha" (in three seconds; it takes four minutes to read)
+- Hook: "You sent her a paragraph. Four hundred words. About your feelings. She replied: haha."
+- Charge: first-degree under-replying
+- Evidence: A) the paragraph had bullet points, and a conclusion (highlighted card); B) she replied in three seconds; it takes four minutes to read (READ/REPLIED timestamps, 0:03 stopwatch, READING TIME: 4 MIN stamp, crowd gasp)
+- Excuse: "It was a supportive haha."
+- Verdict: Guilty
+- Sentence: "For one year, every message you send will get one reply. Haha. Even when you text: I'm locked out. It's raining." ("i got the job!!" → mum: haha, "are you coming tonight?" → best friend: haha, everyone: haha; locked out in the rain, landlord replies haha; Coo arrives dry under a brass umbrella, quietly satisfied)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: golden-tan skin, sea-green bob, big round red glasses, mustard sweater with a cream star, purple trousers, white sneakers; victim: deep-brown skin, short black twists, lilac hoodie, navy trousers, orange shoes
+- Duration: 35.0s (2026-12-27-haha-paragraph.mp4, 6.5 MB)
+- Tsukuyomi: post a7cd58cf-df0d-4352-98b8-e8bf5a3524bd, status queued, publish_at 2026-12-29T09:19:32Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (lint 0 errors; usage-note beacon skipped, unattended run); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, keyboard, send/receive blips, phone vibrate, rain, door knock, page turn, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo), peak -1.4 dBFS; word timings from character length aligned to detected pauses
