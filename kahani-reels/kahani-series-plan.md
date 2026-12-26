@@ -206,6 +206,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Chakan | Chaa-kun |
 | Lal Mahal (Part 12) | Laal Muh-hull |
 | Deccan (Part 12) | Dekkan |
+| Kauravas | Kow-ruh-vuz |
+| Gandhari (Part 13) | Gaan-dhaa-ree |
+| Duryodhana (Part 13) | Door-yo-dhun |
+| Vidura (Part 13) | Vi-doo-ruh |
+| Part 14 (CTA number) | Part fourteen |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -355,7 +360,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 10 | Pandu's Curse | Pandu shoots a sage in deer form | (C) One arrow, fired at a deer, takes away a king's hope of children | Kunti's mantra returns | [x] 2026-12-23 |
 | 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (O, used to alternate after Part 10's C) A baby slips from his mother's lap onto a mountain rock, and the rock shatters | Pandu forgets his curse (Part 12: Pandu dies; Madri follows) | [x] 2026-12-24 |
 | 12 | The Spring of Sorrow | Pandu forgets his curse in spring and dies; Madri follows him; Kunti must take the five boys to Hastinapur (inserted to pay off Part 11's cliffhanger; trust the log) | (C) The deadliest danger in King Pandu's life isn't a sword. It's love | A widow leads five boys to Hastinapur, where a hundred cousins wait | [x] 2026-12-25 |
-| 13 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (O, alternate after Part 12's C; can open "Years earlier, in Hastinapur…") One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [ ] |
+| 13 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (O, alternate after Part 12's C; can open "Years earlier, in Hastinapur…") One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [x] 2026-12-26 (used O: "After two years, Queen Gandhari gives birth, to a hard lump, cold as iron.") |
 | 14 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [ ] |
 | 15 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [ ] |
 | 16 | The Eye of the Bird | Drona's archery test | (C) Every prince sees the tree; one sees only the eye | Drona promises Arjuna no equal | [ ] |
@@ -542,3 +547,15 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Wedding procession (cliffhanger): ink silhouettes with torches, dhol drummers (maroon dhol, gold rim), dancers, a groom on a horse with maroon-gold cloth and saffron turban with a gold sehra, red-orange sky with rays and petals.
 - Explainer: ink + gold ornamental border, crossed gold swords in a saffron ring ("a rival beats you"), gold house outline with a bed and a purple figure lying on it, maroon stamp "YOUR HOME / IS OURS NOW" over the Lal Mahal outline.
 - Rendering (Shivaji Part 12): SVG frame(t) in HTML + Playwright Chromium (6 node workers, ~45s for 1341 frames) + ffmpeg; earshot catalogue SFX (30 sounds, ~60 cues); numpy raga score (Bhairav hook/battle/build with dhol, Yaman memory and end with tabla, Bhairavi explainer, accelerating dhol into the procession, hit on the cliffhanger, tanpura drone); -14.0 LUFS stereo, -0.9 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Mahabharat Part 13 designs (2026-12-26; reuse these looks)
+- Gandhari: same Part 8 design (warm skin #E2A97C, centre-parted black hair, gold tiara with teal jewel, red bindi, deep-green sari #2F6B4F, lighter green pallu with gold border, maroon blindfold with two gold lines and fluttering tails); poses: hook bust with open "o" mouth, kneeling namaste before Vyasa, hands to face (despair), holding a glowing swaddled baby.
+- Vyasa: same Part 7 design (dark-brown skin, tall tawny jata with dark band, long grey-brown beard, white tilak, ochre robe, staff, halo); poses: blessing with raised glowing palm under gold rays; arriving through a glowing arched doorway; a blue water bowl tipping drops.
+- Kunti: same Part 9 design holding baby Yudhishthira in a green forest, Gandhari inset in a gold circle.
+- Vidura (adult, added): medium-brown skin #9A6440, black topknot with gold band, short black beard, white three-line tilak, ivory robe with gold border, saffron diagonal sash, rudraksha; no crown; pleading with both arms out.
+- Dhritarashtra: same design, seated on the maroon-gold throne, eyes closed (gold arcs).
+- The lump: grey iron-gradient rounded mass on a maroon-gold tray with a cold-blue glow and frost sparkles; cracks with gold light, bursts into 101 gold orbs (phyllotaxis), then an 11-column grid of 101 orbs (last one pink = the daughter) with a thumb icon.
+- Ghee pots: terracotta clay pots with gold bands and maroon cloth lids in parallax rows; one pot cracks with gold light revealing baby Duryodhana (brown skin, ivory swaddle, gold halo, calm, never menacing), name in Rozha One.
+- Explainer: ink + gold frame, seed sprouts, 100 small trees appear (orchard), a pink lotus for Duhshala, "KAURAVAS" in Rozha One.
+- Night omen: indigo sky, big moon, small palace silhouette, three ink jackals howling on a ridge.
+- Rendering (Part 13): SVG frame(t) in HTML + Playwright Chromium (4 node workers, ~42s for 1332 frames) + ffmpeg; earshot catalogue SFX (27 sounds, ~43 cues); numpy raga score (Bhairav hook/climax with dhol, Yaman divine/explainer with tabla, Bhairavi despair, dhol builds into the split, the pot crack and the cliffhanger hit, tanpura drone); -14.0 LUFS, -0.5 dBFS peak. hyperframes/manim not installed as skills and libpango1.0-dev unavailable, so the SVG fallback was used.
