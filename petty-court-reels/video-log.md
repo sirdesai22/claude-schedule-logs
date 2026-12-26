@@ -406,3 +406,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.2s (2026-12-26-quick-shower-no-hot-water.mp4, 5.2 MB)
 - Tsukuyomi: post 246d6859-5ec8-48ca-9c93-7ba22992ad78, status queued, publish_at 2026-12-28T13:16:33Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (lint 0 errors, editability warnings only); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, faucet as shower, smoke alarm, ice crack, door knock, toy squeak as rubber duck, cloth rustle as curtain, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo), peak -3.6 dBFS; word timings estimated by character length
+
+## Case 028 — 2026-12-26
+- Category: 5. COUPLES
+- Crime: put her ice-cold feet on her partner's warm, sleeping legs at 2 a.m., on purpose (took her socks off first)
+- Hook: "At two a.m., she put her ice-cold feet on his sleeping legs. He screamed. She went back to sleep."
+- Charge: unlawful thermal transfer
+- Evidence: A) the feet, two degrees, colder than the fridge (EXHIBIT A card: blue foot + thermometer 2°C; cut to FRIDGE 4°C vs FEET 2°C, disgusted Coo pops up); B) she was wearing socks, took them off first (EXHIBIT B card: socks, REMOVED 1:59 AM tag; she flings the socks off at 1:59 AM; crowd gasp, shocked Coo)
+- Excuse: "They missed you."
+- Verdict: Guilty
+- Sentence: "For one year, your socks will live in the freezer. Next to the peas. And you will wear them. Every night." (freezer opens, frozen socks drop in beside PEAS, HER SOCKS label, ORDER OF THE COURT · SOCKS: FROZEN · 1 YEAR; NIGHT 1: she shivers in frosty socks, quietly satisfied Coo pops up; CTA: Coo at the bench pointing, frozen sock tagged EVIDENCE)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: warm light-brown skin, short pink pixie cut, light-blue stud earrings, mint polka-dot pyjamas, bare icy-blue feet (white frosted socks in the sentence); victim: pale-peach skin, dark curly hair, yellow blanket
+- Duration: 34.2s (2026-12-26-ice-cold-feet.mp4, 4.2 MB)
+- Tsukuyomi: post 91b1ac03-64ef-4435-83f2-03549aba5b7e, status queued, publish_at 2026-12-28T14:25:43Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (lint 0 errors, editability warnings only); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, snore, bed creak, cloth rustle, ice crack, ice cubes, microwave door as fridge/freezer door, gasp, pop, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter for the CTA; -14.0 LUFS integrated (stereo; first mux was -11.7 because of mono-to-stereo, fixed before sending), peak -2.7 dBFS; word timings estimated by character length
