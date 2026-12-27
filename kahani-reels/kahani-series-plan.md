@@ -225,6 +225,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Khara | Khuh-ruh |
 | Lanka | Lun-kaa |
 | rakshasi (Part 13) | raak-shuh-see |
+| Surat | Soo-rut |
+| Inayat Khan | In-aa-yut Khaan |
+| Raja Jai Singh | Raa-jaa Jay Singh |
+| 1664 (year) | sixteen sixty-four |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -460,7 +464,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 11 | Pavan Khind | Baji Prabhu holds the pass | (O) 300 men hold a pass until five cannon shots | The guns fire (used: "But in Pune, a bigger army has arrived. The Mughals.") | [x] 2026-12-25 |
 | 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) used: "The general sent to crush Shivaji sleeps in Shivaji's childhood home." | The wedding procession trick (used: "One night, a wedding procession, drums and all, dances into Pune.") | [x] 2026-12-26 |
 | 13 | The Night Raid | Lal Mahal raid (1663) | (O) used: "A kitchen wall crumbles at midnight, and Shivaji steps through it." | Used: "Now Shivaji needs gold for swaraj, self-rule. And the empire's richest port is waiting." | [x] 2026-12-27 |
-| 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [ ] |
+| 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [x] 2026-12-28 (used C: "India's richest port has a fort and soldiers. Its governor uses it to hide."; ended on Aurangzeb sending Raja Jai Singh) |
 | 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [ ] |
 | 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [ ] |
 | 17 | Insult in Agra | The court of Aurangzeb (1666) | (O) Placed among lesser nobles, he walks out of the emperor's court | House arrest | [ ] |
@@ -608,3 +612,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Ravana (still silhouette): grand black figure with ten crowned heads in a row, gold crowns and rim, small glowing red eyes, on a maroon-gold throne arch in a violet Lanka court. Full design due in Part 15.
 - Panchavati: golden day, hills, blue Godavari river with ripples, thatched hut, petals. Lanka: golden towers on a dark island across the sea. Explainer: ink + gold ornament frame, LANKA towers and RAMA hut joined by a dashed gold line, spark falling into dry grass that catches fire.
 - Rendering (Part 13): SVG frame(t) in HTML + Playwright Chromium (6 workers, ~43s for 1338 frames) + ffmpeg; earshot make() SFX (20 sounds, ~45 cues; temple bells synthesized); numpy raga score (Bhairav hook/climax/battle/cliff, Yaman forest life/end with tabla, Bhairavi explainer, dhol in the lunge and battle, tanpura drone); -14.1 LUFS, -0.9 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Shivaji Part 14 designs (2026-12-28; reuse these looks)
+- Inayat Khan (new, neutral, never mocking): warm-brown skin #b07d5a, short grey-white beard, ivory turban with teal (#2f6f5e) band and silver jewel, teal jama with maroon sash and gold hem, ivory trousers; running pose (worried eyes looking sideways).
+- Surat castle: square tan walls with merlons, two tall square corner towers, arched gate with two brown doors that swing shut (gold bar when locked), teal flag; night (lavender-grey) and red-climax versions. Surat port: flat-roofed tan houses, teal sea with wave lines, ships with ivory sails, brown hulls, gold band and saffron pennant; dock of brown planks with silk bolts (maroon/saffron/teal/gold), spice sacks, silver ingots.
+- Burned villages: dusk indigo-maroon, houses with stylised flames and smoke, Mughal tents (maroon/indigo). Ride: red-orange sky, galloping horse+rider ink silhouettes (leader with white kalgi and gold sword), dust, dashed ivory 'north' arrow.
+- Treasure: brown chest with gold band whose lid opens and coins arc out, ink porters carrying chests, day counter disc (1..4 days). Spared house: cream house, maroon roof, small ink cross on the gable, two brown-robed priest silhouettes, gold rays; Shivaji bust raising a hand.
+- Explainer: ink + gold frame, giant silhouette (gold outline) holding a chest hit by a saffron arrow; then three small forts with saffron flags, falling coins, 'स्वराज्य' and 'swaraj = self-rule' in Rozha One. Cliff: indigo court arches with a seated emperor ink silhouette on a maroon throne (no face), then a general on horseback silhouette with spear rows, big gold '?'.
+- Rendering (Shivaji Part 14): SVG frame(t) + Playwright Chromium (6 workers, ~36s for 1344 frames) + ffmpeg; earshot catalogue SFX (34 cues); numpy raga score (Bhairav hook/ride/raid/cliff, Yaman port/spare/explainer/end, Bhairavi burn, tabla, accelerating dhol, tanpura drone); -14.0 LUFS, -0.7 dBFS peak. hyperframes/manim/earshot skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
