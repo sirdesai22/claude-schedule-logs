@@ -451,3 +451,17 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 35.0s (2026-12-27-haha-paragraph.mp4, 6.5 MB)
 - Tsukuyomi: post a7cd58cf-df0d-4352-98b8-e8bf5a3524bd, status queued, publish_at 2026-12-29T09:19:32Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (lint 0 errors; usage-note beacon skipped, unattended run); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, keyboard, send/receive blips, phone vibrate, rain, door knock, page turn, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo), peak -1.4 dBFS; word timings from character length aligned to detected pauses
+## Case 031 — 2026-12-27
+- Category: 3. FRIENDS & PLANS
+- Crime: said "okay, I'm leaving", then stayed at the door for forty more minutes (shoes on, coat on, keys in hand; started a brand new story about his cousin)
+- Hook: "He said: okay, I'm leaving. Forty minutes ago. He is still at the door."
+- Charge: aggravated goodbye
+- Evidence: A) shoes on, coat on, keys in hand; B) in the doorway he started a brand new story, about his cousin
+- Excuse: "I was leaving. I just hadn't left."
+- Verdict: Guilty
+- Sentence: "For one year, the moment you say 'I'm leaving', the door will open by itself. And close behind you. Mid-sentence. The cousin story may be sent by post." (SENTENCE: 1 YEAR tag, bubble "okay, i'm leav—", door swings open, he is yanked out, door slams; outside at night with bubble "—ing", quietly satisfied Coo in the door window; envelope RE: MY COUSIN · PART 1 OF 14 stamped BY POST ONLY; CTA: Coo at the bench with gavel)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: deep warm-brown skin, black high-top haircut, gold stud earring, burnt-orange long coat with brass buttons, blue scarf, dark-green trousers, white sneakers; host: light-medium skin, black bun, round glasses, pink sweatshirt, grey trousers, pink slippers (falls asleep on the floor)
+- Duration: 34.6s (2026-12-27-long-goodbye.mp4, 4.8 MB)
+- Tsukuyomi: post 9b1c17ad-02f2-430a-9a52-5b770feb1700, status queued, publish_at 2026-12-29T09:57:23Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check ok, 0 errors; screenshot mode; usage-note beacon skipped, unattended run); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, keys bunch, mechanical clock, door creak, door shut, whoosh, page turn, pops); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo), peak -1.2 dBFS; first render's frame 0 had no caption, fixed before sending; word timings from character length aligned to detected pauses
