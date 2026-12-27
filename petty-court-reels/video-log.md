@@ -465,3 +465,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 34.6s (2026-12-27-long-goodbye.mp4, 4.8 MB)
 - Tsukuyomi: post 9b1c17ad-02f2-430a-9a52-5b770feb1700, status queued, publish_at 2026-12-29T09:57:23Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check ok, 0 errors; screenshot mode; usage-note beacon skipped, unattended run); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, keys bunch, mechanical clock, door creak, door shut, whoosh, page turn, pops); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo), peak -1.2 dBFS; first render's frame 0 had no caption, fixed before sending; word timings from character length aligned to detected pauses
+
+## Case 032 — 2026-12-27
+- Category: 2. FOOD
+- Crime: double-dipped: bit the chip, then dipped it back into the shared bowl (then passed the bowl round: "you have to try this")
+- Hook: "She bit the chip. Then she dipped it back into the shared bowl."
+- Charge: unlawful re-entry
+- Evidence: A) the chip, one bite missing, dipped all the way in (EXHIBIT A card with bite mark ringed; chip lifted out fully coated, MAX ruler, disgusted Coo pops up); B) she then passed the bowl and said "you have to try this" (EXHIBIT B, bowl slides to two friends, speech bubble, friends shocked, crowd gasp, shocked Coo)
+- Excuse: "I used the other side."
+- Verdict: Guilty
+- Sentence: "For one year, every chip you dip will snap in half. And stay in the bowl. Where everyone can see it." (SENTENCE: 1 YEAR tag, chip dips and snaps, half left in the dip; wide shot with spotlight on the bowl, friends stare, defeated accused holding the top half, quietly satisfied Coo pops up; CTA: Coo at the bench, APPEALS box drops in)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: medium-brown skin, big auburn curls, yellow headband, coral polka-dot top, teal trousers, white sneakers; friends: pale skin with short black hair + green shirt; deep-brown skin with black bun + lilac shirt
+- Duration: 31.6s (2026-12-27-double-dip.mp4, 4.5 MB)
+- Tsukuyomi: post bbbd67a1-a348-4ff9-aec5-306bc9a236ac, status queued, publish_at 2026-12-27T13:35:25Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check: content-overlap errors fixed before render; usage-note beacon skipped, unattended run); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, apple bite as crunch, mud step pitched up as dip squelch, twig snap as chip snap, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.1 LUFS integrated, true peak -0.9 dBTP; word timings from character length aligned to detected pauses
