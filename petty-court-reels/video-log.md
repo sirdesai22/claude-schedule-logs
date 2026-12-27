@@ -480,3 +480,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 31.6s (2026-12-27-double-dip.mp4, 4.5 MB)
 - Tsukuyomi: post bbbd67a1-a348-4ff9-aec5-306bc9a236ac, status queued, publish_at 2026-12-27T13:35:25Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check: content-overlap errors fixed before render; usage-note beacon skipped, unattended run); earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, apple bite as crunch, mud step pitched up as dip squelch, twig snap as chip snap, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence, sparse under the sentence, lighter major for the CTA; -14.1 LUFS integrated, true peak -0.9 dBTP; word timings from character length aligned to detected pauses
+
+## Case 033 — 2026-12-28
+- Category: 4. HOME & FAMILY
+- Crime: unplugged your phone at 3% to charge his own (his was already on 91%; your cable found behind his bed, wrapped around his phone)
+- Hook: "He unplugged your phone at three percent, to charge his own."
+- Charge: grand theft voltage
+- Evidence: A) your cable, found in his room, behind the bed, wrapped around his phone; B) his phone was already on ninety-one percent (crowd gasp, shocked Coo)
+- Excuse: "Ninety-one isn't a hundred."
+- Verdict: Guilty
+- Sentence: "For one year, your phone will charge to ninety-nine percent. Then stop. Every single night. Because ninety-nine isn't a hundred." (SENTENCE · 1 YEAR tag; phone ticks 97→98→99 and the bolt dies; NIGHT 1 / NIGHT 183 / NIGHT 365 with caught → sweating → defeated; quietly satisfied Coo next to a 99% phone; CTA end card with Coo + gavel)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: light skin with freckles, copper-red quiff, green hoodie with a yellow lightning bolt, navy trousers, yellow shoes
+- Duration: 33.0s (2026-12-28-phone-at-three.mp4, 2.6 MB)
+- Tsukuyomi: post e39fce8f-97cd-471e-8c51-241c8c2c89a5, status queued, publish_at 2026-12-30T05:53:28Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check: content-overlap errors fixed before render; usage-note beacon skipped, unattended run); audio mixed separately and muxed with ffmpeg; earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, power-strip switch as plug pull, phone vibrate, error/success tones, wood ticks, page turn, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence and verdict, sparse under the sentence, lighter major for the CTA; -14.1 LUFS integrated, true peak -1.7 dBTP; first render had card labels clashing with captions and a spark on frame 0, fixed before sending; word timings from character length aligned to detected pauses
