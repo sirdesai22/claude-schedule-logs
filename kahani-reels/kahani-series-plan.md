@@ -215,6 +215,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Chitrakuta | Chit-ruh-koot |
 | padukas | paa-doo-kaas |
 | Dandaka | Dun-duh-kaa |
+| Pandava (singular) | Paan-duh-vuh |
+| kalakuta | kaa-laa-koo-tuh |
+| Nagas | Naa-guz |
+| Vasuki | Vaa-soo-kee |
+| Part 15 (CTA number) | Part fifteen |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -365,7 +370,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 11 | Five Sons of the Gods | Births of Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva | (O, used to alternate after Part 10's C) A baby slips from his mother's lap onto a mountain rock, and the rock shatters | Pandu forgets his curse (Part 12: Pandu dies; Madri follows) | [x] 2026-12-24 |
 | 12 | The Spring of Sorrow | Pandu forgets his curse in spring and dies; Madri follows him; Kunti must take the five boys to Hastinapur (inserted to pay off Part 11's cliffhanger; trust the log) | (C) The deadliest danger in King Pandu's life isn't a sword. It's love | A widow leads five boys to Hastinapur, where a hundred cousins wait | [x] 2026-12-25 |
 | 13 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (O, alternate after Part 12's C; can open "Years earlier, in Hastinapur…") One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [x] 2026-12-26 (used O: "After two years, Queen Gandhari gives birth, to a hard lump, cold as iron.") |
-| 14 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [ ] |
+| 14 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [x] 2026-12-27 (used C: "Snake bites save Bhima's life."; ended on the Pandavas knowing their cousin wants them dead) |
 | 15 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [ ] |
 | 16 | The Eye of the Bird | Drona's archery test | (C) Every prince sees the tree; one sees only the eye | Drona promises Arjuna no equal | [ ] |
 | 17 | Ekalavya's Thumb | Ekalavya, the clay Drona and the guru-dakshina | (O) A teacher asks for a student's thumb, and gets it | A promise kept, at a terrible price | [ ] |
@@ -581,3 +586,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Wedding procession: ink silhouettes with torches and maroon dhols, groom on horse, petals; darker Mavla silhouettes slipping behind. Battle: lamp goes out, violet silhouettes, white sword-flash arcs and sparks (no gore). Window: gold-rimmed arched window with moon, silhouette leaping, white sword arc (no gore), then Shaista bust.
 - Explainer: ink + gold border, grid of maroon guard dots with a dashed saffron path into a 'bedroom' box; rows of gold padlocks and one open maroon door. Map: stylised dashed-gold subcontinent outline, Pune -> Bengal dashed saffron arrow, small Shaista bust travelling, ivory 'ORDER: TO BENGAL' scroll. Cliffhanger: silhouette on a dark cliff over a moonlit sea, distant glowing port with ships and floating gold coins, gold '?'.
 - Rendering (Shivaji Part 13): SVG frame(t) + Playwright Chromium (6 workers, ~48s for 1344 frames) + ffmpeg; earshot make() SFX (17 sounds used, ~45 cues, bell synthesized); numpy raga score (Bhairav hook/suspense/battle/cliff, Yaman procession/hills/end, Bhairavi explainer, accelerating dhol, tabla, tanpura drone); -14.0 LUFS, -4.2 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Mahabharat Part 14 designs (2026-12-27; reuse these looks)
+- Young Bhima (added): broad boy (1.25x shoulders), warm-brown skin #B07048, black topknot with gold band, saffron tilak, gold earrings, ivory dhoti with gold hem, saffron diagonal angavastram, maroon sash, gold necklace and armbands. Poses: arms raised in triumph, eyes closed lying asleep (rotated), bound with green vines (arms at sides), snapping vines with arms flung up and a shout, lifting a gold nectar bowl overhead, walking.
+- Young Duryodhana (added): brown skin #8C5A3A, small gold crown with deep-blue jewel, deep-blue angavastram, navy sash, ivory dhoti; narrowed eyes and grim mouth (jealousy), never monstrous; pushing as an ink silhouette with crown.
+- Kaurava boys: small ink silhouettes (one with a gold crown) splashing in the river.
+- Cobras: green hooded snakes with gold eyes, striking toward Bhima with gold flash rings (no wounds or blood).
+- Vasuki (added, reverent): warm-brown skin, gold crown with emerald jewel, eyes closed and calm, gold tilak, seven-hooded emerald serpent canopy with gold markings, emerald serpent lower body coiled with gold scale dashes, holding a gold bowl of nectar, gold halo and rotating rays.
+- Naga Loka: deep teal underwater palace with domes and gold arches, bubbles, light rays, swaying weeds. Poison = purple smoke from a dark vial; KALAKUTA in Rozha One. Explainer: big saffron flame swallowing a small purple flame on ink in a gold frame. Nectar: 8 gold bowls lighting up with an "N / 8" counter, ivory elephant silhouette and "x1000".
+- Rendering (Part 14): SVG frame(t) in HTML + Playwright Chromium (4 workers, ~100s for 1344 frames) + ffmpeg; earshot catalogue SFX (29 sounds, ~60 cues); numpy raga score (Bhairav hook/suspense, Yaman play/explainer/divine with tabla, Bhairavi sinking, dhol builds into the splash, the vine snap and the cliffhanger hit, tanpura drone); -14.0 LUFS, -1.0 dBFS peak. hyperframes/manim/earshot not installed as skills and libpango1.0-dev unavailable, so the SVG fallback was used.
