@@ -220,6 +220,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Nagas | Naa-guz |
 | Vasuki | Vaa-soo-kee |
 | Part 15 (CTA number) | Part fifteen |
+| Shurpanakha | Shoor-puh-nuh-khaa |
+| Panchavati | Pun-chuh-vuh-tee |
+| Khara | Khuh-ruh |
+| Lanka | Lun-kaa |
+| rakshasi (Part 13) | raak-shuh-see |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -414,7 +419,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 10 | Fourteen Years | Ram, Sita, Lakshman leave | (C) Nobody sends Lakshmana into exile. He begs to go (used) | Grief crushing the king; an old curse coming due | [x] 2026-12-24 |
 | 11 | Shravana's Curse | Dasharatha remembers his old sin | (O) In pitch dark by the Sarayu, a young prince hears an elephant drinking and shoots; the cry is human (used) | Dasharatha dies at midnight; Bharata, far away, knows nothing | [x] 2026-12-25 |
 | 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (C) For fourteen years, Ayodhya's king is a pair of wooden sandals (used; planned O swapped to keep alternation) | Chitrakuta holds too many memories; deeper, into the Dandaka forest | [x] 2026-12-26 |
-| 13 | Panchavati | Life in the forest; Shurpanakha | (O) A princess of Lanka proposes, then attacks | Her brother hears | [ ] |
+| 13 | Panchavati | Life in the forest; Shurpanakha | (O) used: "In the forest, a stranger walks up to Rama and asks him to marry her." | Used: she flies to Lanka and tells Ravana of a woman so beautiful he must have her | [x] 2026-12-27 |
 | 14 | The Golden Deer | Maricha's disguise | (C) A deer too beautiful to be real | "Ha Lakshmana!" | [ ] |
 | 15 | The Mendicant | Ravan as holy man | (O) Ravan comes not as a demon but as a holy man asking for alms | Sita is taken | [ ] |
 | 16 | Jatayu | The old vulture fights | (C) The first to fight Ravan is an old bird | Jatayu's last words | [ ] |
@@ -595,3 +600,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Vasuki (added, reverent): warm-brown skin, gold crown with emerald jewel, eyes closed and calm, gold tilak, seven-hooded emerald serpent canopy with gold markings, emerald serpent lower body coiled with gold scale dashes, holding a gold bowl of nectar, gold halo and rotating rays.
 - Naga Loka: deep teal underwater palace with domes and gold arches, bubbles, light rays, swaying weeds. Poison = purple smoke from a dark vial; KALAKUTA in Rozha One. Explainer: big saffron flame swallowing a small purple flame on ink in a gold frame. Nectar: 8 gold bowls lighting up with an "N / 8" counter, ivory elephant silhouette and "x1000".
 - Rendering (Part 14): SVG frame(t) in HTML + Playwright Chromium (4 workers, ~100s for 1344 frames) + ffmpeg; earshot catalogue SFX (29 sounds, ~60 cues); numpy raga score (Bhairav hook/suspense, Yaman play/explainer/divine with tabla, Bhairavi sinking, dhol builds into the splash, the vine snap and the cliffhanger hit, tanpura drone); -14.0 LUFS, -1.0 dBFS peak. hyperframes/manim/earshot not installed as skills and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Ramayan Part 13 designs (2026-12-27; reuse these looks)
+- Shurpanakha (added): rakshasi, dignified-menacing (never mocked): deep plum skin #6a4258, wild spiky black mane radiating around the head, glowing amber eyes, gold earrings, gold necklace with emerald pendant, gold armlets, deep-green robe #24503a with maroon diagonal sash, gold belt, dark-green lower garment with gold hem. Poses: holding a saffron/gold flower garland (proposal), smiling; brows down angry; lunging with open mouth and small ivory fangs; fleeing as an ink silhouette with red-orange scream rings (no wound shown).
+- Rama / Lakshmana (forest): Part 12 forest look (topknot, bark robes, bow, maroon quiver; Rama gold halo). Lakshmana: light skin #d9a27a, bark robe, maroon sash, saffron band; sword-flash shot = black silhouettes with a white slash arc, white flash and gold sparks.
+- Sita (forest): Part 6 look (red sari, saffron pallu over head, gold jewellery); frightened pose with hands raised.
+- Ravana (still silhouette): grand black figure with ten crowned heads in a row, gold crowns and rim, small glowing red eyes, on a maroon-gold throne arch in a violet Lanka court. Full design due in Part 15.
+- Panchavati: golden day, hills, blue Godavari river with ripples, thatched hut, petals. Lanka: golden towers on a dark island across the sea. Explainer: ink + gold ornament frame, LANKA towers and RAMA hut joined by a dashed gold line, spark falling into dry grass that catches fire.
+- Rendering (Part 13): SVG frame(t) in HTML + Playwright Chromium (6 workers, ~43s for 1338 frames) + ffmpeg; earshot make() SFX (20 sounds, ~45 cues; temple bells synthesized); numpy raga score (Bhairav hook/climax/battle/cliff, Yaman forest life/end with tabla, Bhairavi explainer, dhol in the lunge and battle, tanpura drone); -14.1 LUFS, -0.9 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
