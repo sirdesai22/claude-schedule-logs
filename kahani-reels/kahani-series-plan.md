@@ -68,6 +68,14 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Raigad | Rai-gudd |
 | Pratapgad | Pruh-taap-gudd |
 | Sinhagad | Sing-huh-gudd |
+| Vajragad | Vuj-ruh-gudd |
+| Murarbaji | Moo-raar-baa-jee |
+| qiladar | kil-laa-daar |
+| Dilir Khan | Di-leer Khaan |
+| Jai Singh | Jay Sing |
+| Aurangzeb | Or-ung-zeb |
+| Maratha | Muh-raa-thaa |
+| 1665 (year) | sixteen sixty-five |
 | Afzal Khan | Uf-zul Khaan |
 | wagh-nakh | waagh-nuck |
 | Maratha | Muh-raa-thaa |
@@ -473,7 +481,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 12 | Shaista Khan in Lal Mahal | Mughal general camps in Shivaji's childhood home | (C) used: "The general sent to crush Shivaji sleeps in Shivaji's childhood home." | The wedding procession trick (used: "One night, a wedding procession, drums and all, dances into Pune.") | [x] 2026-12-26 |
 | 13 | The Night Raid | Lal Mahal raid (1663) | (O) used: "A kitchen wall crumbles at midnight, and Shivaji steps through it." | Used: "Now Shivaji needs gold for swaraj, self-rule. And the empire's richest port is waiting." | [x] 2026-12-27 |
 | 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [x] 2026-12-28 (used C: "India's richest port has a fort and soldiers. Its governor uses it to hide."; ended on Aurangzeb sending Raja Jai Singh) |
-| 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [ ] |
+| 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [x] 2026-12-29 (used O: "As cannons pound Purandar, its commander throws open the gate and charges out."; ended on Shivaji riding into Jai Singh's camp to talk) |
 | 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [ ] |
 | 17 | Insult in Agra | The court of Aurangzeb (1666) | (O) Placed among lesser nobles, he walks out of the emperor's court | House arrest | [ ] |
 | 18 | The Escape from Agra | Sweet baskets (as tradition records) | (C) An empire guards him, and he vanishes | The long road home | [ ] |
@@ -643,3 +651,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Ravana: still the silhouette (ten gold-crowned heads in a row, red eyes, gold rim, maroon-gold throne arch, violet Lanka court); sword with gold hilt for the threat. Full design due in Part 15.
 - Rama / Lakshmana / Sita: Part 12-13 forest looks (bark robes, maroon quiver; Rama blue skin, gold halo; Sita red sari, saffron pallu).
 - Rendering (Part 14): SVG frame(t) + Playwright Chromium (6 pages, ~65s for 1338 frames) + ffmpeg; earshot catalogue SFX (19 sounds, ~45 cues) + synthesized temple bells and booms; numpy raga score (Yaman hook/Sita/explainer/end, Bhairav suspense/threat/cry, Bhairavi at "Sita hears", tabla/dhol builds, tanpura drone). Note: measure LUFS on the stereo file (mono measure reads 3 dB low); final -14.0 LUFS, -2.8 dBFS peak. hyperframes/manim skills not installed and libpango not set up, so the SVG fallback was used.
+
+## Shivaji Part 15 designs (2026-12-29; reuse these looks)
+- Murarbaji Deshpande (new, Purandar qiladar): warm-brown skin #9c6a45, curled moustache, no beard, red tilak, maroon pagdi with saffron bands and gold jewel, pearl earrings, brown coat covered with steel chain-mail rings, saffron sash. Poses: bust calm, bust angry/refusing (brows down, mouth open), ink silhouette with sword and dhal.
+- Raja Jai Singh (new, neutral): skin #c08a60, short grey-brown beard with side whiskers, curled moustache, rose-red Rajput turban #c4546a with gold bands and blue jewel, ivory jama with gold trim, pearls, rose sash; army of spear silhouettes behind.
+- Dilir Khan (new, neutral): skin #a8754e, full black beard, olive turban #5b6b4a with stone-grey bands and silver jewel, dark green coat #3f4f3a, maroon sash; amazed pose (brows up, mouth open); split shot with Murarbaji, ivory scroll with maroon seal = the offered rank.
+- Purandar: tan wall with merlons, two round bastions, gold-arched gate whose brown studded doors swing open onto gold light; hill-fort version (three bastions, saffron flag) ringed by maroon/indigo Mughal tents at night. Vajragad = taller dark hill on the right with two cannons (dark barrel, brown spoked wheel) and a dashed saffron arrow down onto Purandar.
+- Explainer: ink + gold frame, maroon roof cracking over a small ivory figure; then saffron arrow and gold hourglass "+ TIME". Chronicle: ivory manuscript with maroon rollers and seal. Cliff: lone rider silhouette with white kalgi riding at sunset toward the tent camp, gold "?".
+- Rendering (Shivaji Part 15): SVG frame(t) + Playwright Chromium (6 pages, ~4.5 min for 1329 frames) + ffmpeg; earshot catalogue SFX (22 sounds, ~60 cues); numpy raga score (Bhairav hook/siege/charge/cliff with dhol, Yaman offer and end with tabla, Bhairavi fall/explainer, tanpura drone); -14.0 LUFS, stereo written at -3 dB. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
