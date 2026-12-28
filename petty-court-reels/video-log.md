@@ -495,3 +495,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.0s (2026-12-28-phone-at-three.mp4, 2.6 MB)
 - Tsukuyomi: post e39fce8f-97cd-471e-8c51-241c8c2c89a5, status queued, publish_at 2026-12-30T05:53:28Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check: content-overlap errors fixed before render; usage-note beacon skipped, unattended run); audio mixed separately and muxed with ffmpeg; earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, power-strip switch as plug pull, phone vibrate, error/success tones, wood ticks, page turn, pops, whoosh); music synthesized (Karplus-Strong plucks + bassoon), off for the silence and verdict, sparse under the sentence, lighter major for the CTA; -14.1 LUFS integrated, true peak -1.7 dBTP; first render had card labels clashing with captions and a spark on frame 0, fixed before sending; word timings from character length aligned to detected pauses
+
+## Case 034 — 2026-12-28
+- Category: 5. COUPLES
+- Crime: she picked the film (a three-hour space epic), then fell asleep four minutes in; when he turned it off she woke up and said "I was watching that"
+- Hook: "She picked the film. Then she fell asleep in four minutes."
+- Charge: desertion of movie night
+- Evidence: A) the film was three hours long, her choice (EXHIBIT A film case "THE LONG VOYAGE", 3 HR 02 MIN badge, HER CHOICE sticker); B) when he turned it off, she woke up and said "I was watching that." (TV clicks off, she jolts awake, speech bubble, crowd gasp, shocked Coo insert)
+- Excuse: "I was resting my eyes. I heard everything."
+- Verdict: Guilty
+- Sentence: "For one year, every time you rest your eyes, the film starts again. From the beginning. You will see the first four minutes three hundred and sixty-five times." (SENTENCE · 1 YEAR tag; eyes close, TV resets 0:03:58 → 0:00:00, FROM THE BEGINNING banner, she snaps awake; VIEWING 1 → 365 / 365 counter with accelerating ticks, defeated accused, quietly satisfied Coo pops up; CTA: Coo at the bench with gavel, end card)
+- Accused's voice: af_heart (next run: am_puck)
+- Accused look: tan skin, black blunt-fringe bob with a brass hair clip, lavender sweater with a gold star, grey joggers, pink slippers; partner: deep-brown skin, short black hair, orange t-shirt, navy trousers
+- Duration: 34.6s (2026-12-28-asleep-in-four.mp4, 4.3 MB)
+- Tsukuyomi: post 8cbbb6e6-ae6b-4377-aaec-e25438f52229, status queued, publish_at 2026-12-30T06:01:45Z, account my.petty.court
+- Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check: 0 errors after removing bench seal text and allowing sticker overlap; caption line_unread warnings accepted since captions follow speech; usage-note beacon skipped, unattended run); first background render was cancelled when its shell exited, re-run OK; audio mixed separately and muxed with ffmpeg; earshot via its CLI (gavel, timpani, boom, book shut as stamp, book place as card slap, crowd_gasp recipe, night crickets, wings, snore, power-strip switch as TV off, error tone, airy whoosh, rewind whirr, wood ticks, pops); music synthesized (Karplus-Strong plucks + bassoon), off for silence and verdict, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated, true peak -0.9 dBTP; word timings from character length aligned to detected pauses
