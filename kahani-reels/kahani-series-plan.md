@@ -229,6 +229,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Panchavati | Pun-chuh-vuh-tee |
 | Khara | Khuh-ruh |
 | Lanka | Lun-kaa |
+| Maricha | Maa-ree-chuh |
+| rakshasa | raak-shuh-suh |
+| Ha (cry) | Haa |
 | rakshasi (Part 13) | raak-shuh-see |
 | Surat | Soo-rut |
 | Inayat Khan | In-aa-yut Khaan |
@@ -429,7 +432,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 11 | Shravana's Curse | Dasharatha remembers his old sin | (O) In pitch dark by the Sarayu, a young prince hears an elephant drinking and shoots; the cry is human (used) | Dasharatha dies at midnight; Bharata, far away, knows nothing | [x] 2026-12-25 |
 | 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (C) For fourteen years, Ayodhya's king is a pair of wooden sandals (used; planned O swapped to keep alternation) | Chitrakuta holds too many memories; deeper, into the Dandaka forest | [x] 2026-12-26 |
 | 13 | Panchavati | Life in the forest; Shurpanakha | (O) used: "In the forest, a stranger walks up to Rama and asks him to marry her." | Used: she flies to Lanka and tells Ravana of a woman so beautiful he must have her | [x] 2026-12-27 |
-| 14 | The Golden Deer | Maricha's disguise | (C) A deer too beautiful to be real | "Ha Lakshmana!" | [ ] |
+| 14 | The Golden Deer | Maricha's disguise | (C) used: "The deer outside Sita's hut is golden, with jeweled horns. And it's terrified of Rama." | Used: falling, Maricha cries in Rama's voice "Ha Sita! Ha Lakshmana!"; far away, Sita hears it | [x] 2026-12-28 |
 | 15 | The Mendicant | Ravan as holy man | (O) Ravan comes not as a demon but as a holy man asking for alms | Sita is taken | [ ] |
 | 16 | Jatayu | The old vulture fights | (C) The first to fight Ravan is an old bird | Jatayu's last words | [ ] |
 | 17 | Shabari's Berries | Shabari's long wait | (C) She waited a lifetime for one visitor | Go to Rishyamuka | [ ] |
@@ -633,3 +636,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Young Duryodhana / Bhima / boys: Part 14 looks at the well (child scale). Drupada: gold-outlined ink silhouette with crown on a maroon throne arch, arm thrust out ("KING DRUPADA" in Rozha One).
 - Props: stone well (outside view: tan stone cylinder, dark mouth) and cutaway shaft (stone-lined, dark), red-brown ball with gold bands, chain of green grass blades with gold edge, gold ring with red stone, steel-tipped arrow. Explainers: ink + gold ornament frame and mandala; "GURU = teacher"; gold star and laurel over Drona with dashed lines to five boy silhouettes.
 - Rendering (Part 15): SVG frame(t) in HTML + Playwright Chromium (6 workers, 1338 frames) + ffmpeg; earshot catalogue SFX (31 sounds, ~55 cues); numpy raga score (Bhairav hook/suspense/climax with accelerating dhol, Yaman play/divine/explainer with tabla, Bhairavi for Drupada, temple bells, tanpura drone); -14.0 LUFS, -4.1 dBFS peak. hyperframes/manim/earshot not installed as skills and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Ramayan Part 14 designs (2026-12-28; reuse these looks)
+- Golden deer (Maricha's disguise): gold gradient body (#ffe08a to #c98a1f) with ivory-silver spots, ink outline, jewel antlers (gold branches tipped with ruby, emerald, sapphire, diamond gems that twinkle), soft gold aura; running pose with swinging legs; frightened eye ring.
+- Maricha (full design): rakshasa, dark violet skin #5b3b78, spiky black mane radiating round the head, amber eyes, two small ivory tusks, dark violet robe #3a2350 with gold neck line, maroon sash, plum dhoti; poses: standing, begging (arms up) before Ravana, crying out (arms raised, mouth open) inside gold sound rings. Dignified-menacing, never comic.
+- Ravana: still the silhouette (ten gold-crowned heads in a row, red eyes, gold rim, maroon-gold throne arch, violet Lanka court); sword with gold hilt for the threat. Full design due in Part 15.
+- Rama / Lakshmana / Sita: Part 12-13 forest looks (bark robes, maroon quiver; Rama blue skin, gold halo; Sita red sari, saffron pallu).
+- Rendering (Part 14): SVG frame(t) + Playwright Chromium (6 pages, ~65s for 1338 frames) + ffmpeg; earshot catalogue SFX (19 sounds, ~45 cues) + synthesized temple bells and booms; numpy raga score (Yaman hook/Sita/explainer/end, Bhairav suspense/threat/cry, Bhairavi at "Sita hears", tabla/dhol builds, tanpura drone). Note: measure LUFS on the stereo file (mono measure reads 3 dB low); final -14.0 LUFS, -2.8 dBFS peak. hyperframes/manim skills not installed and libpango not set up, so the SVG fallback was used.
