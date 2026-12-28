@@ -58,6 +58,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Mughal | Moo-gul |
 | Murad Bakhsh | Moo-raad Bux |
 | Kondana | Kon-daa-naa |
+| Bharadvaja | Bhaa-ruhd-vaa-juh |
+| Drupada | Droo-puh-duh |
+| brahmin | braah-min |
+| astras | ust-ruz |
+| Pandavas / Kauravas | Paan-duh-vuz / Kow-ruh-vuz |
 | Javli | Jaav-lee |
 | Tanaji Malusare | Taa-naa-jee Maa-loo-suh-ray |
 | Raigad | Rai-gudd |
@@ -380,7 +385,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 12 | The Spring of Sorrow | Pandu forgets his curse in spring and dies; Madri follows him; Kunti must take the five boys to Hastinapur (inserted to pay off Part 11's cliffhanger; trust the log) | (C) The deadliest danger in King Pandu's life isn't a sword. It's love | A widow leads five boys to Hastinapur, where a hundred cousins wait | [x] 2026-12-25 |
 | 13 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (O, alternate after Part 12's C; can open "Years earlier, in Hastinapur…") One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [x] 2026-12-26 (used O: "After two years, Queen Gandhari gives birth, to a hard lump, cold as iron.") |
 | 14 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [x] 2026-12-27 (used C: "Snake bites save Bhima's life."; ended on the Pandavas knowing their cousin wants them dead) |
-| 15 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [ ] |
+| 15 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [x] 2026-12-28 (used O: "Blade by blade, a stranger builds a chain of grass down a deep well."; ended on Drona's promise, only Arjuna steps forward) |
 | 16 | The Eye of the Bird | Drona's archery test | (C) Every prince sees the tree; one sees only the eye | Drona promises Arjuna no equal | [ ] |
 | 17 | Ekalavya's Thumb | Ekalavya, the clay Drona and the guru-dakshina | (O) A teacher asks for a student's thumb, and gets it | A promise kept, at a terrible price | [ ] |
 | 18 | The Uninvited Champion | Karna at the tournament; made king of Anga | (O) A stranger matches Arjuna shot for shot, then is mocked for his birth | Duryodhana gains a friend for life | [ ] |
@@ -620,3 +625,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Treasure: brown chest with gold band whose lid opens and coins arc out, ink porters carrying chests, day counter disc (1..4 days). Spared house: cream house, maroon roof, small ink cross on the gable, two brown-robed priest silhouettes, gold rays; Shivaji bust raising a hand.
 - Explainer: ink + gold frame, giant silhouette (gold outline) holding a chest hit by a saffron arrow; then three small forts with saffron flags, falling coins, 'स्वराज्य' and 'swaraj = self-rule' in Rozha One. Cliff: indigo court arches with a seated emperor ink silhouette on a maroon throne (no face), then a general on horseback silhouette with spear rows, big gold '?'.
 - Rendering (Shivaji Part 14): SVG frame(t) + Playwright Chromium (6 workers, ~36s for 1344 frames) + ffmpeg; earshot catalogue SFX (34 cues); numpy raga score (Bhairav hook/ride/raid/cliff, Yaman port/spare/explainer/end, Bhairavi burn, tabla, accelerating dhol, tanpura drone); -14.0 LUFS, -0.7 dBFS peak. hyperframes/manim/earshot skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Mahabharat Part 15 designs (2026-12-28; reuse these looks)
+- Drona (added): lean (narrow torso, faint rib lines), dark-brown skin #6B4430, grey-white hair (#BDB6AA) in a topknot, short grey-white beard and moustache, white tripundra (three lines) with red dot, white sacred thread across the bare chest, ivory diagonal shawl, rudraksha mala, ochre dhoti #C2702A with gold hem, brown bow on his back and a maroon quiver. Poses: leaning over a well holding a handful of green grass blades, close-up smile, pulling with both arms up, drawing the bow aiming down, arm raised under a fan of glowing astras, head bowed walking away (Drupada's insult), seated teaching on a maroon platform, raised palm with a gold wish-orb and "?", blessing with raised hand.
+- Bhishma (elder regent, added): white hair and long white beard, small gold mukut with maroon jewel, saffron tilak, ivory robe and dhoti with gold hem, saffron diagonal sash, maroon waist sash, gold earrings/necklace, bow on back; in a palace hall of maroon pillars and gold arches.
+- Young Arjuna (added): Pandava boy look (ivory dhoti, saffron angavastram, maroon sash, gold-band topknot, saffron tilak), skin #9A6440, small bow on his back; steps forward from a row of ink-and-gold silhouette boys; kneels in namaste before Drona under gold rays.
+- Young Duryodhana / Bhima / boys: Part 14 looks at the well (child scale). Drupada: gold-outlined ink silhouette with crown on a maroon throne arch, arm thrust out ("KING DRUPADA" in Rozha One).
+- Props: stone well (outside view: tan stone cylinder, dark mouth) and cutaway shaft (stone-lined, dark), red-brown ball with gold bands, chain of green grass blades with gold edge, gold ring with red stone, steel-tipped arrow. Explainers: ink + gold ornament frame and mandala; "GURU = teacher"; gold star and laurel over Drona with dashed lines to five boy silhouettes.
+- Rendering (Part 15): SVG frame(t) in HTML + Playwright Chromium (6 workers, 1338 frames) + ffmpeg; earshot catalogue SFX (31 sounds, ~55 cues); numpy raga score (Bhairav hook/suspense/climax with accelerating dhol, Yaman play/divine/explainer with tabla, Bhairavi for Drupada, temple bells, tanpura drone); -14.0 LUFS, -4.1 dBFS peak. hyperframes/manim/earshot not installed as skills and libpango1.0-dev unavailable, so the SVG fallback was used.
