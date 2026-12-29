@@ -78,6 +78,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Maratha | Muh-raa-thaa |
 | 1665 (year) | sixteen sixty-five |
 | Afzal Khan | Uf-zul Khaan |
+| Sambhaji | Sum-bhaa-jee |
+| mansab | mun-sub |
+| swaraj | swuh-raaj |
+| Agra | Aag-raa |
+| Aurangzeb (short) | Or-ung-zeb |
 | wagh-nakh | waagh-nuck |
 | Maratha | Muh-raa-thaa |
 | Manthara | Mun-thuh-raa |
@@ -486,7 +491,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 13 | The Night Raid | Lal Mahal raid (1663) | (O) used: "A kitchen wall crumbles at midnight, and Shivaji steps through it." | Used: "Now Shivaji needs gold for swaraj, self-rule. And the empire's richest port is waiting." | [x] 2026-12-27 |
 | 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [x] 2026-12-28 (used C: "India's richest port has a fort and soldiers. Its governor uses it to hide."; ended on Aurangzeb sending Raja Jai Singh) |
 | 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [x] 2026-12-29 (used O: "As cannons pound Purandar, its commander throws open the gate and charges out."; ended on Shivaji riding into Jai Singh's camp to talk) |
-| 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [ ] |
+| 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [x] 2026-12-30 (used C: "Shivaji spent twenty years winning forts. Now he hands twenty-three of them to his enemy."; ended on Aurangzeb's invitation to Agra) |
 | 17 | Insult in Agra | The court of Aurangzeb (1666) | (O) Placed among lesser nobles, he walks out of the emperor's court | House arrest | [ ] |
 | 18 | The Escape from Agra | Sweet baskets (as tradition records) | (C) An empire guards him, and he vanishes | The long road home | [ ] |
 | 19 | Coming Home | Disguised journey, Sambhaji hidden | (C) The road home took months in disguise | Taking forts back | [ ] |
@@ -683,3 +688,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Flying chariot: ink body with gold rim, maroon canopy, spinning gold wheel, cloud trail; tiny Sita (reach pose) and a silhouette Ravana with ten gold crown tips.
 - Explainer: ink + gold mandala, "a guest is sacred" (Rozha), gold door with maroon panel closing on an ivory guest holding a bowl, saffron stamp "a sin". Lion vs jackal: gold lion medallion (mane spikes, ears) and grey jackal medallion.
 - Rendering (Part 15): SVG frame(t) + Playwright Chromium (6 pages, ~38s for 1338 frames) + ffmpeg; earshot make() SFX (16 sounds, ~32 cues); numpy raga score (Bhairav suspense/climax/battle with tabla+dhol, Yaman monk/end, Bhairavi explainer, tanpura drone); -14.0 LUFS, -0.6 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Shivaji Part 16 designs (2026-12-30; reuse these looks)
+- Shivaji (adult) and Raja Jai Singh busts redrawn from the descriptions above; bodies now extend to the frame bottom so captions (65% height) sit on the chest, never the face.
+- Sambhaji (new, child ~8): skin #b07a52, round young face, no beard, big eyes with highlights, red tilak, small saffron pagdi with gold band, pearl string, maroon jewel and small white kalgi, pearl earrings, ivory angarkha; maroon robe of honour with gold edges for the mansab.
+- Aurangzeb: only a dignified ink silhouette (no face) with gold rim on a maroon throne arch with gold trim, indigo court arches.
+- Scenes: 9 forts appearing on a red ridge behind Shivaji ("20 YEARS"); 23-fort grid whose saffron flags turn indigo with a counter; Purandar hill fort at night with Mughal tents and cannon flashes ("1665"); Jai Singh before spear silhouettes; burning village houses with embers; kalgi rider silhouette riding to a maroon-gold tent at sunset; tent interior with a hanging lamp, Shivaji and Jai Singh facing; ivory scroll unrolling with a maroon seal stamping ("TREATY OF PURANDAR"); split: 23 indigo-flag forts vs 12 saffron-flag forts; chess explainer (pieces slide off, gold king glows, "SAVE THE KING"); swaraj divine scene with saffron flag, Mavla silhouettes, "स्वराज्य / swaraj = self-rule"; scroll flying to the emperor silhouette, "AGRA"; end card with Shivaji in a clipped maroon medallion.
+- Rendering (Shivaji Part 16): FIRST HyperFrames render: npx hyperframes@0.9.88 render (index.html with a paused GSAP timeline whose onUpdate draws the SVG frame(t); gsap.min.js and fonts copied locally; PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome; 6 workers, ~2.5 min; run it with run_in_background, a plain "&" job gets cancelled when the shell exits), then ffmpeg mux CRF 23. earshot catalogue SFX (22 sounds, ~60 cues); numpy raga score (Bhairav hook/siege/battle/treaty/cliff with dhol, accelerating dhol builds, Yaman Sambhaji/explainer/divine/end with tabla, tanpura drone); -14.0 LUFS, -0.4 dBFS peak. manim skipped (libpango1.0-dev unavailable).
