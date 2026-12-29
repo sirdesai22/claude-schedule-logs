@@ -246,6 +246,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Inayat Khan | In-aa-yut Khaan |
 | Raja Jai Singh | Raa-jaa Jay Singh |
 | 1664 (year) | sixteen sixty-four |
+| Godavari | Go-daa-vuh-ree |
+| sanyasi | sun-yaa-see |
+| Part 16 (CTA number) | Part sixteen |
 
 ## Character designs (Mahabharat set, used in Part 1; reuse these looks)
 - Shantanu: warm-brown skin, short dark beard + moustache, tall gold mukut with maroon jewel, saffron tilak, maroon angavastram with gold trim, ivory dhoti, gold armlets/earrings.
@@ -442,7 +445,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 12 | Bharata's Sandals | Bharata at Chitrakuta; padukas on the throne | (C) For fourteen years, Ayodhya's king is a pair of wooden sandals (used; planned O swapped to keep alternation) | Chitrakuta holds too many memories; deeper, into the Dandaka forest | [x] 2026-12-26 |
 | 13 | Panchavati | Life in the forest; Shurpanakha | (O) used: "In the forest, a stranger walks up to Rama and asks him to marry her." | Used: she flies to Lanka and tells Ravana of a woman so beautiful he must have her | [x] 2026-12-27 |
 | 14 | The Golden Deer | Maricha's disguise | (C) used: "The deer outside Sita's hut is golden, with jeweled horns. And it's terrified of Rama." | Used: falling, Maricha cries in Rama's voice "Ha Sita! Ha Lakshmana!"; far away, Sita hears it | [x] 2026-12-28 |
-| 15 | The Mendicant | Ravan as holy man | (O) Ravan comes not as a demon but as a holy man asking for alms | Sita is taken | [ ] |
+| 15 | The Mendicant | Ravan as holy man | (O) Ravan comes not as a demon but as a holy man asking for alms | Sita is taken | [x] 2026-12-29 (used O: "A holy man in saffron walks up to Sita's hut, and the forest goes still."; ended on old vulture Jatayu opening his eyes) |
 | 16 | Jatayu | The old vulture fights | (C) The first to fight Ravan is an old bird | Jatayu's last words | [ ] |
 | 17 | Shabari's Berries | Shabari's long wait | (C) She waited a lifetime for one visitor | Go to Rishyamuka | [ ] |
 | 18 | Hanuman Meets Ram | Hanuman in disguise | (O) Hanuman meets Ram while pretending to be a sage | An alliance is made | [ ] |
@@ -670,3 +673,13 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Explainer: ink + gold frame, saffron sun, lens, rays spreading (warm glow) then converging to a burning point with a small flame. Divine: Drona embracing Arjuna under gold rays with petals.
 - Cliff: indigo moonlit forest, fireflies, clay (terracotta-filtered) statue of Drona on a mound, dark silhouette of the hunter's son practising archery, gold '?'.
 - Rendering (Part 16): SVG frame(t) + Playwright Chromium (4 pages, ~37s for 1313 frames) + ffmpeg; earshot catalogue SFX (20 sounds, ~45 cues) + synthesized bells; numpy raga score (Bhairav hook/test/build with accelerating dhol, Yaman tree/explainer/divine/end with tabla, Bhairavi forest, tanpura drone); -14.3 LUFS, -5.4 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev skipped, so the SVG fallback was used.
+
+## Ramayan Part 15 designs (2026-12-29; reuse these looks)
+- Ravana disguised as sanyasi (new): skin #8a5a3c, black beard, black topknot, white three-line tilak, rust rudraksha mala, saffron-ochre robe #d9772b with darker fold #c25f1e and maroon hem band, tall brown tridanda staff with gold bands (right), brown kamandalu (left). Reveal: eyes glow red with red halos, brows drop, nine dark crowned head-shadows with red eyes rise behind him.
+- Ravana (FULL design, first shown Part 15): ten heads in a row (centre larger, four left, five right, smaller toward the edges), each with tall gold pointed mukut with red jewel and saffron band, dark-bronze skin #6b4a3a, stern brows, red-orange eyes, black curled moustache, gold earrings; gold breastplate with maroon boss and red jewel, maroon belt, maroon-black robe #3a1424 with gold hem; twenty arms fanned upward ten per side (bronze, gold armlet dots), every third hand holding a silver blade. Grand and menacing, never comic.
+- Sita (forest): Part 6/13 look (red sari #c0262d with gold hem, gold blouse, saffron pallu over head, maang tikka, bindi); poses: raise (shock), reach, offer (bowl of fruit), refuse (arm out, palm forward, brave brows, gold halo ring).
+- Lakshmana: Part 12-13 forest look, running off left with bow.
+- Jatayu (new, noble old vulture, reverent): dark-brown body #4a3426, darker folded wing #33241a, ivory-white ruff, pale rose-brown bare neck/head #c99a82, gold hooked beak, white age tufts over the eye; eye closed line, then opens gold with a soft glow. Perched on a long branch at night.
+- Flying chariot: ink body with gold rim, maroon canopy, spinning gold wheel, cloud trail; tiny Sita (reach pose) and a silhouette Ravana with ten gold crown tips.
+- Explainer: ink + gold mandala, "a guest is sacred" (Rozha), gold door with maroon panel closing on an ivory guest holding a bowl, saffron stamp "a sin". Lion vs jackal: gold lion medallion (mane spikes, ears) and grey jackal medallion.
+- Rendering (Part 15): SVG frame(t) + Playwright Chromium (6 pages, ~38s for 1338 frames) + ffmpeg; earshot make() SFX (16 sounds, ~32 cues); numpy raga score (Bhairav suspense/climax/battle with tabla+dhol, Yaman monk/end, Bhairavi explainer, tanpura drone); -14.0 LUFS, -0.6 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
