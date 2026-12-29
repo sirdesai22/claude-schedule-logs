@@ -27,6 +27,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Arjuna | Ur-joo-nuh |
 | Bheem / Bhima | Bheem |
 | Duryodhana | Door-yo-dhun |
+| Part 17 (CTA number) | Part seventeen |
 | Krishna | Krish-nuh |
 | Karna | Kurr-nuh |
 | Dhritarashtra | Dhrit-uh-raash-truh |
@@ -397,7 +398,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 13 | Hundred Brothers | Gandhari's pregnancy and the hundred Kauravas | (O, alternate after Part 12's C; can open "Years earlier, in Hastinapur…") One pregnancy, two years, a hundred sons | Omens howl at Duryodhana's birth | [x] 2026-12-26 (used O: "After two years, Queen Gandhari gives birth, to a hard lump, cold as iron.") |
 | 14 | Poison in the River | Duryodhana poisons Bhima; Nagas save him | (O) Bhima wakes up at the bottom of a river, tied up and poisoned | He returns ten thousand times stronger | [x] 2026-12-27 (used C: "Snake bites save Bhima's life."; ended on the Pandavas knowing their cousin wants them dead) |
 | 15 | Drona's Arrival | Drona retrieves the ball from the well with grass blades | (C) A stranger pulls a ball out of a well using blades of grass | Bhishma hires him as royal teacher | [x] 2026-12-28 (used O: "Blade by blade, a stranger builds a chain of grass down a deep well."; ended on Drona's promise, only Arjuna steps forward) |
-| 16 | The Eye of the Bird | Drona's archery test | (C) Every prince sees the tree; one sees only the eye | Drona promises Arjuna no equal | [ ] |
+| 16 | The Eye of the Bird | Drona's archery test | (C) Every prince sees the tree; one sees only the eye | Drona promises Arjuna no equal | [x] 2026-12-29 (used C: "Drona's archery test has just one question, and almost every prince fails it."; Vyasa: Arjuna sees only the head; ended on the hunter's son learning from a clay statue of Drona) |
 | 17 | Ekalavya's Thumb | Ekalavya, the clay Drona and the guru-dakshina | (O) A teacher asks for a student's thumb, and gets it | A promise kept, at a terrible price | [ ] |
 | 18 | The Uninvited Champion | Karna at the tournament; made king of Anga | (O) A stranger matches Arjuna shot for shot, then is mocked for his birth | Duryodhana gains a friend for life | [ ] |
 | 19 | The House of Lac | Varanavata palace built to burn | (C) A palace built to burn | The Pandavas escape through a tunnel | [ ] |
@@ -659,3 +660,13 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Purandar: tan wall with merlons, two round bastions, gold-arched gate whose brown studded doors swing open onto gold light; hill-fort version (three bastions, saffron flag) ringed by maroon/indigo Mughal tents at night. Vajragad = taller dark hill on the right with two cannons (dark barrel, brown spoked wheel) and a dashed saffron arrow down onto Purandar.
 - Explainer: ink + gold frame, maroon roof cracking over a small ivory figure; then saffron arrow and gold hourglass "+ TIME". Chronicle: ivory manuscript with maroon rollers and seal. Cliff: lone rider silhouette with white kalgi riding at sunset toward the tent camp, gold "?".
 - Rendering (Shivaji Part 15): SVG frame(t) + Playwright Chromium (6 pages, ~4.5 min for 1329 frames) + ffmpeg; earshot catalogue SFX (22 sounds, ~60 cues); numpy raga score (Bhairav hook/siege/charge/cliff with dhol, Yaman offer and end with tabla, Bhairavi fall/explainer, tanpura drone); -14.0 LUFS, stereo written at -3 dB. hyperframes/manim skills not installed and libpango1.0-dev unavailable, so the SVG fallback was used.
+
+## Mahabharat Part 16 designs (2026-12-29; reuse these looks)
+- Drona, young Arjuna, young Bhima, young Duryodhana: Part 14-15 looks redrawn from the descriptions (Drona lean, grey topknot and beard, tripundra, ivory shawl, ochre dhoti, bow + maroon quiver).
+- Young Yudhishthira (added): skin #8E5C3C, ivory-cream angavastram #E8E0C8, gold waist sash, gold-band topknot, saffron tilak, ivory dhoti; aiming pose, then walking off greyed out.
+- Other princes: green (#5A7F3A) and purple-crowned (#6E3A6E) Kuru princes; failed ones desaturate with a maroon X badge.
+- Wooden bird (target): carved brown wood body #A86B3C with grain lines, darker wing, gold beak, ivory eye; head is a separate group that falls on the hit. Tree: brown trunk, green leaf circles, branch stub at the top holding the bird.
+- Focus shot: ink iris mask narrowing from the whole tree to the bird, then to its head, gold ring and crosshair ticks, red-orange climax grade. Shot: arrow streak, white flash, gold burst ring, shake.
+- Explainer: ink + gold frame, saffron sun, lens, rays spreading (warm glow) then converging to a burning point with a small flame. Divine: Drona embracing Arjuna under gold rays with petals.
+- Cliff: indigo moonlit forest, fireflies, clay (terracotta-filtered) statue of Drona on a mound, dark silhouette of the hunter's son practising archery, gold '?'.
+- Rendering (Part 16): SVG frame(t) + Playwright Chromium (4 pages, ~37s for 1313 frames) + ffmpeg; earshot catalogue SFX (20 sounds, ~45 cues) + synthesized bells; numpy raga score (Bhairav hook/test/build with accelerating dhol, Yaman tree/explainer/divine/end with tabla, Bhairavi forest, tanpura drone); -14.3 LUFS, -5.4 dBFS peak. hyperframes/manim skills not installed and libpango1.0-dev skipped, so the SVG fallback was used.
