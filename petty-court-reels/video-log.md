@@ -540,3 +540,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 32.8s (2026-12-29-call-me-urgent.mp4, 4.6 MB)
 - Tsukuyomi: post 6fee9d9e-9838-4e63-844e-b31512340bd2, status queued, publish_at 2026-12-31T04:53:51Z, account my.petty.court
 - Notes: cast sheet not in container, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check: 1 contrast error on the handle fixed with a darker pill; safe-zone/nesting/density warnings accepted; usage-note beacon skipped, unattended run); first render had the last caption overlapping the end card, fixed and re-rendered before sending; audio mixed separately and muxed with ffmpeg; earshot via its CLI (message drop, phone vibrate/ring, whoosh, book shut as stamp, book place as card slap, wings, error tones as missed calls, tick, pops, crowd_gasp recipe, night crickets, gavel, boom, timpani, clock ticktock); music synthesized (Karplus-Strong plucks + bassoon), off for silence and verdict, sparse bassoon under the sentence, lighter major for the CTA; -14.0 LUFS integrated (stereo-measured), peak -1.5 dBFS; silence window -45 dB RMS (crickets only); word timings from character length aligned to detected pauses
+
+## Case 037 — 2026-12-29
+- Category: 2. FOOD
+- Crime: ate the leftovers in the shared fridge with your name on them (note: "DO NOT EAT. — SAM"), put the empty box back, and wrote a review on the note: "needed salt. ★★☆☆☆"
+- Hook: "This man ate the leftovers with your name on them."
+- Charge: grand theft, clearly labelled
+- Evidence: A) the note, "Do not eat. Sam.", still stuck to the empty box; B) he left a review: "Needed salt."
+- Excuse: "In my defence... I only read the last word."
+- Verdict: Guilty
+- Sentence: "For one year, you will label every lunch you pack. Someone will eat it anyway. And leave a review." (SENTENCE · 1 YEAR tag, he labels his box "MINE. DO NOT EAT."; in the fridge the lid pops off, empty, he peeks in shocked; review sticky slaps on: "★☆☆☆☆ bit dry."; quietly satisfied Coo pops up; CTA: Coo at the bench, defeated accused in front)
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: warm light-brown skin, bald with shine, thick black beard, purple-and-cream striped jumper, olive trousers, red trainers
+- Duration: 33.0s (2026-12-29-labelled-leftovers.mp4, 4.9 MB)
+- Tsukuyomi: post a8b45ab0-cf86-4041-9c76-745919367cc1, status queued, publish_at 2026-12-31T05:29:39Z, account my.petty.court
+- Notes: cast sheet not in container or Claude files, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (lint 0 errors, nesting warnings accepted; screenshot capture mode; usage-note beacon skipped, unattended run); audio mixed separately and muxed with ffmpeg; earshot via its CLI (apple bite as chewing, whoosh, book shut as stamp, book place as card slap, wings, drawer slide, cupboard shut as fridge door, pen cap, crowd_gasp recipe, night crickets, gavel, boom, timpani, marker, mouth pop as lid pop, airy whoosh); fridge hum synthesized; music synthesized (Karplus-Strong plucks + bassoon), off for silence and verdict, sparse under the sentence, lighter major for the CTA; -14.3 LUFS integrated, peak about -5 dBFS; silence window -35.7 dB mean (crickets only); first draft had the box hidden behind captions in two shots, fixed before render; word timings estimated by character length
