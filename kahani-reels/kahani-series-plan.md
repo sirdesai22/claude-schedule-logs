@@ -256,6 +256,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Raja Jai Singh | Raa-jaa Jay Singh |
 | 1664 (year) | sixteen sixty-four |
 | Godavari | Go-daa-vuh-ree |
+| Jatayu | Jut-aa-yoo |
 | sanyasi | sun-yaa-see |
 | Part 16 (CTA number) | Part sixteen |
 
@@ -455,7 +456,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 13 | Panchavati | Life in the forest; Shurpanakha | (O) used: "In the forest, a stranger walks up to Rama and asks him to marry her." | Used: she flies to Lanka and tells Ravana of a woman so beautiful he must have her | [x] 2026-12-27 |
 | 14 | The Golden Deer | Maricha's disguise | (C) used: "The deer outside Sita's hut is golden, with jeweled horns. And it's terrified of Rama." | Used: falling, Maricha cries in Rama's voice "Ha Sita! Ha Lakshmana!"; far away, Sita hears it | [x] 2026-12-28 |
 | 15 | The Mendicant | Ravan as holy man | (O) Ravan comes not as a demon but as a holy man asking for alms | Sita is taken | [x] 2026-12-29 (used O: "A holy man in saffron walks up to Sita's hut, and the forest goes still."; ended on old vulture Jatayu opening his eyes) |
-| 16 | Jatayu | The old vulture fights | (C) The first to fight Ravan is an old bird | Jatayu's last words | [ ] |
+| 16 | Jatayu | The old vulture fights | (C) The first to fight Ravan is an old bird | Jatayu's last words | [x] 2026-12-30 (used C: "The first warrior to fight Ravana is sixty thousand years old. And he's a vulture."; ended on Jatayu clinging to life so Rama can hear what he saw; Part 17 should open with Rama finding him and his last words, Aranya 67-68, before Shabari) |
 | 17 | Shabari's Berries | Shabari's long wait | (C) She waited a lifetime for one visitor | Go to Rishyamuka | [ ] |
 | 18 | Hanuman Meets Ram | Hanuman in disguise | (O) Hanuman meets Ram while pretending to be a sage | An alliance is made | [ ] |
 | 19 | Vali and Sugriva | Two brothers, a kingdom, a cave | (C) Two brothers so alike Ram can't tell them apart | One arrow from behind a tree | [ ] |
@@ -706,3 +707,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Drona, young Arjuna: Part 15-16 looks (generic figure builder). Dog: brown side-view dog, seven arrows packed in its open mouth (no wound), wagging tail.
 - Thumb beat: big raised right hand with a pulsing gold ring around the thumb on red-orange rays, "THE RIGHT THUMB"; the gift is a golden light in cupped hands plus a falling green leaf, never a cut. Explainer: gold-outline singer with tanpura sending saffron notes to a teacher silhouette ("THE GREATEST GIFT"). Cliff: arena with maroon pavilions, crowd silhouettes, targets, a dark stranger silhouette with glinting gold earrings and armour outline (Karna teaser), gold "?".
 - Rendering (Part 17): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 6, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome, paused GSAP timeline whose onUpdate draws SVG frame(t)), then ffmpeg mux CRF 23. earshot catalogue SFX (25 sounds, 47 cues); numpy raga score (Bhairav suspense/climax/battle with dhol, accelerating dhol build into "right thumb", Yaman divine/explainer/end with tabla, Bhairavi memory, tanpura drone). Note: pyloudnorm -14 on mono becomes -11 LUFS as dual-mono AAC; apply -3.1 dB at mux -> -14.1 LUFS, -3.1 dBFS peak. manim skipped (not needed, no map).
+
+## Ramayan Part 16 designs (2026-12-30; reuse these looks)
+- Jatayu (full use, from the Part 15 design): dark-brown body #4a3426, darker wing #33241a, ivory ruff #f3ead8, pale rose-brown neck/head #c99a82, gold hooked beak #d9a93a, white age tufts and white brow, gold eye with soft glow; wings now spread UPWARD from the shoulder (positive rotation), long fingered primaries; poses: asleep on branch (eye closed), waking with gold halo + rays, wings raised facing Ravana, diving (tilted, speed lines), tired on a rock with drifting feathers, falling as an ink silhouette, lying on the ground with a faint gold glow.
+- Ravana: Part 15 full design (ten crowned heads, twenty arms, gold breastplate) in the vow shot; silhouette version (ink with gold rim) in the chariot and fight shots; bow = gold arc that snaps in two with spark lines.
+- Flying chariot: Part 15 look (ink body, gold rim, maroon canopy, spinning gold wheel, cloud trail), Sita reaching inside.
+- Explainer: ink + gold frame; triangle "family" medallions (Dasharatha crown, Jatayu, Sita) joined by gold lines; grandfather (bent, cane, arm out) shielding a child from an armed thief, gold outline silhouettes, "WON'T STEP ASIDE".
+- Rendering (Part 16): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 6, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome, paused GSAP timeline tweening a proxy whose setter draws SVG frame(t)), then ffmpeg mux CRF 23. earshot make() SFX (16 used, ~40 cues; skipped picks that came back wrong: "hawk screech" gave a baby cry, "temple bell" a bike bell, "echoing call" a gunshot) + synthesized temple bells; numpy raga score (Bhairav hook/vow/fight with accelerating dhol + fast tabla, Yaman wake/explainer/end, Bhairavi tire/fall/cliff, tanpura drone). Note: the AAC encode overshot true peak (+3.3 dBTP) even with the WAV at -1.4; fixed with ffmpeg "volume=1.12,aresample=192000,alimiter=limit=0.68,aresample=48000" at mux -> -13.9 LUFS, -2.6 dBTP. manim skipped (pango build failed; no map needed).
