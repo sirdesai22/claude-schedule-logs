@@ -122,6 +122,8 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Nishada | Nee-shaa-duh |
 | guru-dakshina | goo-roo duck-shi-naa |
 | Part 18 (CTA number) | Part eighteen |
+| Jaswant Singh | Jus-wunt Sing |
+| darbar | dur-baar |
 | Kausalya | Kow-sull-yaa |
 | Sumitra | Soo-mit-raa |
 | Bharata | Bhuh-rut |
@@ -497,7 +499,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 14 | Surat | Raid on Surat (1664) | (C) He hit the richest port of the empire | Aurangzeb sends Jai Singh | [x] 2026-12-28 (used C: "India's richest port has a fort and soldiers. Its governor uses it to hide."; ended on Aurangzeb sending Raja Jai Singh) |
 | 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [x] 2026-12-29 (used O: "As cannons pound Purandar, its commander throws open the gate and charges out."; ended on Shivaji riding into Jai Singh's camp to talk) |
 | 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [x] 2026-12-30 (used C: "Shivaji spent twenty years winning forts. Now he hands twenty-three of them to his enemy."; ended on Aurangzeb's invitation to Agra) |
-| 17 | Insult in Agra | The court of Aurangzeb (1666) | (O) Placed among lesser nobles, he walks out of the emperor's court | House arrest | [ ] |
+| 17 | Insult in Agra | The court of Aurangzeb (1666) | (O) Placed among lesser nobles, he walks out of the emperor's court | House arrest | [x] 2026-12-31 (used O: "In the emperor's court, where no one dares raise his voice, Shivaji raises his."; ended on guards surrounding his house, "Shivaji is a prisoner.") |
 | 18 | The Escape from Agra | Sweet baskets (as tradition records) | (C) An empire guards him, and he vanishes | The long road home | [ ] |
 | 19 | Coming Home | Disguised journey, Sambhaji hidden | (C) The road home took months in disguise | Taking forts back | [ ] |
 | 20 | Sinhagad | Tanaji Malusare's night climb (1670) | (O) Warriors climb a cliff at night (legend: with a monitor lizard) | "Gad aala, pan sinha gela" | [ ] |
@@ -714,3 +716,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Flying chariot: Part 15 look (ink body, gold rim, maroon canopy, spinning gold wheel, cloud trail), Sita reaching inside.
 - Explainer: ink + gold frame; triangle "family" medallions (Dasharatha crown, Jatayu, Sita) joined by gold lines; grandfather (bent, cane, arm out) shielding a child from an armed thief, gold outline silhouettes, "WON'T STEP ASIDE".
 - Rendering (Part 16): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 6, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome, paused GSAP timeline tweening a proxy whose setter draws SVG frame(t)), then ffmpeg mux CRF 23. earshot make() SFX (16 used, ~40 cues; skipped picks that came back wrong: "hawk screech" gave a baby cry, "temple bell" a bike bell, "echoing call" a gunshot) + synthesized temple bells; numpy raga score (Bhairav hook/vow/fight with accelerating dhol + fast tabla, Yaman wake/explainer/end, Bhairavi tire/fall/cliff, tanpura drone). Note: the AAC encode overshot true peak (+3.3 dBTP) even with the WAV at -1.4; fixed with ffmpeg "volume=1.12,aresample=192000,alimiter=limit=0.68,aresample=48000" at mux -> -13.9 LUFS, -2.6 dBTP. manim skipped (pango build failed; no map needed).
+
+## Shivaji Part 17 designs (2026-12-31; reuse these looks)
+- Shivaji adult bust redrawn from the descriptions above (saffron pagdi with gold bands, pearl string, maroon jewel, white kalgi; skin #a86b45, black beard, ivory angarkha with maroon sash, sword); new poses: raised fist of protest, angry brows with open mouth, bow (head tilts, hand to chest). Sambhaji as in Part 16.
+- Jaswant Singh (new, neutral): skin #b98058, big grey-black moustache with side whiskers, mustard turban #D4A12A with maroon bands, blue jewel and a trailing tail, ivory jama with gold placket, pearls, maroon sash.
+- Aurangzeb: ink silhouette with gold rim (no face) in a maroon throne arch with gold dashed inner arch and glow.
+- Court: red-sandstone multifoil arches with gold outlines, gold canopy, marble floor with perspective lines, maroon carpet with gold edge, rows of ink courtier silhouettes (turbans); suspense version in indigo. Gold hall: gold pillars, swinging lamps, gold coin tray, petals. Agra fort: red-sandstone wall with merlons, two towers with white domes.
+- Map: dashed-gold subcontinent outline on night indigo, saffron path Rajgad to Agra, "AGRA · 1666". Rows diagram: throne at top, gold front rows, grey back rows, saffron Shivaji dot sliding back behind a mustard Jaswant dot. Explainers: ladder of rows FRONT to BACK ("WHERE YOU STAND = WHAT YOU'RE WORTH"); banquet table with gold chief-guest chair and the guest moved to a stool by a steaming KITCHEN door. Cliff: night haveli with guards (spear silhouettes) closing in, Shivaji behind window bars with lamp glow, "PRISONER IN AGRA", gold "?".
+- Rendering (Part 17): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 6, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome, paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)), ffmpeg mux CRF 23. earshot make() SFX (14 sounds, ~50 cues); numpy raga score (Bhairav hook/suspense/climax/cliff with dhol, Yaman darbar/explainer/end with tabla, accelerating dhol into "burns red", tanpura drone). Loudness: normalized stereo with an iterative soft clip (ceiling 0.82) to -14 LUFS, then "aresample=192000,alimiter=limit=0.8:level=false,aresample=48000" at mux -> -14.0 LUFS, -1.5 dBTP. manim not needed (map drawn in SVG).
