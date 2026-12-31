@@ -84,6 +84,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | mansab | mun-sub |
 | swaraj | swuh-raaj |
 | Agra | Aag-raa |
+| Hiroji (Farzand) | Hee-roh-jee |
+| 1666 (year) | sixteen sixty-six |
+| Part 19 (CTA number) | Part nineteen |
 | Aurangzeb (short) | Or-ung-zeb |
 | wagh-nakh | waagh-nuck |
 | Maratha | Muh-raa-thaa |
@@ -506,7 +509,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 15 | Purandar | Jai Singh's siege, Murarbaji | (O) The defender charges out alone | Treaty | [x] 2026-12-29 (used O: "As cannons pound Purandar, its commander throws open the gate and charges out."; ended on Shivaji riding into Jai Singh's camp to talk) |
 | 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [x] 2026-12-30 (used C: "Shivaji spent twenty years winning forts. Now he hands twenty-three of them to his enemy."; ended on Aurangzeb's invitation to Agra) |
 | 17 | Insult in Agra | The court of Aurangzeb (1666) | (O) Placed among lesser nobles, he walks out of the emperor's court | House arrest | [x] 2026-12-31 (used O: "In the emperor's court, where no one dares raise his voice, Shivaji raises his."; ended on guards surrounding his house, "Shivaji is a prisoner.") |
-| 18 | The Escape from Agra | Sweet baskets (as tradition records) | (C) An empire guards him, and he vanishes | The long road home | [ ] |
+| 18 | The Escape from Agra | Sweet baskets (as tradition records) | (C) An empire guards him, and he vanishes | The long road home | [x] 2027-01-01 (used C: "Agra's most closely guarded prisoner escapes, inside a basket of sweets."; ended on "By morning, the bed is empty. But home is a thousand kilometres away." with a map Agra to Rajgad and a sadhu-traveller teaser) |
 | 19 | Coming Home | Disguised journey, Sambhaji hidden | (C) The road home took months in disguise | Taking forts back | [ ] |
 | 20 | Sinhagad | Tanaji Malusare's night climb (1670) | (O) Warriors climb a cliff at night (legend: with a monitor lizard) | "Gad aala, pan sinha gela" | [ ] |
 | 21 | Second Surat | 1670 raid | (C) He came back | The navy | [ ] |
@@ -747,3 +750,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Matanga's disciples: three gold glowing sage silhouettes (topknot, staff) rising on clouds in gold rays. Monkey king teaser: ink silhouette with small gold crown, round ears, long arms and curled tail on a tall indigo hill at dusk, gold '?'.
 - Explainer: ink + double gold frame, balance scale: gold thali "palace feast" vs leaf basket with red heart "her love", tilting to love. "in later tellings" ivory tag with maroon text marks the berry-tasting detail.
 - Rendering (Part 17): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 6 --fps 30, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome; paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)), ~2.5 min; ffmpeg mux CRF 23 with "aresample=192000,alimiter=limit=0.75:level=false,aresample=48000" -> -14.3 LUFS, -2.1 dBTP. earshot make --sound SFX (24 sounds, ~40 cues); numpy raga score (Bhairavi hook, Bhairav suspense/climax with accelerating dhol, Yaman lake/prayer/divine/explainer/end with tabla and bells, tanpura drone). manim/libpango skipped (no map needed).
+
+## Shivaji Part 18 designs (2027-01-01; reuse these looks)
+- Shivaji adult bust as before (saffron pagdi with gold bands, pearl string, maroon jewel, white kalgi; skin #a86b45); new pose: lying on a pillow (bust rotated -90°) under an ivory sheet, eyes closed, then half-open and glancing ("or seems to"). Sambhaji child bust as in Part 16. Climbing poses: ink silhouettes (Shivaji with kalgi pagdi, Sambhaji smaller) sinking into baskets on red-orange rays.
+- Sweet basket (new prop): woven tan wicker (#B97A3A, brown weave lines), heaped gold/saffron laddoos, maroon cloth lid with a gold hem and gold dots; glow version; lid-lifted version with eyes peeking out.
+- Hiroji (new): only seen under the sheet: dark hair on the pillow, a hand outside the sheet with a gold ring with a saffron stone (glow pulse). Bed: brown wooden bed, maroon mattress, cream pillow; empty version with the sheet thrown back.
+- Guards: neutral ink silhouettes with turbans and spears (no insignia); top-down ring of guard dots closing around the haveli. Agra haveli: red-sandstone mansion, ivory dome, gold-lit arched windows, merlons. Agra fort night version as in Part 17 with "1666 / AGRA". Porters (dark-brown silhouettes) carrying baskets on poles at golden evening; sadhu silhouettes with staffs receiving gifts.
+- Explainer: ink panel "WHY IT WORKED", DAY 1-7 baskets fading grey, crossed-out eye, chair and cabinet line icons, "SEEN EVERY DAY = UNSEEN". Cliff: dawn empty bed "EMPTY", dashed-gold India outline with saffron path AGRA to RAJGAD, "1,000+ KM", gold "?"; teaser = lone sadhu-like traveller on a dusk road. End card: Shivaji in a maroon medallion.
+- Rendering (Part 18): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 4, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome, paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)), ~1 min; ffmpeg mux CRF 23. earshot make() SFX (25 sounds, 37 cues); numpy raga score (Bhairav hook/suspense/climax/cliff with dhol, accelerating dhol into "climb in", Yaman evening/explainer/end with tabla, tanpura drone). Mix written as stereo at -14.3 LUFS, -4.9 dBFS peak. manim not needed (map in SVG; libpango1.0-dev still unavailable).
