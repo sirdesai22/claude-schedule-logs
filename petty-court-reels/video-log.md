@@ -644,3 +644,18 @@ One entry per run. Text only (no videos, captions, scripts or keys).
 - Duration: 33.3s (2026-12-31-food-photo-hostage.mp4, 4.5 MB)
 - Tsukuyomi: post 276c5f0b-b3ec-406e-a78d-f911f1f0d9a9, status queued, publish_at 2027-01-02T14:22:40Z, account my.petty.court
 - Notes: cast sheet not in container or Claude files, rebuilt in code to the same spec (gavel beside the body); hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (lint 0 errors; caption nesting warnings accepted; usage-note beacon skipped, unattended run); first render was cancelled when its shell exited, re-run as a background task OK; snapshot fixes before render (phone over the accused's face, sentence tag over the phone screen, end-card caption over the handle, exhibit zoom too tight); audio mixed separately and muxed with ffmpeg; earshot via its CLI (camera shutter, mechanical clock, stomach_growl recipe, cutlery, whooshes, book shut as stamp, book place as card slap, wings, mouth pops, floorboard step as chair, night crickets, gavel, boom, timpani, crowd_gasp recipe, lock latch, error/success tones); music synthesized (Karplus-Strong plucks + bassoon), off for silence and verdict, sparse under the sentence, lighter major for the CTA; -14.0 LUFS integrated, true peak -1.7 dBTP; silence window -49.5 dB RMS (crickets only); word timings from character length within detected voiced regions
+
+## Case 044 — 2026-12-31
+- Category: 3. FRIENDS & PLANS
+- Crime: lost one board game at game night, then said he wasn't even trying (had a forty-page colour-coded strategy notebook; demanded best of three, then best of seven)
+- Hook: "He lost one board game. Then he said he wasn't even trying."
+- Charge: retroactive not-trying, in the first degree
+- Evidence: A) his notebook, forty pages of strategy, colour-coded; B) he then demanded best of three, then best of seven
+- Excuse: "I let you win. It's called being kind. You're welcome."
+- Verdict: Guilty
+- Sentence: "For six months, you may only play snakes and ladders. There will be no ladders."
+- Accused's voice: am_puck (next run: af_heart)
+- Accused look: warm brown skin, black high-top hair, red sweatband, purple-and-cream striped top, navy trousers
+- Duration: 31.7s (2026-12-31-best-of-seven.mp4, 5.1 MB)
+- Tsukuyomi: post e72ee51d-898a-401e-8b25-688960e5ec88, status queued, publish_at 2026-12-31T13:31:53Z, account my.petty.court
+- Notes: cast sheet not in container or Claude files, rebuilt in code to the same spec; hyperframes SKILL.md read from the npm package (dist/skills), single root composition rendered with hyperframes@0.9.88 (check ok, 0 errors; caption line_unread/contrast/nesting warnings accepted; usage-note beacon skipped, unattended run); snapshot fixes before render (charge-shot caption over Coo's beak, GUILTY stamp over Coo, captions over friend's and accused's faces in the rematch shot, handle given a dark pill); audio mixed separately and muxed with ffmpeg; earshot via its CLI (dice throw, book shut as stamp, book place as card slap, whoosh stick, wings, page turn, mouth pops, ballpoint pen, crowd_gasp recipe, night crickets, gavel, boom, timpani, snake rattle, error fall); music synthesized (Karplus-Strong plucks + bassoon), off for silence and verdict, sparse bassoon under the sentence, lighter major for the CTA; -14.5 LUFS integrated, peak -1.3 dBFS; silence window -33.6 dB RMS (crickets only); word timings from character length aligned to detected pauses
