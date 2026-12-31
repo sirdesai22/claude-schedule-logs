@@ -261,6 +261,10 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 1664 (year) | sixteen sixty-four |
 | Godavari | Go-daa-vuh-ree |
 | Jatayu | Jut-aa-yoo |
+| Shabari | Shuh-bur-ee |
+| Pampa | Pum-paa |
+| tapasvini | tuh-puss-vi-nee |
+| Part 18 (CTA number) | Part eighteen |
 | sanyasi | sun-yaa-see |
 | Part 16 (CTA number) | Part sixteen |
 
@@ -461,7 +465,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 14 | The Golden Deer | Maricha's disguise | (C) used: "The deer outside Sita's hut is golden, with jeweled horns. And it's terrified of Rama." | Used: falling, Maricha cries in Rama's voice "Ha Sita! Ha Lakshmana!"; far away, Sita hears it | [x] 2026-12-28 |
 | 15 | The Mendicant | Ravan as holy man | (O) Ravan comes not as a demon but as a holy man asking for alms | Sita is taken | [x] 2026-12-29 (used O: "A holy man in saffron walks up to Sita's hut, and the forest goes still."; ended on old vulture Jatayu opening his eyes) |
 | 16 | Jatayu | The old vulture fights | (C) The first to fight Ravan is an old bird | Jatayu's last words | [x] 2026-12-30 (used C: "The first warrior to fight Ravana is sixty thousand years old. And he's a vulture."; ended on Jatayu clinging to life so Rama can hear what he saw; Part 17 should open with Rama finding him and his last words, Aranya 67-68, before Shabari) |
-| 17 | Shabari's Berries | Shabari's long wait | (C) She waited a lifetime for one visitor | Go to Rishyamuka | [ ] |
+| 17 | Shabari's Berries | Shabari's long wait | (C) She waited a lifetime for one visitor | Go to Rishyamuka | [x] 2026-12-31 (used O: "Rama holds a dying vulture in his arms, and weeps like a son."; opened with Jatayu's death, then Shabari; ended on the hill where an exiled monkey king hides; Part 18 should use a C hook) |
 | 18 | Hanuman Meets Ram | Hanuman in disguise | (O) Hanuman meets Ram while pretending to be a sage | An alliance is made | [ ] |
 | 19 | Vali and Sugriva | Two brothers, a kingdom, a cave | (C) Two brothers so alike Ram can't tell them apart | One arrow from behind a tree | [ ] |
 | 20 | The Search Begins | Monsoon passes; armies fan out | (C) The whole world is searched in a month | Sampati sees Lanka | [ ] |
@@ -735,3 +739,11 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Kunti (Part 9 design, adult): deep-red sari, ivory pallu, jasmine-ringed bun, gold tiara; royal box in the stands; hands-to-face shock with a tear; memory of the basket on the river.
 - Scenes: day arena with maroon pavilions, gold roofs, saffron flags, crowd silhouettes, three ring targets; night (suspense) arena version; rain + drooping pink lotus; chariot wheel silhouette ("CHARIOTEER"); explainer: gold-line coach pointing at a saffron street player with ball, gold star ("TALENT, NOT BIRTH"); gold rays "FRIENDSHIP" scene.
 - Rendering (Part 18): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 6, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome; paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)), ffmpeg mux CRF 23. earshot make --sound SFX (23 sounds, ~40 cues); numpy raga score (Bhairav hook/feats/crown with accelerating dhol, Yaman arrival/explainer/friendship with tabla, Bhairavi lotus, tanpura drone). Mix normalized to -14 LUFS with tanh soft clip, alimiter at mux -> -14.0 LUFS, -4.6 dBFS peak. Avoid t=0 blinks (first frame).
+
+## Ramayan Part 17 designs (2026-12-31; reuse these looks)
+- Shabari (NEW, elderly tapasvini, reverent): warm-brown skin #7a4e33, wrinkle lines, white hair (#eeeae2) with centre parting, light brows, faded ochre sari #c98a4a (fold #b07436) with maroon #7A1E2C border and diagonal band, pallu over the head with maroon edge, rudraksha mala (dashed brown beads); soft gold glow behind. Poses: standing with folded hands (namaste at chest), seated praying eyes closed by a diya, seated looking up, bowing forward at Rama's feet, kneeling offering a green leaf basket of red berries, tasting a berry (hand to mouth); ascension = ivory-gold glowing silhouette rising in a light column from a brick havan kund, then a gold lightning streak (never shown burning).
+- Rama / Lakshmana: Part 12-16 forest looks (topknot, bark robes, maroon quiver, bows; Rama blue skin, gold halo); Rama kneeling with Jatayu across his lap (tear on cheek), bless pose, receiving, eating a berry; doorway shot = backlit sepia silhouettes in a glowing hut door.
+- Jatayu: Part 16 design lying across Rama's lap, eye opens then closes, faint gold glow, drifting feathers.
+- Matanga's disciples: three gold glowing sage silhouettes (topknot, staff) rising on clouds in gold rays. Monkey king teaser: ink silhouette with small gold crown, round ears, long arms and curled tail on a tall indigo hill at dusk, gold '?'.
+- Explainer: ink + double gold frame, balance scale: gold thali "palace feast" vs leaf basket with red heart "her love", tilting to love. "in later tellings" ivory tag with maroon text marks the berry-tasting detail.
+- Rendering (Part 17): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 6 --fps 30, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome; paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)), ~2.5 min; ffmpeg mux CRF 23 with "aresample=192000,alimiter=limit=0.75:level=false,aresample=48000" -> -14.3 LUFS, -2.1 dBTP. earshot make --sound SFX (24 sounds, ~40 cues); numpy raga score (Bhairavi hook, Bhairav suspense/climax with accelerating dhol, Yaman lake/prayer/divine/explainer/end with tabla and bells, tanpura drone). manim/libpango skipped (no map needed).
