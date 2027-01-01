@@ -118,6 +118,9 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Deccan | Dekkan |
 | Maratha | Muh-raa-thaa |
 | Pune | Poo-nay |
+| Mathura | Muth-oo-raa |
+| Rajgad | Raaj-gudd |
+| sadhu | saa-dhoo |
 | 1630 (year) | Sixteen thirty |
 | Ramayana (in sentence) | Raa-maa-yun |
 | Rishyashringa | Rish-yuh-shring-guh |
@@ -520,7 +523,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 16 | Treaty of Purandar | 23 forts surrendered (1665) | (C) He gave away 23 forts, on purpose | Summoned to Agra | [x] 2026-12-30 (used C: "Shivaji spent twenty years winning forts. Now he hands twenty-three of them to his enemy."; ended on Aurangzeb's invitation to Agra) |
 | 17 | Insult in Agra | The court of Aurangzeb (1666) | (O) Placed among lesser nobles, he walks out of the emperor's court | House arrest | [x] 2026-12-31 (used O: "In the emperor's court, where no one dares raise his voice, Shivaji raises his."; ended on guards surrounding his house, "Shivaji is a prisoner.") |
 | 18 | The Escape from Agra | Sweet baskets (as tradition records) | (C) An empire guards him, and he vanishes | The long road home | [x] 2027-01-01 (used C: "Agra's most closely guarded prisoner escapes, inside a basket of sweets."; ended on "By morning, the bed is empty. But home is a thousand kilometres away." with a map Agra to Rajgad and a sadhu-traveller teaser) |
-| 19 | Coming Home | Disguised journey, Sambhaji hidden | (C) The road home took months in disguise | Taking forts back | [ ] |
+| 19 | Coming Home | Disguised journey, Sambhaji hidden | (C) The road home took months in disguise | Taking forts back | [x] 2027-01-02 (used O, alternating after Part 18's C: "Shivaji shaves off his beard, smears on ash, and becomes a sadhu, a wandering holy man."; ended on "Shivaji is home. But Sambhaji is still deep in enemy land." Part 20 may open with Sambhaji's safe return before Sinhagad) |
 | 20 | Sinhagad | Tanaji Malusare's night climb (1670) | (O) Warriors climb a cliff at night (legend: with a monitor lizard) | "Gad aala, pan sinha gela" | [ ] |
 | 21 | Second Surat | 1670 raid | (C) He came back | The navy | [ ] |
 | 22 | The Navy | Sindhudurg, Kolaba, sea power | (C) A hill king builds a navy | Coronation planned | [ ] |
@@ -784,3 +787,13 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Vali (teaser): dark navy silhouette vanara with gold crown and gold eye dots in storm clouds, lightning flash. Full design due Part 19.
 - Rama / Lakshmana: Part 12-17 forest looks. Scenes: Lake Pampa golden day with lotuses; spyglass-circle POV; palm-leaf manuscripts for "THE VEDAS"; FEAR (violet star) -> TRUST (gold smile) and handshake "STRANGERS / FRIENDS" explainers; brick havan kund fire "AGNI" with rays (fire only, no figure); gold cloth bundle with necklace, rings, anklet; flashback flying chariot silhouette dropping gold jewels at night.
 - Rendering (Part 18): HyperFrames render (npx hyperframes@0.9.88 render --quality draft --workers 6 --fps 30, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome; paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)), ffmpeg mux CRF 23. earshot make --sound SFX (24 sounds, ~55 cues); numpy raga score (Yaman divine/normal/explainer/end with tabla and bells, Bhairav suspense/climax with dhol, accelerating dhol into the reveal, Bhairavi cliff, tanpura drone). Mono mix at -14 LUFS, dual-mono stereo -2.9 dB + alimiter = -13.9 LUFS, -3.6 dBFS peak. Script had to be trimmed twice from 49s to fit 45s. manim/libpango not needed.
+
+## Shivaji Part 19 designs (2027-01-02; reuse these looks)
+- Shivaji adult bust (as Part 17/18) with params: beard fade (shaved), ash (grey face wash + three white forehead lines + maroon dot), sadhu costume = ochre #D27A2C robe, rust head wrap #c46a24 with darker folds, rudraksha beads (dark brown) and brown ear studs; "home" version with short beard regrowth and smile.
+- Sadhu full figure (colour): ochre robe, rust head wrap, skin #a86b45, brown staff, walking leg swing; kneeling figure (hips on floor, torso rotates from bow at the feet to head in the lap).
+- Sambhaji child bust as Part 16 (saffron pagdi, kalgi), title "SAMBHAJI · AGE 9". Brahmin family in Mathura = dark-brown silhouettes (man with shikha, woman) in a glowing gold arched doorway.
+- Jijabai seated (maroon saree with gold border, green pallu over the head, red bindi, gold nath, gold beads); recognition pose = raised brows, smile, tear. Palace hall: brown pillars with gold capitals, gold arch, warm floor.
+- Mathura ghats: dusk sky, three tan shikhara temples with saffron flags, striped stone steps, blue Yamuna with floating diyas, "MATHURA". Agra fort night (red-sandstone wall, two towers with white domes) with the empty sweet basket (lid off) and guard silhouettes, "AGRA · 1666". Riders: ink horse-and-rider silhouettes with torches on a red-orange dust road.
+- Map: dashed-gold India outline on indigo, Mathura/Agra/Rajgad dots, saffron route drawn with a tiny walking sadhu; cliff version on deep red with pulsing saffron SAMBHAJI dot at Mathura and gold SHIVAJI dot at Rajgad and a big gold "?".
+- Explainers on ink with double gold frame: "WHY A SADHU?" walking sadhus + "EVERYWHERE · UNQUESTIONED" maroon banner; "HIDE IN PLAIN SIGHT" 4x5 grid of identical figures with one ochre figure glowing. Rajgad dawn: brown peak with three machi ridges, citadel, saffron flag, gold rays.
+- Rendering (Part 19): single-file HyperFrames composition (npx hyperframes@0.9.88 render --quality draft --workers 6 --fps 30, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome; paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)); run the render with the Bash tool's run_in_background (a shell '&' job gets cancelled when the command returns). ffmpeg mux CRF 23 with "volume=0.5dB,aresample=192000,alimiter=limit=0.85:level=false,aresample=48000" -> -14.0 LUFS, -6.5 dBFS peak. earshot make --sound SFX (18 catalogue + 5 text-made sounds, ~40 cues); numpy raga score (Bhairav hook/Agra/riders/cliff with accelerating dhol, Yaman Mathura/road/explainers/Rajgad/end with tabla, Bhairavi mother scene, tanpura drone). manim failed to build (no pangocairo); map drawn in SVG.
