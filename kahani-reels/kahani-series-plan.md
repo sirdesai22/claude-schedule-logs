@@ -58,6 +58,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Bijapur | Bee-jaa-poor |
 | Purandar | Poo-run-dur |
 | Mavlas | Maav-luz |
+| Pandavas | Paan-duh-vuz |
+| rakshasa | raak-shuh-suh |
+| Hidimbi | Hi-dim-bee |
+| Hidimba | Hi-dim-baa |
+| Ghatotkacha | Ghut-oat-kuh-chuh |
+| Part 21 (CTA number) | Part twenty one |
 | Mughal | Moo-gul |
 | Murad Bakhsh | Moo-raad Bux |
 | Kondana | Kon-daa-naa |
@@ -154,6 +160,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | Pandavas | Paan-duh-vuz |
 | Maval | Maa-vul |
 | Mavlas | Maav-luz |
+| Pandavas | Paan-duh-vuz |
+| rakshasa | raak-shuh-suh |
+| Hidimbi | Hi-dim-bee |
+| Hidimba | Hi-dim-baa |
+| Ghatotkacha | Ghut-oat-kuh-chuh |
+| Part 21 (CTA number) | Part twenty one |
 | Rohideshwar | Ro-hee-day-shwur |
 | ichha-mrityu | itch-chaa mrit-yoo |
 | Chitrangada | Chit-raan-guh-duh |
@@ -439,7 +451,7 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 | 17 | Ekalavya's Thumb | Ekalavya, the clay Drona and the guru-dakshina | (O) A teacher asks for a student's thumb, and gets it | A promise kept, at a terrible price | [x] 2026-12-30 (used O: "A dog runs back to the princes, its mouth filled with seven arrows. And it's still alive."; ended on another outsider matching Arjuna at a royal tournament) |
 | 18 | The Uninvited Champion | Karna at the tournament; made king of Anga | (O) A stranger matches Arjuna shot for shot, then is mocked for his birth | Duryodhana gains a friend for life | [x] 2026-12-31 (used C, to keep alternation: "In one afternoon, Karna goes from a charioteer's son to a king."; ended on Kunti recognising the earrings, her secret firstborn; Bhima's taunt and Adhiratha's entrance not used, available for a later callback) |
 | 19 | The House of Lac | Varanavata palace built to burn | (C) A palace built to burn | The Pandavas escape through a tunnel | [x] 2027-01-01 (used O: "The walls of the Pandavas' new palace smell of ghee, and Yudhishthira knows: it's built to burn."; ended on Hastinapur mourning while the Pandavas walk alive through the forest and someone watches them) |
-| 20 | Bhima and Hidimba | Forest, Hidimba and Ghatotkacha | (O) A rakshasi sent to kill Bhima falls in love with him | A son is born who will matter at Kurukshetra | [ ] |
+| 20 | Bhima and Hidimba | Forest, Hidimba and Ghatotkacha | (O) A rakshasi sent to kill Bhima falls in love with him | A son is born who will matter at Kurukshetra | [x] 2027-01-02 (used C: "Bhima's first wife is sent to kill him."; ended on "At Kurukshetra, that promise will change the war."; Part 21 should use an O hook) |
 | 21 | Bakasura | Ekachakra village and the demon's cart of food | (C) A village sends one person a week to be eaten, and Bhima volunteers | News of Drupada's swayamvara | [ ] |
 | 22 | The Fish in the Ceiling | Draupadi's swayamvara, Arjuna's shot | (C) Hit a spinning fish, looking only at its reflection | "Share equally what you brought" | [ ] |
 | 23 | Five Husbands | Kunti's words; Draupadi weds five brothers | (O) A mother says "share it" before seeing it's a bride | Krishna meets the Pandavas | [ ] |
@@ -797,3 +809,12 @@ Hook types alternate per story: C = curious, O = off-guard. Status: [x] done, [ 
 - Map: dashed-gold India outline on indigo, Mathura/Agra/Rajgad dots, saffron route drawn with a tiny walking sadhu; cliff version on deep red with pulsing saffron SAMBHAJI dot at Mathura and gold SHIVAJI dot at Rajgad and a big gold "?".
 - Explainers on ink with double gold frame: "WHY A SADHU?" walking sadhus + "EVERYWHERE · UNQUESTIONED" maroon banner; "HIDE IN PLAIN SIGHT" 4x5 grid of identical figures with one ochre figure glowing. Rajgad dawn: brown peak with three machi ridges, citadel, saffron flag, gold rays.
 - Rendering (Part 19): single-file HyperFrames composition (npx hyperframes@0.9.88 render --quality draft --workers 6 --fps 30, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome; paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)); run the render with the Bash tool's run_in_background (a shell '&' job gets cancelled when the command returns). ffmpeg mux CRF 23 with "volume=0.5dB,aresample=192000,alimiter=limit=0.85:level=false,aresample=48000" -> -14.0 LUFS, -6.5 dBFS peak. earshot make --sound SFX (18 catalogue + 5 text-made sounds, ~40 cues); numpy raga score (Bhairav hook/Agra/riders/cliff with accelerating dhol, Yaman Mathura/road/explainers/Rajgad/end with tabla, Bhairavi mother scene, tanpura drone). manim failed to build (no pangocairo); map drawn in SVG.
+
+## Mahabharat Part 20 designs (2027-01-02; reuse these looks)
+- Adult Bhima (Part 19 design): skin #B07048, broad 1.22x, black topknot with gold band, moustache, saffron tilak, gold earrings and armbands, saffron angavastram, maroon sash, ivory dhoti with gold hem; gada = gold ribbed head with maroon bands on a brown shaft. Poses: seated/standing guard with gada raised, determined close-up (gritted teeth, angry brows) on red-orange rays, saffron-rimmed ink silhouette when wrestling, smiling in the family shot.
+- Hidimbi, rakshasi form (NEW): dusky violet skin #5B4A6B, long wild black hair falling behind the shoulders, amber eyes on dark sclera, two small white fangs, angry brows, dark wine sari #3B2A2F with a darker pallu, muted bronze bangles. Not grotesque.
+- Hidimbi, human form (NEW): skin #C98A5E, black hair bun ringed with jasmine, long braid, red bindi, gold earrings and necklace, maroon sari #7A1E2C with rose pallu #A8323F and gold border, dark-maroon blouse. Transformation = crossfade inside a swirl of gold sparks. Poses: smiling with a look toward Bhima, urgent warning (mouth open, arm pointing back), namaste.
+- Hidimba (NEW, always a silhouette): huge ink-navy body #07081a with dark-green rim, spiky wild hair, glowing amber eyes with halo, two small tusks; sits on a branch of a tall tree; close-up sniffing with pale scent wisps; falls and lies still in the battle (no gore).
+- Ghatotkacha (NEW): young giant warrior, skin #5E3B28, 1.35x broad, bald shining head (white highlight, "head like a pot"), big gold hoop earrings, gold tilak, gold necklace with maroon pendant, gold armbands, maroon dhoti with gold hem, gold sash, gada. Poses: grows from a glowing swaddled baby in gold rays, namaste bow, saffron-rimmed ink silhouette rising over the Kurukshetra chariots, close-up with "?" on deep red; end-card medallion bust.
+- Yudhishthira (Part 19 design) in an explainer frame: DAY (gold sun, "with Hidimbi") / NIGHT (crescent, "back with family"). Seed-to-tree explainer ("ONE NIGHT", moon turns to sun). Night forest: indigo sky, moon, two parallax tree rows, fireflies, banyan with hanging roots, six sleepers under blankets.
+- Rendering (Part 20): single-file HyperFrames composition (npx hyperframes@0.9.88 render --quality draft --workers 6 --fps 30, PUPPETEER_EXECUTABLE_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome; paused GSAP timeline tweening a proxy whose onUpdate draws SVG frame(t)), ~51s render. Watch out: character factories must merge the face params (f) AFTER the pose params, or the face loses its skin colour and renders black. earshot make --sound SFX (34 sounds, ~50 cues); numpy raga score (Bhairav suspense/battle with dhol, Yaman love/explainer/divine/end with tabla and bells, Bhairavi cliff, tanpura drone). Mono mix at -17 LUFS to dual-mono stereo, ffmpeg "volume=0.6dB,aresample=192000,alimiter=limit=0.7:level=false,aresample=48000" = -14.0 LUFS, -3.1 dBFS peak. manim not installed (not needed).
